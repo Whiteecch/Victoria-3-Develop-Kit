@@ -1,0 +1,13 @@
+﻿编号,重心ID,重心,额外科技ID,锁定年数,利益集团支持度,事件文件,选项行,效果文件,效果行,修正文件,修正行
+0,balanced,均衡,,10,,events/ztr_patent_events.txt,30,common/scripted_effects/ztr_patent_effects.txt,2466,,
+1,military_industrial_complex,军工复合体,military_aviation,10,ig_industrialists+1|ig_armed_forces+1,events/ztr_patent_events.txt,120,common/scripted_effects/ztr_patent_effects.txt,2471,common/static_modifiers/ztr_patent_modifiers.txt,11
+2,space_race,太空竞赛,rocketery,10,ig_armed_forces+1|ig_intelligentsia+1,events/ztr_patent_events.txt,128,common/scripted_effects/ztr_patent_effects.txt,2478,common/static_modifiers/ztr_patent_modifiers.txt,18
+3,heavy_industry,重工业,,10,ig_industrialists+1|ig_trade_unions+1,events/ztr_patent_events.txt,136,common/scripted_effects/ztr_patent_effects.txt,2485,common/static_modifiers/ztr_patent_modifiers.txt,25
+4,green_revolution,绿色革命,green_revolution,10,ig_rural_folk+2,events/ztr_patent_events.txt,144,common/scripted_effects/ztr_patent_effects.txt,2492,common/static_modifiers/ztr_patent_modifiers.txt,32
+5,consumer_society,消费社会,rudimental_home_appliances,10,ig_petty_bourgeoisie+2,events/ztr_patent_events.txt,152,common/scripted_effects/ztr_patent_effects.txt,2499,common/static_modifiers/ztr_patent_modifiers.txt,38
+6,information_society,信息社会,networking_protocols,10,ig_intelligentsia+2,events/ztr_patent_events.txt,160,common/scripted_effects/ztr_patent_effects.txt,2506,common/static_modifiers/ztr_patent_modifiers.txt,44
+7,electrification,电气化,,10,ig_industrialists+1|ig_trade_unions+1,events/ztr_patent_events.txt,62,common/scripted_effects/ztr_patent_effects.txt,2513,common/static_modifiers/ztr_patent_modifiers.txt,50
+8,fordism,福特制,combustion_engine,10,ig_industrialists+2,events/ztr_patent_events.txt,70,common/scripted_effects/ztr_patent_effects.txt,2520,common/static_modifiers/ztr_patent_modifiers.txt,57
+9,public_health,公共卫生,antibiotics,10,ig_trade_unions+1|ig_intelligentsia+1,events/ztr_patent_events.txt,78,common/scripted_effects/ztr_patent_effects.txt,2527,common/static_modifiers/ztr_patent_modifiers.txt,63
+10,semiconductor_industry,半导体工业,integrated_circuits,10,ig_industrialists+1|ig_intelligentsia+1,events/ztr_patent_events.txt,86,common/scripted_effects/ztr_patent_effects.txt,2534,common/static_modifiers/ztr_patent_modifiers.txt,70
+11,autarky,自给自足,,10,ig_industrialists+1|ig_armed_forces+1,events/ztr_patent_events.txt,94,common/scripted_effects/ztr_patent_effects.txt,2541,common/static_modifiers/ztr_patent_modifiers.txt,77

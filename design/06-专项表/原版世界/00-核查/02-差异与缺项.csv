@@ -1,0 +1,66 @@
+﻿对象,对象ID,指标,新口径,对照口径,解释
+州,STATE_BEIRA,可种建筑,building_cotton_plantation|building_livestock_ranch|building_tobacco_plantation|building_vineyard|building_wheat_farm,building_banana_plantation|building_cotton_plantation|building_livestock_ranch|building_tobacco_plantation|building_vineyard|building_wheat_farm,M 和 A 的 1.15.1 开局口径差异
+州,STATE_ESTREMADURA,可种建筑,building_cotton_plantation|building_livestock_ranch|building_tobacco_plantation|building_vineyard|building_wheat_farm,building_banana_plantation|building_cotton_plantation|building_livestock_ranch|building_tobacco_plantation|building_vineyard|building_wheat_farm,M 和 A 的 1.15.1 开局口径差异
+州,STATE_ALENTEJO,可种建筑,building_livestock_ranch|building_vineyard|building_wheat_farm,building_banana_plantation|building_livestock_ranch|building_vineyard|building_wheat_farm,M 和 A 的 1.15.1 开局口径差异
+州,STATE_CAPE_VERDE,可种建筑,building_banana_plantation|building_coffee_plantation|building_cotton_plantation|building_sugar_plantation|building_wheat_farm,building_coffee_plantation|building_cotton_plantation|building_sugar_plantation|building_wheat_farm,M 和 A 的 1.15.1 开局口径差异
+州,STATE_MARRAKECH,可种建筑,building_cotton_plantation|building_livestock_ranch|building_sugar_plantation|building_vineyard|building_wheat_farm,building_banana_plantation|building_cotton_plantation|building_livestock_ranch|building_sugar_plantation|building_vineyard|building_wheat_farm,M 和 A 的 1.15.1 开局口径差异
+州,STATE_FEZ,可种建筑,building_cotton_plantation|building_livestock_ranch|building_sugar_plantation|building_wheat_farm,building_banana_plantation|building_cotton_plantation|building_livestock_ranch|building_sugar_plantation|building_wheat_farm,M 和 A 的 1.15.1 开局口径差异
+州,STATE_AL_RIF,可种建筑,building_cotton_plantation|building_livestock_ranch|building_sugar_plantation|building_vineyard|building_wheat_farm,building_banana_plantation|building_cotton_plantation|building_livestock_ranch|building_sugar_plantation|building_vineyard|building_wheat_farm,M 和 A 的 1.15.1 开局口径差异
+州,STATE_ZANZIBAR,州特质,state_trait_malaria|state_trait_natural_harbors,state_trait_natural_harbors,M 地图工具和 S 的原版 1.15.3 数据口径差异
+州,STATE_TOMSK,州特质,state_trait_kuznetsk_basin|state_trait_ob_river|state_trait_western_steppe,state_trait_western_steppe,M 地图工具和 S 的原版 1.15.3 数据口径差异
+州,STATE_TUVA,州特质,state_trait_eastern_steppe|state_trait_yenisei_river,state_trait_eastern_steppe,M 地图工具和 S 的原版 1.15.3 数据口径差异
+州,STATE_CANARY_ISLANDS,耕地,33,7,M 和 A 的 1.15.1 开局口径差异
+州,STATE_CANARY_ISLANDS,可种建筑,building_banana_plantation|building_coffee_plantation|building_cotton_plantation|building_dye_plantation|building_sugar_plantation|building_tobacco_plantation|building_vineyard|building_wheat_farm,building_coffee_plantation|building_cotton_plantation|building_dye_plantation|building_sugar_plantation|building_tobacco_plantation|building_vineyard|building_wheat_farm,M 和 A 的 1.15.1 开局口径差异
+省份,x019041,重复归属,RUS|CHC,STATE_NORTH_CAUCASUS|STATE_NORTH_CAUCASUS,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x0FA44F,重复归属,MOR|TEK,STATE_INNER_MOROCCO|STATE_INNER_MOROCCO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x1C026D,重复归属,OUA|ADR,STATE_MAURITANIA|STATE_MAURITANIA,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x1F8376,重复归属,OUA|ADR,STATE_MAURITANIA|STATE_MAURITANIA,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x23F98B,重复归属,RUS|CIR,STATE_NORTH_CAUCASUS|STATE_NORTH_CAUCASUS,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x256AEE,重复归属,MEX|COM,STATE_NEW_MEXICO|STATE_NEW_MEXICO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x26A0BA,重复归属,ATB|HBC,STATE_YUKON_TERRITORY|STATE_YUKON_TERRITORY,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x2790A8,重复归属,RUS|CIR,STATE_NORTH_CAUCASUS|STATE_NORTH_CAUCASUS,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x2EE19C,重复归属,MEX|COM,STATE_NEW_MEXICO|STATE_NEW_MEXICO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x40B080,重复归属,MEX|COM,STATE_NEW_MEXICO|STATE_NEW_MEXICO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x418B71,重复归属,MEX|COM,STATE_NEW_MEXICO|STATE_NEW_MEXICO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x4DE76B,重复归属,MOR|TEK,STATE_INNER_MOROCCO|STATE_INNER_MOROCCO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x53C5EF,重复归属,MOR|TEK,STATE_INNER_MOROCCO|STATE_INNER_MOROCCO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x56FD87,重复归属,RUS|CIR,STATE_NORTH_CAUCASUS|STATE_NORTH_CAUCASUS,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x5C1ADA,重复归属,SKY|WTU,STATE_KENYA|STATE_KENYA,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x5C9007,重复归属,ALK|ATB,STATE_ALASKA|STATE_ALASKA,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x5F1D19,重复归属,OUA|ADR,STATE_MAURITANIA|STATE_MAURITANIA,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x63A92C,重复归属,ALK|ATB,STATE_ALASKA|STATE_ALASKA,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x665E5B,重复归属,TIB|BHU,STATE_EASTERN_HIMALAYAS|STATE_EASTERN_HIMALAYAS,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x668A47,重复归属,RUS|CIR,STATE_NORTH_CAUCASUS|STATE_NORTH_CAUCASUS,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x74C317,重复归属,MEX|COM,STATE_NEW_MEXICO|STATE_NEW_MEXICO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x810C1A,重复归属,MEX|COM,STATE_NEW_MEXICO|STATE_NEW_MEXICO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x83F33B,重复归属,RUS|CIR,STATE_NORTH_CAUCASUS|STATE_NORTH_CAUCASUS,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x84F73C,重复归属,TIB|BHU,STATE_EASTERN_HIMALAYAS|STATE_EASTERN_HIMALAYAS,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x88C527,重复归属,MOR|TEK,STATE_INNER_MOROCCO|STATE_INNER_MOROCCO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x8ACEDE,重复归属,MOR|TEK,STATE_INNER_MOROCCO|STATE_INNER_MOROCCO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x8DCD09,重复归属,MOR|TEK,STATE_INNER_MOROCCO|STATE_INNER_MOROCCO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x92D597,重复归属,MEX|COM,STATE_NEW_MEXICO|STATE_NEW_MEXICO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x9660D3,重复归属,MEX|COM,STATE_NEW_MEXICO|STATE_NEW_MEXICO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x9A78B7,重复归属,SKY|MJK,STATE_KENYA|STATE_KENYA,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,x9E582E,重复归属,MOR|TEK,STATE_INNER_MOROCCO|STATE_INNER_MOROCCO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xA0B0C0,重复归属,MOR|SPA,STATE_AL_RIF|STATE_AL_RIF,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xAC39A0,重复归属,OUA|ADR,STATE_MAURITANIA|STATE_MAURITANIA,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xAEEF76,重复归属,NYM|MSI,STATE_TANGANYIKA|STATE_TANGANYIKA,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xAFD438,重复归属,TRI|FZN|ZWY,STATE_TRIPOLI|STATE_TRIPOLI|STATE_TRIPOLI,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xB7D6F2,重复归属,MEX|COM,STATE_NEW_MEXICO|STATE_NEW_MEXICO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xC05001,重复归属,RUS|CIR,STATE_NORTH_CAUCASUS|STATE_NORTH_CAUCASUS,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xCA9F75,重复归属,MOR|SPA,STATE_AL_RIF|STATE_AL_RIF,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xD34BB3,重复归属,OUA|ADR,STATE_MAURITANIA|STATE_MAURITANIA,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xD5C61D,重复归属,TRI|FZN|ZWY,STATE_TRIPOLI|STATE_TRIPOLI|STATE_TRIPOLI,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xDA8EF4,重复归属,RUS|CHC,STATE_NORTH_CAUCASUS|STATE_NORTH_CAUCASUS,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xE27DFB,重复归属,MEX|COM,STATE_NEW_MEXICO|STATE_NEW_MEXICO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xE5BCC5,重复归属,NYM|MSI,STATE_TANGANYIKA|STATE_TANGANYIKA,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xE80E2E,重复归属,MOR|TEK,STATE_INNER_MOROCCO|STATE_INNER_MOROCCO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xE90347,重复归属,MND|MGD,STATE_MINDANAO|STATE_MINDANAO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xF1E6C3,重复归属,OUA|ADR,STATE_MAURITANIA|STATE_MAURITANIA,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xF414B2,重复归属,MOR|TEK,STATE_INNER_MOROCCO|STATE_INNER_MOROCCO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xF423DB,重复归属,ALK|ATB,STATE_ALASKA|STATE_ALASKA,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xF56448,重复归属,NYM|MSI,STATE_TANGANYIKA|STATE_TANGANYIKA,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+省份,xF9F60A,重复归属,MEX|COM,STATE_NEW_MEXICO|STATE_NEW_MEXICO,多个开局国家对同一省色有明示定义，保留全部，待游戏内核对
+国家,STATE_DISTRICT_OF_COLUMBIA,无对应国家定义,,STATE_DISTRICT_OF_COLUMBIA,A 中此键为脚本作用域，未计入开局国家
+国家,STATE_NEW_YORK,无对应国家定义,,STATE_NEW_YORK,A 中此键为脚本作用域，未计入开局国家
+国家,limit,无对应国家定义,,limit,A 中此键为脚本作用域，未计入开局国家

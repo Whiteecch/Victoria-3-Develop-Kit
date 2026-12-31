@@ -1,0 +1,11 @@
+﻿州ID,州名,变量,值
+STATE_HOKKAIDO,虾夷,daimyo_chain_id,0
+STATE_TOHOKU,东北,daimyo_chain_id,0
+STATE_KANTO,关东,daimyo_chain_id,0
+STATE_TOKAI,东海,daimyo_chain_id,0
+STATE_KANSAI,大阪,daimyo_chain_id,0
+STATE_KYUSHU,九州,daimyo_chain_id,0
+STATE_CHUGOKU,中国,daimyo_chain_id,0
+STATE_SHIKOKU,四国,daimyo_chain_id,0
+STATE_KYOTO,京都,daimyo_chain_id,0
+STATE_HOKUSHINETSU,北信越,daimyo_chain_id,0

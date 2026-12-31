@@ -1,0 +1,84 @@
+﻿需求ID,需求,默认商品,可替代商品ID,商品,权重,最低份额,最高份额,需求变更,定位
+popneed_basic_food,基础食品,grain,grain,谷物,0.85,0.0,0.9,INJECT,R common/pop_needs/ztr_pop_needs.txt:1
+popneed_basic_food,基础食品,grain,fish,鱼类,1.0,0.0,0.9,INJECT,R common/pop_needs/ztr_pop_needs.txt:1
+popneed_basic_food,基础食品,grain,meat,肉类,1.0,0.0,0.9,INJECT,R common/pop_needs/ztr_pop_needs.txt:1
+popneed_basic_food,基础食品,grain,fruit,水果,1.0,0.0,0.9,INJECT,R common/pop_needs/ztr_pop_needs.txt:1
+popneed_basic_food,基础食品,grain,groceries,加工食品,1.15,0.0,0.9,INJECT,R common/pop_needs/ztr_pop_needs.txt:1
+popneed_basic_food,基础食品,grain,water,水,0.75,0.1,0.15,INJECT,R common/pop_needs/ztr_pop_needs.txt:1
+popneed_communication,通讯,transportation,transportation,运力,1.0,0.0,0.75,INJECT,R common/pop_needs/ztr_pop_needs.txt:127
+popneed_communication,通讯,transportation,telephones,电话机,2.0,0.0,1.0,INJECT,R common/pop_needs/ztr_pop_needs.txt:127
+popneed_communication,通讯,transportation,softwares,软件,2,0.0,0.1,INJECT,R common/pop_needs/ztr_pop_needs.txt:127
+popneed_crude_items,粗制物品,wood,wood,木材,1.0,0.0,0.5,原版,H pop_economy.json#pop_needs
+popneed_crude_items,粗制物品,wood,furniture,家具,2.0,0.0,1.0,原版,H pop_economy.json#pop_needs
+popneed_entertainment,娱乐,manzoni_prints,manzoni_prints,媒体内容,1,0.2,1.0,REPLACE_OR_CREATE · 底表未收录,R common/pop_needs/ztr_mr_pop_needs.txt:1
+popneed_entertainment,娱乐,manzoni_prints,elgar_music,娱乐服务,1.5,0.1,1.0,REPLACE_OR_CREATE · 底表未收录,R common/pop_needs/ztr_mr_pop_needs.txt:1
+popneed_entertainment,娱乐,manzoni_prints,televisions,电视机,1.25,0.0,0.2,REPLACE_OR_CREATE · 底表未收录,R common/pop_needs/ztr_mr_pop_needs.txt:1
+popneed_entertainment,娱乐,manzoni_prints,interactive_entertainment,互动娱乐,1.75,0.0,0.5,REPLACE_OR_CREATE · 底表未收录,R common/pop_needs/ztr_mr_pop_needs.txt:1
+popneed_entertainment,娱乐,manzoni_prints,fine_art,艺术品,0.5,0.0,0.5,REPLACE_OR_CREATE · 底表未收录,R common/pop_needs/ztr_mr_pop_needs.txt:1
+popneed_entertainment,娱乐,manzoni_prints,services,服务,0.1,0.0,0.25,REPLACE_OR_CREATE · 底表未收录,R common/pop_needs/ztr_mr_pop_needs.txt:1
+popneed_free_movement,自由流动,transportation,transportation,运力,1.0,0.0,0.75,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:48
+popneed_free_movement,自由流动,transportation,automobiles,汽车,1.25,0.0,1.0,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:48
+popneed_free_movement,自由流动,transportation,steamers,蒸汽船,2,0.0,0.05,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:48
+popneed_free_movement,自由流动,transportation,on_demand_goods,按需供应商品,1.5,0.0,0.3,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:48
+popneed_heating,加热供暖,wood,wood,木材,0.75,0.0,0.5,REPLACE,R common/pop_needs/ztr_pop_needs.txt:11
+popneed_heating,加热供暖,wood,fabric,织物,0.25,0.0,0.25,REPLACE,R common/pop_needs/ztr_pop_needs.txt:11
+popneed_heating,加热供暖,wood,coal,煤炭,1.5,0.0,0.8,REPLACE,R common/pop_needs/ztr_pop_needs.txt:11
+popneed_heating,加热供暖,wood,oil,油,2,0.0,0.9,REPLACE,R common/pop_needs/ztr_pop_needs.txt:11
+popneed_heating,加热供暖,wood,electricity,电力,2.5,0.0,1.0,REPLACE,R common/pop_needs/ztr_pop_needs.txt:11
+popneed_heating,加热供暖,wood,gas,天然气,3,0.0,0.9,REPLACE,R common/pop_needs/ztr_pop_needs.txt:11
+popneed_heating,加热供暖,wood,homeappliances,家用电器,3,0.0,0.4,REPLACE,R common/pop_needs/ztr_pop_needs.txt:11
+popneed_household_items,家用物品,furniture,furniture,家具,1.0,0.1,0.75,INJECT,R common/pop_needs/ztr_pop_needs.txt:69
+popneed_household_items,家用物品,furniture,glass,玻璃,1.0,0.0,0.5,INJECT,R common/pop_needs/ztr_pop_needs.txt:69
+popneed_household_items,家用物品,furniture,paper,纸张,0.5,0.0,0.5,INJECT,R common/pop_needs/ztr_pop_needs.txt:69
+popneed_household_items,家用物品,furniture,on_demand_goods,按需供应商品,1.25,0.0,0.75,INJECT,R common/pop_needs/ztr_pop_needs.txt:69
+popneed_household_items,家用物品,furniture,pharmaceuticals,药物,1,0.0,0.2,INJECT,R common/pop_needs/ztr_pop_needs.txt:69
+popneed_household_items,家用物品,furniture,homeappliances,家用电器,1.5,0.0,0.5,INJECT,R common/pop_needs/ztr_pop_needs.txt:69
+popneed_household_items,家用物品,furniture,batteries,电池,1.5,0.0,0.02,INJECT,R common/pop_needs/ztr_pop_needs.txt:69
+popneed_household_items,家用物品,furniture,copperwires,电线,1.5,0.0,0.02,INJECT,R common/pop_needs/ztr_pop_needs.txt:69
+popneed_intoxicants,麻醉品,liquor,liquor,烈酒,1.0,0.0,0.75,INJECT,R common/pop_needs/ztr_pop_needs.txt:107
+popneed_intoxicants,麻醉品,liquor,tobacco,烟草,0.9,0.0,0.75,INJECT,R common/pop_needs/ztr_pop_needs.txt:107
+popneed_intoxicants,麻醉品,liquor,opium,鸦片,0.75,0.0,0.75,INJECT,R common/pop_needs/ztr_pop_needs.txt:107
+popneed_intoxicants,麻醉品,liquor,wine,葡萄酒,0.25,0.0,0.25,INJECT,R common/pop_needs/ztr_pop_needs.txt:107
+popneed_intoxicants,麻醉品,liquor,pharmaceuticals,药物,0.5,0.0,0.75,INJECT,R common/pop_needs/ztr_pop_needs.txt:107
+popneed_leisure,休闲,services,services,服务,0.1,0.0,1.0,REPLACE,R common/pop_needs/ztr_mr_pop_needs.txt:125
+popneed_leisure,休闲,services,fine_art,艺术品,4,0.0,0.2,REPLACE,R common/pop_needs/ztr_mr_pop_needs.txt:125
+popneed_leisure,休闲,services,small_arms,轻武器,0.75,0.0,0.25,REPLACE,R common/pop_needs/ztr_mr_pop_needs.txt:125
+popneed_leisure,休闲,services,civil_planes,民用飞机,1,0.0,0.2,REPLACE,R common/pop_needs/ztr_mr_pop_needs.txt:125
+popneed_leisure,休闲,services,automobiles,汽车,1,0.0,0.25,REPLACE,R common/pop_needs/ztr_mr_pop_needs.txt:125
+popneed_leisure,休闲,services,radios,无线电,1,0.0,0.2,REPLACE,R common/pop_needs/ztr_mr_pop_needs.txt:125
+popneed_leisure,休闲,services,opium,鸦片,0.5,0.0,0.5,REPLACE,R common/pop_needs/ztr_mr_pop_needs.txt:125
+popneed_leisure,休闲,services,clippers,帆船,1,0.0,0.25,REPLACE,R common/pop_needs/ztr_mr_pop_needs.txt:125
+popneed_leisure,休闲,services,steamers,蒸汽船,0.75,0.0,0.25,REPLACE,R common/pop_needs/ztr_mr_pop_needs.txt:125
+popneed_leisure,休闲,services,televisions,电视机,1.25,0.0,0.35,REPLACE,R common/pop_needs/ztr_mr_pop_needs.txt:125
+popneed_leisure,休闲,services,computer,计算机,1.25,0.0,0.2,REPLACE,R common/pop_needs/ztr_mr_pop_needs.txt:125
+popneed_leisure,休闲,services,on_demand_goods,按需供应商品,1.5,0.0,0.5,REPLACE,R common/pop_needs/ztr_mr_pop_needs.txt:125
+popneed_luxury_drinks,高档饮品,tea,tea,茶叶,1.0,0.0,0.75,INJECT,R common/pop_needs/ztr_pop_needs.txt:117
+popneed_luxury_drinks,高档饮品,tea,coffee,咖啡,1.0,0.0,0.75,INJECT,R common/pop_needs/ztr_pop_needs.txt:117
+popneed_luxury_drinks,高档饮品,tea,wine,葡萄酒,0.45,0.0,0.33,INJECT,R common/pop_needs/ztr_pop_needs.txt:117
+popneed_luxury_drinks,高档饮品,tea,water,水,1.5,0.0,0.1,INJECT,R common/pop_needs/ztr_pop_needs.txt:117
+popneed_luxury_food,高档食品,meat,meat,肉类,1.25,0.1,0.75,INJECT,R common/pop_needs/ztr_pop_needs.txt:137
+popneed_luxury_food,高档食品,meat,fruit,水果,0.75,0.1,0.75,INJECT,R common/pop_needs/ztr_pop_needs.txt:137
+popneed_luxury_food,高档食品,meat,groceries,加工食品,1.5,0.0,1.0,INJECT,R common/pop_needs/ztr_pop_needs.txt:137
+popneed_luxury_food,高档食品,meat,sugar,糖,0.5,0.0,0.5,INJECT,R common/pop_needs/ztr_pop_needs.txt:137
+popneed_luxury_food,高档食品,meat,water,水,2,0.025,0.05,INJECT,R common/pop_needs/ztr_pop_needs.txt:137
+popneed_luxury_items,高档物品,silk,silk,丝绸,0.5,0.1,0.25,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:66
+popneed_luxury_items,高档物品,silk,luxury_clothes,高档衣物,1.0,0.1,0.5,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:66
+popneed_luxury_items,高档物品,silk,luxury_furniture,高档家具,1.0,0.1,0.5,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:66
+popneed_luxury_items,高档物品,silk,porcelain,瓷器,1.0,0.1,0.5,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:66
+popneed_luxury_items,高档物品,silk,radios,无线电,1.0,0.0,0.5,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:66
+popneed_luxury_items,高档物品,silk,fine_art,艺术品,0.5,0.0,0.15,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:66
+popneed_luxury_items,高档物品,silk,elgar_instruments,乐器,0.25,0.0,0.05,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:66
+popneed_luxury_items,高档物品,silk,rubber,橡胶,4,0.0,0.01,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:66
+popneed_luxury_items,高档物品,silk,televisions,电视机,1.25,0.0,0.3,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:66
+popneed_luxury_items,高档物品,silk,computer,计算机,1.25,0.0,0.2,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:66
+popneed_luxury_items,高档物品,silk,pharmaceuticals,药物,1.75,0.01,0.1,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:66
+popneed_luxury_items,高档物品,silk,cosmetics,化妆品,1.5,0.05,0.15,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:66
+popneed_luxury_items,高档物品,silk,homeappliances,家用电器,1.5,0.0,0.5,INJECT,R common/pop_needs/ztr_mr_pop_needs.txt:66
+popneed_services,服务,services,services,服务,1.0,0.0,1.0,原版,H pop_economy.json#pop_needs
+popneed_simple_clothing,简朴衣物,fabric,fabric,织物,1.0,0.0,0.5,原版,H pop_economy.json#pop_needs
+popneed_simple_clothing,简朴衣物,fabric,clothes,衣物,2.0,0.0,1.0,原版,H pop_economy.json#pop_needs
+popneed_standard_clothing,标准衣物,clothes,clothes,衣物,1.0,0.0,1.0,原版,H pop_economy.json#pop_needs
+popneed_stimulants,兴奋剂,sugar,sugar,糖,1.0,0.0,0.75,原版,H pop_economy.json#pop_needs
+popneed_stimulants,兴奋剂,sugar,tea,茶叶,0.95,0.0,0.75,原版,H pop_economy.json#pop_needs
+popneed_stimulants,兴奋剂,sugar,coffee,咖啡,0.95,0.0,0.75,原版,H pop_economy.json#pop_needs
+popneed_stimulants,兴奋剂,sugar,tobacco,烟草,0.8,0.0,0.75,原版,H pop_economy.json#pop_needs

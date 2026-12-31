@@ -1,0 +1,28 @@
+#pmMenu,#pmPreview{position:fixed;z-index:60;color:var(--txt);background:#fff;box-shadow:0 7px 26px #18324d22,0 2px 5px #17375509;border:1px solid #cdd9e7;border-radius:7px;overflow:auto;overscroll-behavior:contain;font-size:12px}
+#pmMenu{max-height:min(360px,45dvh);padding:4px;user-select:none;cursor:pointer;z-index:61}
+#pmMenu [role=option]{display:flex;gap:5px;align-items:center;min-height:30px;padding:5px 7px;line-height:1.42;font-size:13px;overflow-wrap:anywhere;border-radius:4px}
+#pmMenu [role=option] i{width:15px}
+#pmMenu .ic{height:15px;width:15px;stroke-width:2.4}
+#pmMenu [aria-selected=true]{color:#195db6;font-weight:600}
+#pmMenu .pointed{background:#e7f1ff;color:#114f9e}
+#pmPreview{width:min(386px,calc(100vw - 16px));max-height:calc(100dvh - 20px);overflow-wrap:anywhere;padding:11px 13px;font-variant-numeric:tabular-nums}
+#pmPreview.standalone{pointer-events:none}
+.mpName{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.mpName strong{font-weight:650;font-size:14px}
+.mpName small{flex:none;color:#195fc1;background:#edf5ff;padding:1px 6px;border-radius:4px;font-size:11px}
+.mpLaw,.mpSame,.mpSubtitle{font-size:12px;line-height:1.48;color:#5a708a;margin-top:5px}
+.mpWarn{margin-top:6px;padding:5px 8px;background:#fff6e7;color:#925314;border-radius:4px}
+.mpGrid{margin-top:8px}
+.mpGrid>div{display:grid;grid-template-columns:1.52fr 1fr 1fr 1fr;gap:4px;text-align:right;align-items:baseline;font:12px/1.5 var(--mono);padding:4px 3px;border-bottom:1px solid #edf1f6}
+.mpGrid>div:first-child{font:11px/1.5 "Microsoft YaHei UI",sans-serif;background:#f3f6fa;color:#5b7189}
+.mpGrid>div>span:first-child{text-align:left;font:12px/1.5 "Microsoft YaHei UI",sans-serif}
+.mpGrid i{font-size:11px;color:#6b7e95;margin-right:5px}
+#pmPreview b.pmMore{color:#185fba}
+#pmPreview b.pmLess{color:#a35714}
+.mpBase h4{margin:10px 0 4px;font-size:12px;font-weight:600}
+.mpBase>div{display:flex;gap:8px;padding:2px 0}
+.mpBase small{white-space:nowrap;color:#617591}
+.mpBase>div>span{display:flex;flex-wrap:wrap;gap:2px 12px}
+.mpBase b{font:600 12px var(--mono);white-space:nowrap}
+select[data-method],select[data-simgroup]{cursor:pointer}
+@media(max-width:700px){#pmMenu{max-height:32dvh}#pmPreview{padding:9px 10px}.mpGrid>div{font-size:11.5px}}

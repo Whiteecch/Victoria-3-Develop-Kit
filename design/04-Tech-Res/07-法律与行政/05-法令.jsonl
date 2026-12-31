@@ -1,0 +1,1 @@
+{"layer":"Tech & Res","kind":"decrees","id":"decree_greener_grass_campaign","name":"青草运动","source":"R","version":"f199c8f8","path":"common/decrees/ztr_decree.txt","line":1,"operation":"INJECT","fields":{"country_trigger":{"NOT":{"has_technology_researched":"modern_urban_planning"}}},"match":"结构"}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>VIX3 · 设定工作台</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header>
+ <div class="brand"><svg width="31" height="31" viewBox="0 0 32 32" fill="#1466df"><path d="M2 8 16 1 30 8 16 15ZM2 11l6 3v6l5 2.5v7L2 24Zm28 0v13l-14 7v-13l6-3v7l2-1v-7Z"/></svg>VIX3</div>
+ <nav><button data-page="work">设定工作台</button><button data-page="test">数值测试</button><button data-page="changes">变更检查<span id="changed"></span></button></nav>
+ <div class="spring"></div>
+ <div id="omni"><i data-icon="search"></i><input type="search" placeholder="搜索科技、建筑、商品…" aria-label="全局搜索" autocomplete="off" id="search"><kbd>Ctrl K</kbd><div id="hits" hidden></div></div>
+ <div class="tools"><button id="undo" title="撤销" data-icon="undo"></button><button id="redo" title="重做" data-icon="redo"></button></div>
+ <input type="file" hidden id="importFile" accept=".json,.vix3"><button class="btn" id="importBtn" data-icon="open">导入</button><button class="btn" id="export" data-icon="download">导出草稿</button>
+ <div id="labTools" hidden></div>
+</header>
+<main>
+ <aside id="side">
+  <div class="project"><i data-icon="box"></i><div><b>原版 + Tech &amp; Res</b><small>设定策划</small></div></div>
+  <div class="catalogLine">设定目录<button id="collapse" title="折叠目录" data-icon="fold"></button></div>
+  <div id="tree"></div>
+ </aside>
+ <div id="work">
+  <div id="bar"></div>
+  <div id="head"></div>
+  
+  <div id="stage"></div>
+  <div id="summary"></div>
+ </div>
+ <aside id="inspector" hidden></aside>
+ <section id="other" hidden></section>
+ <div id="lab" hidden></div>
+</main>
+<footer><button id="toggleSide" data-icon="panel">目录</button><span class="sep"></span><span id="status"></span><span class="spring"></span><span id="statusR"></span><span class="sep"></span><span>本地工作台</span></footer>
+<dialog id="modal"><form id="dialogform"><div id="modalHead"><h2 id="dialogTitle"></h2><span class="spring"></span><button type="button" id="cancel" data-icon="x" title="关闭"></button></div><div id="form"></div><div id="formError" role="alert"></div><div id="dialogFoot"><button type="button" class="btn" id="cancel2">取消</button><button class="primary btn" id="ok">确认</button></div></form></dialog>
+<div id="notice" hidden role="status"></div><div id="loading">正在载入本地设定…</div>
+
+<script id="dataset" type="application/octet-stream">@@DATA@@</script>
+<script>@@SCRIPT@@</script>
+</body></html>

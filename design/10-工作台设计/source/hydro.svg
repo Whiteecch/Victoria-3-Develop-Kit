@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="123" viewBox="0 0 210 123" fill="none" stroke="#486881" stroke-width=".82" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+  <linearGradient id="reservoir" x2=".4" y2="1">
+   <stop stop-color="#bbe9f8"/><stop offset="1" stop-color="#66b8e3"/>
+  </linearGradient>
+  <linearGradient id="down" x1=".15" x2=".65" y2="1">
+   <stop stop-color="#4898c8"/><stop offset=".69" stop-color="#a6def3"/><stop offset="1" stop-color="#d2f2f8"/>
+  </linearGradient>
+  <linearGradient id="torrent" x1=".3" x2=".6" y2="1">
+   <stop stop-color="#3989bf"/><stop offset=".53" stop-color="#5dbbec"/><stop offset="1" stop-color="#f7fcff"/>
+  </linearGradient>
+  <linearGradient id="wall" x2=".36" y2="1">
+   <stop stop-color="#b5c8d9"/><stop offset="1" stop-color="#e3edf3"/>
+  </linearGradient>
+  <g id="sluice">
+   <path d="M0 0l13-6v8L0 8z" fill="#284d6b"/>
+   <path d="M0 0l13-6v4L0 4z" fill="#7395ad"/>
+   <path d="M.3 2l12.3-5.7" stroke="#d1e0e9" stroke-width=".65"/>
+   <path d="M0 7l13-6q1 18 19 29l-13 6Q1 24 0 7Z" fill="url(#torrent)" stroke="#357dab"/>
+   <path d="M3 6q1 16 18 28M9 3q.5 16 17 28M12 3q1 14 16 25" stroke="#d2f3ff" stroke-width="1.2"/>
+   <path d="M4.8 7Q6 20 18 29" stroke="#f1fcff"/>
+   <path d="M18 35q.1-2.4 3-2t4-2 3.5-.6 3.4-1.5l6.5 4-13 6z" fill="#fff" stroke="none"/>
+  </g>
+  <g id="buttress">
+   <path d="M0 0l3-1.4 2 1.2q.5 21 19 33.8l-3 1.5Q2 22 2 1Z" fill="#eef4f8"/>
+   <path d="M0 0l2 1q0 21 19 34l.3 4.2-14-7L1 18Z" fill="#8ca8be"/>
+  </g>
+  <g id="tree" stroke="#527d83" stroke-width=".54">
+   <path d="M0 0v-3M-3-3l3-10 3 10-3 1.5z" fill="#87c1ac"/>
+   <path d="M0-13v11.5l3-1.5z" fill="#58a68f" stroke="none"/>
+  </g>
+  <g id="window">
+   <path d="M0 0l5.4-2.55v7.2L0 7.2z" fill="#70bade" stroke="#355d78" stroke-width=".78"/>
+   <path d="M2.7-1V5.5M.3 3.4l4.9-2.3" stroke="#e9f9ff" stroke-width=".6"/>
+  </g>
+ </defs>
+ <!-- Cutaway base -->
+ <path d="M3 59l102-47 102 48v9l-103 51L3 70Z" fill="#d6e1ea"/>
+ <path d="M104 111l103-51v9l-103 51z" fill="#b4c9d9"/>
+ <path d="M3 59l102-47 102 48-103 51z" fill="#e2ede8"/>
+ <path d="M3 59l26-13 7-5 37-15 32-14 17 8-80 39-22 4z" fill="url(#reservoir)" stroke="#569ec3"/>
+ <path d="M15 56l14-6m-2 3 17-7m-9-2 25-11m-8 7 17-7m-8 1 31-14" stroke="#e4f8ff" stroke-width="1"/>
+ <path d="M3 59l5-6 12-4 18 2 2 17 13 6 11 10 8 11-32-16-16-6-21-10Z" fill="#9bc6b5"/>
+ <path d="M3 63l21 10 16 6 32 16v8L3 70Z" fill="#c6d7df"/>
+ <path d="M10 62l15 6 9 2 9 8M22 73l5-5M47 91l-4-10m13 14-3-8" stroke="#8fa8b9"/>
+ <path d="M119 19l22-1 8 6 16 2 16 11 8 11 18 12-43 22-22-7-6-18-17-14z" fill="#c1dbce"/>
+ <path d="M119 19l22-1 8 6 16 2 16 11-13-2-7 5-21 1-24-12z" fill="#a3ccba"/>
+ <path d="M123 26l17 10 18-1 9-4m-7 8 7 11 14 6 12-4" stroke="#72a999"/>
+ <use href="#tree" x="140" y="24"/><use href="#tree" x="148" y="30"/><use href="#tree" x="154" y="26"/>
+ <use href="#tree" x="165" y="38"/><use href="#tree" x="159" y="34"/>
+ <!-- Lower channel -->
+ <path d="M49 76l73-32 40 26 10 7-68 34-33-16-8-9z" fill="url(#down)" stroke="#508aaa"/>
+ <path d="M71 95l33 16 61-30v9l-61 30-33-16z" fill="#8dc7df"/>
+ <path d="M104 111v9l61-30v-9z" fill="#72afd0"/>
+ <path d="M80 79l18 9 9 2 12 6m-23-22 12 7 19 7M77 89l6 3 8 2 7 4m-16-13 12 5 11 6m-6 5 8 4" stroke="#e2faff" stroke-width="1.3"/>
+ <!-- Upper reservoir -->
+ <path d="M6 43l4-8 12-6 7 1 9-8 16-2 5-5 12-5 17-1 10-4 18 1-85 42z" fill="url(#reservoir)" stroke="#7cabc4"/>
+ <path d="M6 43l4-8 12-6 7 1 9-8 16-2 5-5 12-5 17-1 10-4 15 .5-11 2-13 4-16 1-14 7-5 3-13 2-11 8-8-1-10 5Z" fill="#afd6bd" stroke="#709d9e" stroke-width=".6"/>
+ <path d="M6 43l25 5-5 11-12-6z" fill="#acc2ce"/>
+ <path d="M21 39l12-4m18-6 9-4M41 30l9-3m11-5 5-2m2-1 9-4" stroke="white" stroke-width=".72"/>
+ <use href="#tree" x="12" y="38"/><use href="#tree" x="17" y="35"/><use href="#tree" x="40" y="23"/>
+ <!-- Dam and spillways -->
+ <path d="M33 44l87-41 4 7q2 18 20 33l-92 43-19-11Z" fill="url(#wall)"/>
+ <path d="M26 45l8-2 3 15 12 17 4 11-20-10-7-10z" fill="#a3bacc"/>
+ <path d="M120 3l6 3 2 15 9 14 10 7-8 5-11-8-6-17z" fill="#839fb5"/>
+ <path d="M105 19l5 13 13 15M112 16l4 13 13 15" stroke="#90aabd"/>
+ <use href="#sluice" x="42" y="43"/>
+ <use href="#sluice" x="58" y="35.5"/>
+ <use href="#sluice" x="74" y="28"/>
+ <use href="#sluice" x="90" y="20.5"/>
+ <use href="#buttress" x="39" y="43"/>
+ <use href="#buttress" x="55" y="35.5"/>
+ <use href="#buttress" x="71" y="28"/>
+ <use href="#buttress" x="87" y="20.5"/>
+ <use href="#buttress" x="103" y="13"/>
+ <path d="M26 44l94-43 7 4-94 43z" fill="#f9fcfd"/>
+ <path d="M33 48L127 5v4L33 52Z" fill="#9cb5c9"/>
+ <path d="M26 44l7 4v4l-7-4z" fill="#7895ac"/>
+ <path d="M30 44l91-41" stroke="#b5c1c8"/>
+ <path d="M34 46l92-42M34 46v3m14-9v3m16-10v3m16-11v3m16-10v3m16-11v3" stroke-width=".65"/>
+ <path d="M32 51l6-3 4 16 12 16-5 3-11-10z" fill="#e3edf2"/>
+ <path d="M29 51l4 1 5 21 11 10-14-7-6-12z" fill="#8ba9bc"/>
+ <path d="M51 84l6 3 8 3 6 6 5-2-10-10-11-5z" fill="#edf4f6"/>
+ <!-- Powerhouse -->
+ <path d="M101 70l47-23 29 15v11l-46 24-30-15z" fill="#8daabe"/>
+ <path d="M101 70l47-23 29 15-46 24z" fill="#eaf2f5"/>
+ <path d="M101 70l30 16v11l-30-15z" fill="#c5d5de"/>
+ <path d="M131 86l46-24v11l-46 24z" fill="#93afc2"/>
+ <path d="M107 84v-5q3-3 6 3v5m3 1v-5q3-3 6 3v5" fill="#365d7c"/>
+ <path d="M107 84l6 3 11 7-9-2zM116 88l6 3 10 6-8-1z" fill="#93d6ed" stroke="#e2fbff" stroke-width=".9"/>
+ <path d="M107 55l42-20 21 11v16l-42 21-21-11z" fill="#e9eff2"/>
+ <path d="M107 55l21 11v17l-21-11z" fill="#a9becc"/>
+ <path d="M108 57l19 10v3l-19-10z" fill="#5f889f"/>
+ <path d="M112 74v-9l10 5v9" fill="#557587"/>
+ <path d="M117 68v9m-4-9 8 4m-8-1 8 4" stroke="#b1c6d1" stroke-width=".6"/>
+ <path d="M105 54l42-20 12-1 13 12-44 22-12-11Z" fill="#d9e5eb"/>
+ <path d="M105 54l42-20 12-1-43 21z" fill="#f5f9fa"/>
+ <path d="M116 54l43-21 13 12-44 22Z" fill="#6d94ae"/>
+ <path d="M128 48l12 12m-3-16 12 12m-4-16 12 12m-4-16 12 12" stroke="#b6cfdb" stroke-width=".76"/>
+ <path d="M128 66l44-22v2l-44 22z" fill="#477992"/>
+ <use href="#window" x="132" y="69"/><use href="#window" x="140" y="65"/><use href="#window" x="148" y="61"/><use href="#window" x="156" y="57"/><use href="#window" x="164" y="53"/>
+ <!-- Transformer yard and transmission lines -->
+ <path d="M175 65l13-6 9 4-14 7z" fill="#d5e2ea"/>
+ <g stroke="#365775" stroke-width=".96">
+  <path d="M178 66l6-35 2-14 2 14 6 32m-13-13 10-10-8-7h6l-7 8 10 8-13 10m13-1-11-7 10-2m-7-18 4-5h-4l4 5"/>
+  <path d="M176 26l9-4h2l8 4zm-3 8 11-4h4l10 4zm-1 8 11-5h7l10 5z" fill="#e9f1f4"/>
+  <path d="M177 26v3m18-3v3m-21 5v3m23-3v3m-24 5v3m26-3v3"/>
+ </g>
+ <path d="M174 37Q154 29 129 11M177 29Q150 20 132 4M195 29q8 2 13-1m-11 9q7 2 11-1M199 45q4 1 9-1" stroke="#456683" stroke-width=".68"/>
+ <use href="#tree" x="16" y="62"/><use href="#tree" x="22" y="64"/><use href="#tree" x="26" y="71"/><use href="#tree" x="196" y="61"/>
+</svg>

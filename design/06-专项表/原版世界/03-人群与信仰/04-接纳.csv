@@ -1,0 +1,6 @@
+﻿状态ID,中文,门槛,来源
+violent_hostility,暴力对抗,0,game/common/acceptance_statuses/00_acceptance_statuses.txt
+cultural_erasure,文化抹除,20,game/common/acceptance_statuses/00_acceptance_statuses.txt
+open_prejudice,公开歧视,40,game/common/acceptance_statuses/00_acceptance_statuses.txt
+second_rate_citizen,二等公民,60,game/common/acceptance_statuses/00_acceptance_statuses.txt
+full_acceptance,完全接纳,80,game/common/acceptance_statuses/00_acceptance_statuses.txt

@@ -1,0 +1,13 @@
+﻿资源建筑ID,建筑名,州数,定额合计,已发现合计,待发现合计,定额和发现量合计
+building_coal_mine,煤矿,258,10345,0,0,10345
+building_copper_mine,铜矿,92,770,0,0,770
+building_fishing_wharf,渔业码头,371,2848,0,0,2848
+building_gold_field,金矿场,45,0,6,360,366
+building_gold_mine,金矿,31,91,0,0,91
+building_iron_mine,铁矿,295,7917,0,0,7917
+building_lead_mine,铅矿,124,2874,0,0,2874
+building_logging_camp,伐木营地,619,8334,0,0,8334
+building_oil_rig,油井,150,0,0,4757,4757
+building_rubber_plantation,橡胶种植园,123,0,174,1779,1953
+building_sulfur_mine,硫矿,108,3319,0,0,3319
+building_whaling_station,捕鲸站,77,305,0,0,305

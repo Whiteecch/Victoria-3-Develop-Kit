@@ -1,0 +1,1722 @@
+{
+  "sericulture": [
+    {
+      "label": "丝绸种植园吞吐量",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "building_silk_plantation_throughput_add"
+    }
+  ],
+  "enclosure": [],
+  "manufacturies": [],
+  "shaft_mining": [],
+  "cotton_gin": [
+    {
+      "label": "棉花种植园吞吐量",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "building_cotton_plantation_throughput_add"
+    }
+  ],
+  "lathe": [],
+  "distillation": [],
+  "steelworking": [],
+  "prospecting": [],
+  "crystal_glass": [],
+  "intensive_agriculture": [],
+  "fractional_distillation": [],
+  "canneries": [],
+  "watertube_boiler": [],
+  "atmospheric_engine": [],
+  "railways": [],
+  "chemical_bleaching": [],
+  "nitroglycerin": [
+    {
+      "label": "资源发现几率",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_resource_discovery_chance_mult"
+    }
+  ],
+  "bessemer_process": [],
+  "baking_powder": [],
+  "mechanized_workshops": [
+    {
+      "label": "规模经济等级上限",
+      "value": 10,
+      "unit": "",
+      "scale": 1,
+      "key": "building_economy_of_scale_level_cap_add"
+    }
+  ],
+  "mechanical_tools": [],
+  "improved_fertilizer": [],
+  "steam_donkey": [],
+  "dynamite": [
+    {
+      "label": "资源发现几率",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_resource_discovery_chance_mult"
+    }
+  ],
+  "rubber_mastication": [],
+  "rotary_valve_engine": [],
+  "reinforced_concrete": [
+    {
+      "label": "建造部门吞吐量",
+      "value": 15,
+      "unit": "%",
+      "scale": 100,
+      "key": "building_construction_sector_throughput_add"
+    }
+  ],
+  "threshing_machine": [],
+  "pumpjacks": [],
+  "aniline": [],
+  "open_hearth_process": [],
+  "vulcanization": [],
+  "vacuum_canning": [],
+  "shift_work": [
+    {
+      "label": "规模经济等级上限",
+      "value": 20,
+      "unit": "",
+      "scale": 1,
+      "key": "building_economy_of_scale_level_cap_add"
+    }
+  ],
+  "steel_railway_cars": [],
+  "electrical_generation": [],
+  "mechanized_farming": [],
+  "art_silk": [],
+  "automatic_bottle_blowers": [],
+  "conveyors": [],
+  "pasteurization": [],
+  "electric_railway": [],
+  "combustion_engine": [],
+  "pneumatic_tools": [
+    {
+      "label": "硬木产出量",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "goods_output_hardwood_mult"
+    },
+    {
+      "label": "建造部门吞吐量",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "building_construction_sector_throughput_add"
+    },
+    {
+      "label": "资源发现几率",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_resource_discovery_chance_mult"
+    }
+  ],
+  "nitrogen_fixation": [],
+  "electric_arc_process": [],
+  "steam_turbine": [],
+  "plastics": [],
+  "electrical_capacitors": [],
+  "radio": [],
+  "telephone": [],
+  "dough_rollers": [],
+  "flash_freezing": [],
+  "oil_turbine": [],
+  "arc_welding": [
+    {
+      "label": "主力舰最大建造进度",
+      "value": 20,
+      "unit": "",
+      "scale": 1,
+      "key": "country_ship_group_capital_ships_construction_progress_max_add"
+    }
+  ],
+  "compression_ignition": [],
+  "standing_army": [],
+  "navigation": [],
+  "drydocks": [],
+  "mandatory_service": [
+    {
+      "label": "可征召营队",
+      "value": 20,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_conscription_rate_mult"
+    },
+    {
+      "label": "陆军将领对国际地位的影响",
+      "value": 20,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_general_rank_impact_mult"
+    }
+  ],
+  "gunsmithing": [],
+  "artillery": [],
+  "military_drill": [
+    {
+      "label": "陆军每周经验获取",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "unit_experience_gain_mult"
+    }
+  ],
+  "napoleonic_warfare": [],
+  "admiralty": [],
+  "army_reserves": [
+    {
+      "label": "可征召营队",
+      "value": 20,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_conscription_rate_mult"
+    },
+    {
+      "label": "陆军将领对国际地位的影响",
+      "value": 20,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_general_rank_impact_mult"
+    }
+  ],
+  "line_infantry": [],
+  "paddle_steamer": [
+    {
+      "label": "对船体伤害",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "ship_hull_damage_mult"
+    },
+    {
+      "label": "对船员伤害",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "ship_crew_damage_mult"
+    }
+  ],
+  "field_works": [
+    {
+      "label": "陆军防御力",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "unit_army_defense_mult"
+    }
+  ],
+  "logistics": [
+    {
+      "label": "可征召营队",
+      "value": 20,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_conscription_rate_mult"
+    },
+    {
+      "label": "陆军将领对国际地位的影响",
+      "value": 20,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_general_rank_impact_mult"
+    }
+  ],
+  "triage": [],
+  "shell_gun": [],
+  "percussion_cap": [],
+  "rifling": [],
+  "general_staff": [],
+  "screw_frigate": [],
+  "power_of_the_purse": [
+    {
+      "label": "海军将领对国际地位的影响",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_admiral_rank_impact_mult"
+    }
+  ],
+  "hydraulic_cranes": [],
+  "modern_nursing": [],
+  "enlistment_offices": [
+    {
+      "label": "可征召营队",
+      "value": 20,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_conscription_rate_mult"
+    },
+    {
+      "label": "陆军将领对国际地位的影响",
+      "value": 20,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_general_rank_impact_mult"
+    }
+  ],
+  "electric_telegraph": [
+    {
+      "label": "伤亡对战争支持度的影响",
+      "value": -25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_war_support_casualties_mult"
+    }
+  ],
+  "military_statistics": [
+    {
+      "label": "每日组织度恢复",
+      "value": 20,
+      "unit": "%",
+      "scale": 100,
+      "key": "military_formation_organization_gain_mult"
+    }
+  ],
+  "repeaters": [],
+  "breech_loading_artillery": [],
+  "handcranked_machine_gun": [
+    {
+      "label": "击杀率",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "unit_kill_rate_add"
+    },
+    {
+      "label": "陆军防御力",
+      "value": 5,
+      "unit": "",
+      "scale": 1,
+      "key": "unit_army_defense_add"
+    }
+  ],
+  "self_propelled_torpedoes": [],
+  "monitor_tech": [],
+  "ironclad_tech": [],
+  "jeune_ecole": [
+    {
+      "label": "海军将领对国际地位的影响",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_admiral_rank_impact_mult"
+    }
+  ],
+  "floating_harbor": [],
+  "gantry_cranes": [
+    {
+      "label": "补给船补给容量",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "ship_ship_type_supply_ship_supply_capacity_mult"
+    }
+  ],
+  "trench_works": [],
+  "war_propaganda": [
+    {
+      "label": "士气损失",
+      "value": -5,
+      "unit": "%",
+      "scale": 100,
+      "key": "unit_morale_loss_mult"
+    },
+    {
+      "label": "可征召营队",
+      "value": 20,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_conscription_rate_mult"
+    },
+    {
+      "label": "战败对战争支持度的影响",
+      "value": -20,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_war_support_battles_decrease_mult"
+    },
+    {
+      "label": "战胜对战争支持度的影响",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_war_support_battles_increase_mult"
+    }
+  ],
+  "wargaming": [
+    {
+      "label": "陆军将领对国际地位的影响",
+      "value": 20,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_general_rank_impact_mult"
+    },
+    {
+      "label": "陆军进攻力",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "unit_army_offense_mult"
+    }
+  ],
+  "defense_in_depth": [
+    {
+      "label": "陆军防御力",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "unit_army_defense_mult"
+    }
+  ],
+  "bolt_action_rifles": [],
+  "automatic_machine_guns": [],
+  "submarine": [],
+  "destroyer": [],
+  "pre_dreadnought_tech": [],
+  "dreadnought_tech": [],
+  "sea_lane_strategies": [
+    {
+      "label": "海军将领对国际地位的影响",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_admiral_rank_impact_mult"
+    }
+  ],
+  "landing_craft": [],
+  "concrete_dockyards": [
+    {
+      "label": "主力舰最大建造进度",
+      "value": 10,
+      "unit": "",
+      "scale": 1,
+      "key": "country_ship_group_capital_ships_construction_progress_max_add"
+    },
+    {
+      "label": "补给船补给容量",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "ship_ship_type_supply_ship_supply_capacity_mult"
+    }
+  ],
+  "nco_training": [
+    {
+      "label": "陆军将领对国际地位的影响",
+      "value": 20,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_general_rank_impact_mult"
+    }
+  ],
+  "chemical_warfare": [],
+  "stormtroopers": [
+    {
+      "label": "击杀率",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "unit_kill_rate_add"
+    },
+    {
+      "label": "机械化步兵进攻力",
+      "value": 5,
+      "unit": "",
+      "scale": 1,
+      "key": "unit_combat_unit_type_mechanized_infantry_offense_add"
+    },
+    {
+      "label": "步兵班进攻力",
+      "value": 5,
+      "unit": "",
+      "scale": 1,
+      "key": "unit_combat_unit_type_squad_infantry_offense_add"
+    },
+    {
+      "label": "堑壕步兵进攻力",
+      "value": 5,
+      "unit": "",
+      "scale": 1,
+      "key": "unit_combat_unit_type_trench_infantry_offense_add"
+    }
+  ],
+  "concrete_fortifications": [
+    {
+      "label": "陆军防御力",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "unit_army_defense_mult"
+    }
+  ],
+  "mobile_armor": [],
+  "military_aviation": [],
+  "flamethrowers": [
+    {
+      "label": "击杀率",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "unit_kill_rate_add"
+    }
+  ],
+  "carrier_tech": [],
+  "battleship_tech": [],
+  "battlefleet_tactics": [
+    {
+      "label": "海军将领对国际地位的影响",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_admiral_rank_impact_mult"
+    }
+  ],
+  "urbanization": [
+    {
+      "label": "人口提供的基础设施上限",
+      "value": 40,
+      "unit": "",
+      "scale": 1,
+      "key": "state_infrastructure_from_population_max_add"
+    },
+    {
+      "label": "每十万人产生的基础设施",
+      "value": 2,
+      "unit": "",
+      "scale": 1,
+      "key": "state_infrastructure_from_population_add"
+    },
+    {
+      "label": "每周最大建造进度",
+      "value": 10,
+      "unit": "",
+      "scale": 1,
+      "key": "country_max_weekly_construction_progress_add"
+    },
+    {
+      "label": "建造部门等级上限",
+      "value": 10,
+      "unit": "",
+      "scale": 1,
+      "key": "state_building_construction_sector_max_level_add"
+    }
+  ],
+  "urban_planning": [
+    {
+      "label": "人口提供的基础设施上限",
+      "value": 20,
+      "unit": "",
+      "scale": 1,
+      "key": "state_infrastructure_from_population_max_add"
+    },
+    {
+      "label": "每十万人产生的基础设施",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "state_infrastructure_from_population_add"
+    },
+    {
+      "label": "每周最大建造进度",
+      "value": 5,
+      "unit": "",
+      "scale": 1,
+      "key": "country_max_weekly_construction_progress_add"
+    },
+    {
+      "label": "建造部门等级上限",
+      "value": 5,
+      "unit": "",
+      "scale": 1,
+      "key": "state_building_construction_sector_max_level_add"
+    }
+  ],
+  "rationalism": [
+    {
+      "label": "教育机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_schools_max_investment_add"
+    },
+    {
+      "label": "每级财富带来的受教育机会",
+      "value": 1,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_education_access_wealth_add"
+    }
+  ],
+  "tech_bureaucracy": [
+    {
+      "label": "执法机构投入上限",
+      "value": 2,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_police_max_investment_add"
+    }
+  ],
+  "currency_standards": [],
+  "democracy": [
+    {
+      "label": "社会保障机构投入上限",
+      "value": 2,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_social_security_max_investment_add"
+    }
+  ],
+  "romanticism": [
+    {
+      "label": "威望",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_prestige_mult"
+    }
+  ],
+  "international_trade": [],
+  "centralization": [
+    {
+      "label": "征税能力",
+      "value": 25,
+      "unit": "",
+      "scale": 1,
+      "key": "state_tax_capacity_add"
+    },
+    {
+      "label": "内务机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_home_affairs_max_investment_add"
+    },
+    {
+      "label": "地区整合速度",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_incorporation_speed_mult"
+    }
+  ],
+  "corporate_charters": [
+    {
+      "label": "免费公司特许",
+      "value": 2,
+      "unit": "",
+      "scale": 1,
+      "key": "country_free_charters_add"
+    },
+    {
+      "label": "公司数量上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_max_companies_add"
+    }
+  ],
+  "banking": [
+    {
+      "label": "铸币",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_minting_mult"
+    },
+    {
+      "label": "贷款利率",
+      "value": -2,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_loan_interest_rate_add"
+    },
+    {
+      "label": "贸易容量提供的贸易优势上限",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_max_trade_advantage_from_capacity_add"
+    }
+  ],
+  "academia": [
+    {
+      "label": "每级财富带来的受教育机会",
+      "value": 0.5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_education_access_wealth_add"
+    }
+  ],
+  "colonization": [
+    {
+      "label": "殖民事务机构投入上限",
+      "value": 2,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_colonial_affairs_max_investment_add"
+    },
+    {
+      "label": "对未受认可国家产生的恶名",
+      "value": -10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_infamy_generation_against_unrecognized_mult"
+    }
+  ],
+  "international_relations": [],
+  "law_enforcement": [
+    {
+      "label": "执法机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_police_max_investment_add"
+    }
+  ],
+  "stock_exchange": [
+    {
+      "label": "市场接入度的价格影响",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_market_access_price_impact"
+    }
+  ],
+  "medical_degrees": [
+    {
+      "label": "卫生系统机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_health_system_max_investment_add"
+    }
+  ],
+  "mass_communication": [
+    {
+      "label": "权威力",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_authority_mult"
+    },
+    {
+      "label": "每票政治力量",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_voting_power_mult"
+    }
+  ],
+  "empiricism": [
+    {
+      "label": "影响力",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_influence_mult"
+    },
+    {
+      "label": "恶名产生",
+      "value": -5,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_infamy_generation_mult"
+    },
+    {
+      "label": "每次外交博弈的行动力",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_diplomatic_play_maneuvers_mult"
+    },
+    {
+      "label": "教育机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_schools_max_investment_add"
+    },
+    {
+      "label": "每级财富带来的受教育机会",
+      "value": 0.5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_education_access_wealth_add"
+    }
+  ],
+  "egalitarianism": [
+    {
+      "label": "社会保障机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_social_security_max_investment_add"
+    },
+    {
+      "label": "识字率带来的生活水平期望",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "state_expected_sol_from_literacy"
+    }
+  ],
+  "pharmaceuticals": [
+    {
+      "label": "卫生系统机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_health_system_max_investment_add"
+    },
+    {
+      "label": "疫病暴发影响",
+      "value": -20,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_harvest_condition_disease_outbreak_impact_mult"
+    }
+  ],
+  "modern_sewerage": [
+    {
+      "label": "人口提供的基础设施上限",
+      "value": 20,
+      "unit": "",
+      "scale": 1,
+      "key": "state_infrastructure_from_population_max_add"
+    },
+    {
+      "label": "每十万人产生的基础设施",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "state_infrastructure_from_population_add"
+    },
+    {
+      "label": "每周最大建造进度",
+      "value": 5,
+      "unit": "",
+      "scale": 1,
+      "key": "country_max_weekly_construction_progress_add"
+    },
+    {
+      "label": "建造部门等级上限",
+      "value": 5,
+      "unit": "",
+      "scale": 1,
+      "key": "state_building_construction_sector_max_level_add"
+    },
+    {
+      "label": "污染对人群健康的危害减免",
+      "value": -10,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_pollution_reduction_health_mult"
+    },
+    {
+      "label": "洪灾影响",
+      "value": -10,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_harvest_condition_flood_impact_mult"
+    }
+  ],
+  "quinine": [
+    {
+      "label": "卫生系统机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_health_system_max_investment_add"
+    },
+    {
+      "label": "殖民事务机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_colonial_affairs_max_investment_add"
+    }
+  ],
+  "organized_sports": [
+    {
+      "label": "威望",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_prestige_mult"
+    }
+  ],
+  "central_archives": [
+    {
+      "label": "征税能力",
+      "value": 25,
+      "unit": "",
+      "scale": 1,
+      "key": "state_tax_capacity_add"
+    },
+    {
+      "label": "内务机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_home_affairs_max_investment_add"
+    },
+    {
+      "label": "地区整合速度",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_incorporation_speed_mult"
+    }
+  ],
+  "central_banking": [
+    {
+      "label": "铸币",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_minting_mult"
+    },
+    {
+      "label": "贷款利率",
+      "value": -2,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_loan_interest_rate_add"
+    },
+    {
+      "label": "贸易容量提供的贸易优势上限",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_max_trade_advantage_from_capacity_add"
+    }
+  ],
+  "joint_stock_companies": [
+    {
+      "label": "公司数量上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_max_companies_add"
+    },
+    {
+      "label": "每级建筑产生的城镇化",
+      "value": -10,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_urbanization_per_level_mult"
+    }
+  ],
+  "dialectics": [
+    {
+      "label": "教育机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_schools_max_investment_add"
+    }
+  ],
+  "psychiatry": [
+    {
+      "label": "影响力",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_influence_mult"
+    },
+    {
+      "label": "人口基础行政力开支",
+      "value": -5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_bureaucracy_population_base_cost_factor_mult"
+    },
+    {
+      "label": "恶名产生",
+      "value": -5,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_infamy_generation_mult"
+    },
+    {
+      "label": "每次外交博弈的行动力",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_diplomatic_play_maneuvers_mult"
+    }
+  ],
+  "realism": [
+    {
+      "label": "威望",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_prestige_mult"
+    }
+  ],
+  "nationalism": [
+    {
+      "label": "权威力",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_authority_mult"
+    },
+    {
+      "label": "每票政治力量",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_voting_power_mult"
+    },
+    {
+      "label": "降低本土恶名",
+      "value": "是",
+      "unit": "",
+      "scale": 1,
+      "key": "country_homeland_infamy_reduction_bool"
+    }
+  ],
+  "labor_movement": [
+    {
+      "label": "潜在鼓动者名额",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_agitator_slots_add"
+    },
+    {
+      "label": "工作场所安全部门机构投入上限",
+      "value": 3,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_workplace_safety_max_investment_add"
+    },
+    {
+      "label": "识字率带来的生活水平期望",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "state_expected_sol_from_literacy"
+    }
+  ],
+  "postal_savings": [
+    {
+      "label": "农民投资池贡献效率",
+      "value": 15,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_farmers_investment_pool_efficiency_mult"
+    },
+    {
+      "label": "店主投资池贡献效率",
+      "value": 15,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_shopkeepers_investment_pool_efficiency_mult"
+    },
+    {
+      "label": "官僚投资池贡献效率",
+      "value": 15,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_bureaucrats_investment_pool_efficiency_mult"
+    },
+    {
+      "label": "现金储备上限",
+      "value": 20,
+      "unit": "%",
+      "scale": 100,
+      "key": "building_cash_reserves_mult"
+    },
+    {
+      "label": "工程师投资池贡献效率",
+      "value": 15,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_engineers_investment_pool_efficiency_mult"
+    },
+    {
+      "label": "技工投资池贡献效率",
+      "value": 15,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_machinists_investment_pool_efficiency_mult"
+    }
+  ],
+  "human_rights": [
+    {
+      "label": "社会保障机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_social_security_max_investment_add"
+    },
+    {
+      "label": "废除奴隶制不产生恶名",
+      "value": "是",
+      "unit": "",
+      "scale": 1,
+      "key": "country_ban_slavery_no_infamy_bool"
+    }
+  ],
+  "feminism": [
+    {
+      "label": "社会保障机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_social_security_max_investment_add"
+    }
+  ],
+  "steel_frame_buildings": [
+    {
+      "label": "人口提供的基础设施上限",
+      "value": 20,
+      "unit": "",
+      "scale": 1,
+      "key": "state_infrastructure_from_population_max_add"
+    },
+    {
+      "label": "每十万人产生的基础设施",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "state_infrastructure_from_population_add"
+    },
+    {
+      "label": "每周最大建造进度",
+      "value": 5,
+      "unit": "",
+      "scale": 1,
+      "key": "country_max_weekly_construction_progress_add"
+    },
+    {
+      "label": "建造部门等级上限",
+      "value": 5,
+      "unit": "",
+      "scale": 1,
+      "key": "state_building_construction_sector_max_level_add"
+    },
+    {
+      "label": "洪灾影响",
+      "value": -5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_harvest_condition_flood_impact_mult"
+    }
+  ],
+  "civilizing_mission": [
+    {
+      "label": "殖民事务机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_colonial_affairs_max_investment_add"
+    },
+    {
+      "label": "对未受认可国家产生的恶名",
+      "value": -25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_infamy_generation_against_unrecognized_mult"
+    }
+  ],
+  "anarchism": [],
+  "socialism": [
+    {
+      "label": "工作场所安全部门机构投入上限",
+      "value": 2,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_workplace_safety_max_investment_add"
+    },
+    {
+      "label": "识字率带来的生活水平期望",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "state_expected_sol_from_literacy"
+    }
+  ],
+  "corporatism": [
+    {
+      "label": "来自政治运动的激进派",
+      "value": -10,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_radicals_from_political_movements_mult"
+    }
+  ],
+  "pan-nationalism": [
+    {
+      "label": "权威力",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_authority_mult"
+    },
+    {
+      "label": "支持分离主义的力度",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_support_separatism_strength_mult"
+    },
+    {
+      "label": "每票政治力量",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_voting_power_mult"
+    },
+    {
+      "label": "共同语言降低恶名",
+      "value": "是",
+      "unit": "",
+      "scale": 1,
+      "key": "country_shared_language_infamy_reduction_bool"
+    }
+  ],
+  "mutual_funds": [
+    {
+      "label": "铸币",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_minting_mult"
+    },
+    {
+      "label": "贷款利率",
+      "value": -2,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_loan_interest_rate_add"
+    },
+    {
+      "label": "贸易容量提供的贸易优势上限",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_max_trade_advantage_from_capacity_add"
+    }
+  ],
+  "investment_banks": [
+    {
+      "label": "免费公司特许",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_free_charters_add"
+    },
+    {
+      "label": "公司数量上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_max_companies_add"
+    },
+    {
+      "label": "每级建筑产生的城镇化",
+      "value": -15,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_urbanization_per_level_mult"
+    }
+  ],
+  "camera": [
+    {
+      "label": "威望",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_prestige_mult"
+    }
+  ],
+  "philosophical_pragmatism": [
+    {
+      "label": "影响力",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_influence_mult"
+    },
+    {
+      "label": "人口基础行政力开支",
+      "value": -5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_bureaucracy_population_base_cost_factor_mult"
+    },
+    {
+      "label": "恶名产生",
+      "value": -5,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_infamy_generation_mult"
+    },
+    {
+      "label": "每次外交博弈的行动力",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_diplomatic_play_maneuvers_mult"
+    },
+    {
+      "label": "识字率增长",
+      "value": 0.01,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_literacy_growth_add"
+    }
+  ],
+  "identification_documents": [
+    {
+      "label": "征税能力",
+      "value": 25,
+      "unit": "",
+      "scale": 1,
+      "key": "state_tax_capacity_add"
+    },
+    {
+      "label": "内务机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_home_affairs_max_investment_add"
+    },
+    {
+      "label": "地区整合速度",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_incorporation_speed_mult"
+    }
+  ],
+  "elevator": [
+    {
+      "label": "人口提供的基础设施上限",
+      "value": 20,
+      "unit": "",
+      "scale": 1,
+      "key": "state_infrastructure_from_population_max_add"
+    },
+    {
+      "label": "每十万人产生的基础设施",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "state_infrastructure_from_population_add"
+    },
+    {
+      "label": "每周最大建造进度",
+      "value": 5,
+      "unit": "",
+      "scale": 1,
+      "key": "country_max_weekly_construction_progress_add"
+    },
+    {
+      "label": "建造部门等级上限",
+      "value": 5,
+      "unit": "",
+      "scale": 1,
+      "key": "state_building_construction_sector_max_level_add"
+    }
+  ],
+  "zeppelins": [
+    {
+      "label": "市场接入度的价格影响",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_market_access_price_impact"
+    }
+  ],
+  "malaria_prevention": [
+    {
+      "label": "卫生系统机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_health_system_max_investment_add"
+    },
+    {
+      "label": "殖民事务机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_colonial_affairs_max_investment_add"
+    }
+  ],
+  "central_planning": [
+    {
+      "label": "征税能力",
+      "value": 25,
+      "unit": "",
+      "scale": 1,
+      "key": "state_tax_capacity_add"
+    },
+    {
+      "label": "政府分红效率",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_government_dividends_efficiency_add"
+    },
+    {
+      "label": "内务机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_home_affairs_max_investment_add"
+    },
+    {
+      "label": "地区整合速度",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_incorporation_speed_mult"
+    },
+    {
+      "label": "识字率增长",
+      "value": 0.02,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_literacy_growth_add"
+    }
+  ],
+  "political_agitation": [
+    {
+      "label": "权威力",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_authority_mult"
+    },
+    {
+      "label": "每票政治力量",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_voting_power_mult"
+    },
+    {
+      "label": "潜在鼓动者名额",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_agitator_slots_add"
+    },
+    {
+      "label": "识字率带来的生活水平期望",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "state_expected_sol_from_literacy"
+    }
+  ],
+  "international_exchange_standards": [
+    {
+      "label": "铸币",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_minting_mult"
+    },
+    {
+      "label": "贷款利率",
+      "value": -2,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_loan_interest_rate_add"
+    },
+    {
+      "label": "贸易容量提供的贸易优势上限",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_max_trade_advantage_from_capacity_add"
+    }
+  ],
+  "corporate_management": [
+    {
+      "label": "公司数量上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_max_companies_add"
+    },
+    {
+      "label": "每级建筑产生的城镇化",
+      "value": -25,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_urbanization_per_level_mult"
+    }
+  ],
+  "psychoanalysis": [
+    {
+      "label": "影响力",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_influence_mult"
+    },
+    {
+      "label": "人口基础行政力开支",
+      "value": -5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_bureaucracy_population_base_cost_factor_mult"
+    },
+    {
+      "label": "恶名产生",
+      "value": -5,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_infamy_generation_mult"
+    },
+    {
+      "label": "每次外交博弈的行动力",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_diplomatic_play_maneuvers_mult"
+    }
+  ],
+  "film": [
+    {
+      "label": "威望",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_prestige_mult"
+    }
+  ],
+  "multilateral_alliances": [
+    {
+      "label": "恶名产生",
+      "value": -25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_infamy_generation_mult"
+    },
+    {
+      "label": "每次外交博弈的行动力",
+      "value": 50,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_diplomatic_play_maneuvers_mult"
+    },
+    {
+      "label": "允许多个同盟",
+      "value": "是",
+      "unit": "",
+      "scale": 1,
+      "key": "country_allow_multiple_alliances_bool"
+    }
+  ],
+  "mass_surveillance": [
+    {
+      "label": "抵抗外部支持分离主义",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_support_separatism_resistance_mult"
+    },
+    {
+      "label": "征税能力",
+      "value": 25,
+      "unit": "",
+      "scale": 1,
+      "key": "state_tax_capacity_add"
+    },
+    {
+      "label": "内务机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_home_affairs_max_investment_add"
+    },
+    {
+      "label": "地区整合速度",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_incorporation_speed_mult"
+    }
+  ],
+  "antibiotics": [
+    {
+      "label": "卫生系统机构投入上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_institution_health_system_max_investment_add"
+    },
+    {
+      "label": "疫病暴发影响",
+      "value": -15,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_harvest_condition_disease_outbreak_impact_mult"
+    }
+  ],
+  "mass_propaganda": [
+    {
+      "label": "权威力",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_authority_mult"
+    },
+    {
+      "label": "支持分离主义的力度",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_support_separatism_strength_mult"
+    },
+    {
+      "label": "战败对战争支持度的影响",
+      "value": -20,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_war_support_battles_decrease_mult"
+    },
+    {
+      "label": "战胜对战争支持度的影响",
+      "value": 25,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_war_support_battles_increase_mult"
+    },
+    {
+      "label": "每票政治力量",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_voting_power_mult"
+    },
+    {
+      "label": "潜在鼓动者名额",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_agitator_slots_add"
+    },
+    {
+      "label": "无分离主义运动时可解放国家",
+      "value": "是",
+      "unit": "",
+      "scale": 1,
+      "key": "country_liberate_without_secession_movement_bool"
+    },
+    {
+      "label": "识字率带来的生活水平期望",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "state_expected_sol_from_literacy"
+    }
+  ],
+  "modern_financial_instruments": [
+    {
+      "label": "政府分红效率",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_government_dividends_efficiency_add"
+    },
+    {
+      "label": "铸币",
+      "value": 10,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_minting_mult"
+    },
+    {
+      "label": "贷款利率",
+      "value": -2,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_loan_interest_rate_add"
+    }
+  ],
+  "macroeconomics": [
+    {
+      "label": "市场接入度的价格影响",
+      "value": 5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_market_access_price_impact"
+    },
+    {
+      "label": "公司数量上限",
+      "value": 1,
+      "unit": "",
+      "scale": 1,
+      "key": "country_max_companies_add"
+    }
+  ],
+  "behaviorism": [
+    {
+      "label": "影响力",
+      "value": 50,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_influence_mult"
+    },
+    {
+      "label": "人口基础行政力开支",
+      "value": -5,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_bureaucracy_population_base_cost_factor_mult"
+    },
+    {
+      "label": "恶名产生",
+      "value": -5,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_infamy_generation_mult"
+    },
+    {
+      "label": "每次外交博弈的行动力",
+      "value": 50,
+      "unit": "%",
+      "scale": 100,
+      "key": "country_diplomatic_play_maneuvers_mult"
+    }
+  ],
+  "analytical_philosophy": [
+    {
+      "label": "识字率增长",
+      "value": 0.02,
+      "unit": "%",
+      "scale": 100,
+      "key": "state_literacy_growth_add"
+    }
+  ],
+  "paved_roads": [
+    {
+      "label": "居民汽车消费带来的基础设施",
+      "value": 0.25,
+      "unit": "",
+      "scale": 1,
+      "key": "state_infrastructure_from_automobiles_consumption_add"
+    }
+  ]
+}

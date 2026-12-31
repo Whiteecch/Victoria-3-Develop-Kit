@@ -1,0 +1,6 @@
+{"layer":"原版","kind":"mobilization_option_groups","id":"supplies","name":"补给","source":"A","version":"1.15.1","path":"military-data.js#groups","line":0,"operation":"结构","fields":{"id":"supplies","name":"补给"}}
+{"layer":"原版","kind":"mobilization_option_groups","id":"supplements","name":"补充物","source":"A","version":"1.15.1","path":"military-data.js#groups","line":0,"operation":"结构","fields":{"id":"supplements","name":"补充物"}}
+{"layer":"原版","kind":"mobilization_option_groups","id":"transport","name":"运输","source":"A","version":"1.15.1","path":"military-data.js#groups","line":0,"operation":"结构","fields":{"id":"transport","name":"运输"}}
+{"layer":"原版","kind":"mobilization_option_groups","id":"reconnaissance","name":"侦察","source":"A","version":"1.15.1","path":"military-data.js#groups","line":0,"operation":"结构","fields":{"id":"reconnaissance","name":"侦察"}}
+{"layer":"原版","kind":"mobilization_option_groups","id":"special_weapons","name":"支援装备","source":"A","version":"1.15.1","path":"military-data.js#groups","line":0,"operation":"结构","fields":{"id":"special_weapons","name":"支援装备"}}
+{"layer":"原版","kind":"mobilization_option_groups","id":"medic_support","name":"卫勤保障","source":"A","version":"1.15.1","path":"military-data.js#groups","line":0,"operation":"结构","fields":{"id":"medic_support","name":"卫勤保障"}}

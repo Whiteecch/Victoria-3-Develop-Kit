@@ -1,0 +1,5 @@
+{"layer":"旧版参照","kind":"eras","id":"era_1","name":"时代 1","source":"V","version":"1.13.11","path":"techs.json#techs","line":0,"operation":"仅旧版","fields":{"technology_cost":7500}}
+{"layer":"旧版参照","kind":"eras","id":"era_2","name":"时代 2","source":"V","version":"1.13.11","path":"techs.json#techs","line":0,"operation":"仅旧版","fields":{"technology_cost":10000}}
+{"layer":"旧版参照","kind":"eras","id":"era_3","name":"时代 3","source":"V","version":"1.13.11","path":"techs.json#techs","line":0,"operation":"仅旧版","fields":{"technology_cost":12500}}
+{"layer":"旧版参照","kind":"eras","id":"era_4","name":"时代 4","source":"V","version":"1.13.11","path":"techs.json#techs","line":0,"operation":"仅旧版","fields":{"technology_cost":15000}}
+{"layer":"旧版参照","kind":"eras","id":"era_5","name":"时代 5","source":"V","version":"1.13.11","path":"techs.json#techs","line":0,"operation":"仅旧版","fields":{"technology_cost":17500}}

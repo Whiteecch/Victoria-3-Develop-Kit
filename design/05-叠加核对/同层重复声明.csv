@@ -1,0 +1,68 @@
+﻿层,类型,键,次数,来源
+原版,history_diplomacy,DIPLOMACY,10,M common/history/diplomacy/00_embargos.txt:1
+原版,history_diplomacy,DIPLOMACY,10,M common/history/diplomacy/00_favors.txt:1
+原版,history_diplomacy,DIPLOMACY,10,M common/history/diplomacy/00_relations.txt:1
+原版,history_diplomacy,DIPLOMACY,10,M common/history/diplomacy/00_rivalries.txt:1
+原版,history_diplomacy,DIPLOMACY,10,M common/history/diplomacy/00_subject_relationships.txt:1
+原版,history_diplomacy,DIPLOMACY,10,M common/history/diplomacy/00_truces.txt:1
+原版,history_diplomacy,DIPLOMACY,10,M common/history/diplomacy/00_truces.txt:10
+原版,history_diplomacy,DIPLOMACY,10,M common/history/diplomacy/00_truces.txt:19
+原版,history_diplomacy,DIPLOMACY,10,M common/history/diplomacy/00_truces.txt:28
+原版,history_diplomacy,DIPLOMACY,10,M common/history/diplomacy/00_truces.txt:37
+脚本字典,api_targets,num_active_ships,2,D event_targets.log:42
+脚本字典,api_targets,num_active_ships_in_battle,2,D event_targets.log:48
+脚本字典,api_targets,num_active_ships_not_in_battle,2,D event_targets.log:54
+脚本字典,api_targets,num_non_destroyed_ships,2,D event_targets.log:60
+脚本字典,api_targets,num_non_destroyed_ships_in_battle,2,D event_targets.log:66
+脚本字典,api_targets,num_non_destroyed_ships_not_in_battle,2,D event_targets.log:72
+脚本字典,api_targets,num_ships,2,D event_targets.log:78
+脚本字典,api_targets,num_ships_in_battle,2,D event_targets.log:84
+脚本字典,api_targets,num_ships_not_in_battle,2,D event_targets.log:90
+脚本字典,api_targets,num_units,2,D event_targets.log:96
+脚本字典,api_targets,num_units_in_battle,2,D event_targets.log:102
+脚本字典,api_targets,num_units_not_in_battle,2,D event_targets.log:108
+脚本字典,api_targets,num_active_ships,2,D event_targets.log:139
+脚本字典,api_targets,num_active_ships_in_battle,2,D event_targets.log:144
+脚本字典,api_targets,num_active_ships_not_in_battle,2,D event_targets.log:149
+脚本字典,api_targets,num_non_destroyed_ships,2,D event_targets.log:154
+脚本字典,api_targets,num_non_destroyed_ships_in_battle,2,D event_targets.log:159
+脚本字典,api_targets,num_non_destroyed_ships_not_in_battle,2,D event_targets.log:164
+脚本字典,api_targets,num_ships,2,D event_targets.log:169
+脚本字典,api_targets,num_ships_in_battle,2,D event_targets.log:174
+脚本字典,api_targets,num_ships_not_in_battle,2,D event_targets.log:179
+脚本字典,api_targets,law_type,2,D event_targets.log:300
+脚本字典,api_targets,ship_group,2,D event_targets.log:492
+脚本字典,api_targets,identity,2,D event_targets.log:715
+脚本字典,api_targets,ideology,2,D event_targets.log:721
+脚本字典,api_targets,law_type,2,D event_targets.log:753
+脚本字典,api_targets,ship_group,2,D event_targets.log:866
+脚本字典,api_targets,num_units,2,D event_targets.log:929
+脚本字典,api_targets,num_units_in_battle,2,D event_targets.log:934
+脚本字典,api_targets,num_units_not_in_battle,2,D event_targets.log:939
+脚本字典,api_targets,num_pending_events,2,D event_targets.log:1380
+脚本字典,api_targets,num_pending_events,2,D event_targets.log:1386
+脚本字典,api_targets,ideology,2,D event_targets.log:1807
+脚本字典,api_targets,identity,2,D event_targets.log:1911
+Tech & Res,coat_of_arms,MAL,2,R common/coat_of_arms/coat_of_arms/ztr_africa.txt:275
+Tech & Res,coat_of_arms,MAD,2,R common/coat_of_arms/coat_of_arms/ztr_africa.txt:293
+Tech & Res,coat_of_arms,MAD,2,R common/coat_of_arms/coat_of_arms/ztr_vanilla_africa.txt:19
+Tech & Res,coat_of_arms,MAL,2,R common/coat_of_arms/coat_of_arms/ztr_vanilla_africa.txt:37
+Tech & Res,history_buildings,BUILDINGS,4,R common/history/buildings/elgar_opera.txt:1
+Tech & Res,history_buildings,BUILDINGS,4,R common/history/buildings/manzoni_printing.txt:1
+Tech & Res,history_buildings,BUILDINGS,4,R common/history/buildings/mr_buildings.txt:1
+Tech & Res,history_buildings,BUILDINGS,4,R common/history/buildings/ztr_buildings.txt:2
+Tech & Res,history_research,GLOBAL,2,R common/history/global/ztr_starting_technologies.txt:2
+Tech & Res,history_research,GLOBAL,2,R common/history/global/ztr_starting_technologies_historical.txt:3
+Tech & Res,named_colors,colors,3,R common/named_colors/ztr_goods_colors.txt:1
+Tech & Res,named_colors,colors,3,R common/named_colors/ztr_journal_entry_map_colors.txt:2
+Tech & Res,named_colors,colors,3,R common/named_colors/ztr_superstates_colors.txt:4
+Tech & Res,on_actions,on_game_started,2,R common/on_actions/ztr_airport_on_actions.txt:1
+Tech & Res,on_actions,on_yearly_pulse_country,2,R common/on_actions/ztr_extraction_on_actions.txt:4
+Tech & Res,on_actions,on_game_started,2,R common/on_actions/ztr_map_modes_on_actions.txt:3
+Tech & Res,on_actions,on_monthly_pulse,2,R common/on_actions/ztr_map_modes_on_actions.txt:9
+Tech & Res,on_actions,on_yearly_pulse,2,R common/on_actions/ztr_on_actions.txt:4
+Tech & Res,on_actions,on_yearly_pulse_country,2,R common/on_actions/ztr_on_actions.txt:254
+Tech & Res,on_actions,on_acquired_technology,2,R common/on_actions/ztr_on_actions.txt:686
+Tech & Res,on_actions,on_yearly_pulse,2,R common/on_actions/ztr_patent_on_actions.txt:3
+Tech & Res,on_actions,on_acquired_technology,2,R common/on_actions/ztr_patent_on_actions.txt:25
+Tech & Res,on_actions,on_monthly_pulse,2,R common/on_actions/ztr_rc_on_actions.txt:2

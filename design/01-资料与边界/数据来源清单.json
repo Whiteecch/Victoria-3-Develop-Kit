@@ -1,0 +1,2617 @@
+{
+ "base/Vic3MapCSharp/_Input/common/country_definitions/00_countries.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/country_definitions/00_countries.txt",
+  "sha256": "def918795a7db3ef90c6507855584ed33e6bc57dcb399988f3be0093eb7dca1c",
+  "bytes": 78662
+ },
+ "base/Vic3MapCSharp/_Input/common/country_definitions/01_africa.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/country_definitions/01_africa.txt",
+  "sha256": "8e120240995e46971b5b75f9bf6fd9a718eadb91894181f778cc026d464fbcf5",
+  "bytes": 28422
+ },
+ "base/Vic3MapCSharp/_Input/common/country_definitions/01_pacific_and_australasia.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/country_definitions/01_pacific_and_australasia.txt",
+  "sha256": "b9e8f5558060373835d731c333dd1f1bc53a175f500d1ca438a99544397b146d",
+  "bytes": 12207
+ },
+ "base/Vic3MapCSharp/_Input/common/country_definitions/99_dynamic.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/country_definitions/99_dynamic.txt",
+  "sha256": "d7827baaf6b6f53912204541888cefcc64309d52a2b03b9b51581655d32d80e7",
+  "bytes": 4502
+ },
+ "base/Vic3MapCSharp/_Input/common/cultures/00_cultures.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/cultures/00_cultures.txt",
+  "sha256": "f4573d6b536995b4ec3808d9388a2e4a026e33f8941fbf0367ec2bb05ca57606",
+  "bytes": 471583
+ },
+ "base/Vic3MapCSharp/_Input/common/geographic_regions/01_geographic_regions_europe.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/geographic_regions/01_geographic_regions_europe.txt",
+  "sha256": "de4dfdbcd76bdaed29739da4724b4377a3319557f978a077d4ffb8a3c01230a7",
+  "bytes": 7711
+ },
+ "base/Vic3MapCSharp/_Input/common/geographic_regions/02_geographic_regions_america.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/geographic_regions/02_geographic_regions_america.txt",
+  "sha256": "2c4820a5f0a81d6ba0776458daa5e2de4a3949ca0404daeef15442273a92e381",
+  "bytes": 4584
+ },
+ "base/Vic3MapCSharp/_Input/common/geographic_regions/03_geographic_regions_africa.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/geographic_regions/03_geographic_regions_africa.txt",
+  "sha256": "82005a2e57194899645578b4a5d059fc592972ac791dd4eb303c95bcf3f3eab6",
+  "bytes": 1447
+ },
+ "base/Vic3MapCSharp/_Input/common/geographic_regions/04_geographic_regions_asia.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/geographic_regions/04_geographic_regions_asia.txt",
+  "sha256": "009859fa67ca49839402dae03f9f3a1994c2e480f6eafda08dc6457a1d4cedb0",
+  "bytes": 6649
+ },
+ "base/Vic3MapCSharp/_Input/common/geographic_regions/05_geographic_regions_content.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/geographic_regions/05_geographic_regions_content.txt",
+  "sha256": "b467246e06b480eee6c8c4c2b6f944984d7cb4cb5ac8c35032e234562f77f1c8",
+  "bytes": 11012
+ },
+ "base/Vic3MapCSharp/_Input/common/geographic_regions/05_geographic_regions_seismic.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/geographic_regions/05_geographic_regions_seismic.txt",
+  "sha256": "a751ab968c67899f782f089deb95e98cdcb99766d46c489e61a7cfe9b4dfaad7",
+  "bytes": 1681
+ },
+ "base/Vic3MapCSharp/_Input/common/geographic_regions/06_new_strategic_regions.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/geographic_regions/06_new_strategic_regions.txt",
+  "sha256": "651cc50c1ecf1b1f776e7c5dbf81af79bc9f0d5f2c8caf0ea00db8f887f1e9c8",
+  "bytes": 4222
+ },
+ "base/Vic3MapCSharp/_Input/common/geographic_regions/06_old_strategic_regions.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/geographic_regions/06_old_strategic_regions.txt",
+  "sha256": "6e0dee27b862f09bde46f626ef0d4c28cb462cae6281c3a0ca62c574b91c2777",
+  "bytes": 17193
+ },
+ "base/Vic3MapCSharp/_Input/common/geographic_regions/07_geographic_regions_maritime.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/geographic_regions/07_geographic_regions_maritime.txt",
+  "sha256": "7bef9defb817b37ad034f8bc52226a3efbddaa1e8b9a25a450f8a1e807321096",
+  "bytes": 1518
+ },
+ "base/Vic3MapCSharp/_Input/common/history/diplomacy/00_embargos.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/history/diplomacy/00_embargos.txt",
+  "sha256": "fe064291d66074bc78047d77ac5cab37c2f7114ea829002ce3ba93da546c2ff9",
+  "bytes": 104
+ },
+ "base/Vic3MapCSharp/_Input/common/history/diplomacy/00_favors.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/history/diplomacy/00_favors.txt",
+  "sha256": "b9910feb07593fc7031b08a7bb48a3211e80a4095dc87ae56239902f460c28c7",
+  "bytes": 325
+ },
+ "base/Vic3MapCSharp/_Input/common/history/diplomacy/00_relations.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/history/diplomacy/00_relations.txt",
+  "sha256": "99387942cdadc3b16454c01db9cc23f59681d0e579f7fd5bad1f4cc6039ab66f",
+  "bytes": 13315
+ },
+ "base/Vic3MapCSharp/_Input/common/history/diplomacy/00_rivalries.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/history/diplomacy/00_rivalries.txt",
+  "sha256": "9a09bab808363ed9661f2cf3883d9134f8e86a7d7b9cda3785f863f7fbb16306",
+  "bytes": 873
+ },
+ "base/Vic3MapCSharp/_Input/common/history/diplomacy/00_subject_relationships.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/history/diplomacy/00_subject_relationships.txt",
+  "sha256": "feefb32d783379ab905d9ce51a2a150692bfcab73f1c07a30f003245c6c6e996",
+  "bytes": 11002
+ },
+ "base/Vic3MapCSharp/_Input/common/history/diplomacy/00_truces.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/history/diplomacy/00_truces.txt",
+  "sha256": "d37ff3e3dbd76a50d6640c1fd17f81739e920d2309bfd47b8af193e0b03587bc",
+  "bytes": 516
+ },
+ "base/Vic3MapCSharp/_Input/common/history/power_blocs/00_power_blocs.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/history/power_blocs/00_power_blocs.txt",
+  "sha256": "3d6e05fab4c47962f384b2a88cb439a7f31107ba52bb3f594cb5920cb0eb5a44",
+  "bytes": 3629
+ },
+ "base/Vic3MapCSharp/_Input/common/history/states/00_states.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/history/states/00_states.txt",
+  "sha256": "a00bd2b1b13488b399bb4d99f2b6dcc1c0d5c6f78d3c240448b47a894c82925f",
+  "bytes": 477329
+ },
+ "base/Vic3MapCSharp/_Input/common/strategic_regions/african_strategic_regions.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/strategic_regions/african_strategic_regions.txt",
+  "sha256": "8b8bd16d57f25c53a855c7307cea94c3824035dff1111505f214fad39f8e4de6",
+  "bytes": 2313
+ },
+ "base/Vic3MapCSharp/_Input/common/strategic_regions/east_asia_strategic_regions.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/strategic_regions/east_asia_strategic_regions.txt",
+  "sha256": "220b662fe36ba692338d8ddb217ef47b193b723dc28e37c5a4d6d0a456df8df0",
+  "bytes": 2761
+ },
+ "base/Vic3MapCSharp/_Input/common/strategic_regions/europe_strategic_regions.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/strategic_regions/europe_strategic_regions.txt",
+  "sha256": "1c4a54e6dc8bd8caa2079db47c07524ef2cbe17900b3861b82ba62e9ccc6973e",
+  "bytes": 7703
+ },
+ "base/Vic3MapCSharp/_Input/common/strategic_regions/north_america_strategic_regions.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/strategic_regions/north_america_strategic_regions.txt",
+  "sha256": "4ce977e0d1c341868b5105b322927e6967d217355126fd0e646bd11175dc4701",
+  "bytes": 2033
+ },
+ "base/Vic3MapCSharp/_Input/common/strategic_regions/south_america_strategic_regions.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/strategic_regions/south_america_strategic_regions.txt",
+  "sha256": "92fff7edb013f33a9bbe0641d8412abb0a618afabda18ce468297da9863b4556",
+  "bytes": 1352
+ },
+ "base/Vic3MapCSharp/_Input/common/strategic_regions/water_strategic_regions.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/strategic_regions/water_strategic_regions.txt",
+  "sha256": "3bce450032c0231581b3daf644c0abf9b8ed659fe449674df62fb6f4635a7aaf",
+  "bytes": 7116
+ },
+ "base/Vic3MapCSharp/_Input/common/strategic_regions/west_south_asia_strategic_regions.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/common/strategic_regions/west_south_asia_strategic_regions.txt",
+  "sha256": "64549538054c9647bd7776caa5544a3020f6b420cd6f9cfcd310afa2051f88c1",
+  "bytes": 2354
+ },
+ "base/Vic3MapCSharp/_Input/map_data/default.map": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/default.map",
+  "sha256": "a3470019f516b6c0942fa3c910dd036b8a0e5fd50f458746670de7346f80d669",
+  "bytes": 1424
+ },
+ "base/Vic3MapCSharp/_Input/map_data/province_terrains.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/province_terrains.txt",
+  "sha256": "22520e1c798b11f13e32905479151e19ead1da2dfca6ef01d38160f9016dfd82",
+  "bytes": 703617
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/00_west_europe.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/00_west_europe.txt",
+  "sha256": "c33370a052bfab2a0ed1895040ffcf02ae0adb71192006e516f895dbc052c133",
+  "bytes": 61305
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/01_south_europe.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/01_south_europe.txt",
+  "sha256": "21d55b662512aa74a6297bd711197554fa8f8663bd3a92774209482d9dc984ce",
+  "bytes": 45407
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/02_east_europe.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/02_east_europe.txt",
+  "sha256": "515b68a36d634a9fdadf7c415b1ac173459401c4c63a3d0a8f18d22074ccdcda",
+  "bytes": 15613
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/03_north_africa.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/03_north_africa.txt",
+  "sha256": "e030616f4dd5666b2459d869319c88c1a1b158efd9b7808ddd3681a8d80a5cfa",
+  "bytes": 49190
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/04_subsaharan_africa.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/04_subsaharan_africa.txt",
+  "sha256": "318258ee56cfa5f996a35557a1830d45fe4716bb7de1528574a314757d9b27f4",
+  "bytes": 80510
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/05_north_america.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/05_north_america.txt",
+  "sha256": "3416fef1fa9ddf21bebe7ea18afa1f1d30398bb00a0fda1aad8ee0980c5bb6c5",
+  "bytes": 166312
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/06_central_america.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/06_central_america.txt",
+  "sha256": "81e29a928905568241882be99cfef3d0d1d1147b5211b7e8ec7c4e7aacf2a0c0",
+  "bytes": 12720
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/07_south_america.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/07_south_america.txt",
+  "sha256": "1abc00b6fe9345ba0240f590f6fd3c7a12b4bd0d289d1a3b133345d797b58f7d",
+  "bytes": 78997
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/08_middle_east.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/08_middle_east.txt",
+  "sha256": "857f45fe62737591bad91bea5c15840634d0654a104e49e17939f03f7de9271c",
+  "bytes": 41821
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/09_central_asia.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/09_central_asia.txt",
+  "sha256": "6fbe894f5c5989084eadbd6508139fd8b9b4473af16bf85e8e8d9dbf54e6ab61",
+  "bytes": 26476
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/10_india.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/10_india.txt",
+  "sha256": "c331cb5357718534432ae1f9cbcd10f736a85b9c58baf5bee07812edbe3dd9c0",
+  "bytes": 35572
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/11_east_asia.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/11_east_asia.txt",
+  "sha256": "a02b1514e68e3cda44860cb2350daf628a5fa968211f56d8e470d9769ca34830",
+  "bytes": 78438
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/12_indonesia.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/12_indonesia.txt",
+  "sha256": "9f7000e19163342818e8cd4db7467a79b302372635daf2fbaf3ced0410f9b2fa",
+  "bytes": 28338
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/13_australasia.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/13_australasia.txt",
+  "sha256": "f84b34b0d9d4e0a20a7e81841e1adaa9ed5ba4952d5333aebfce72a8ce9dddc7",
+  "bytes": 30789
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/14_siberia.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/14_siberia.txt",
+  "sha256": "5f6f55e27ab53127c453cebfbd149e55b87ac611542c8bb48533e1eb426dfcac",
+  "bytes": 87412
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/15_russia.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/15_russia.txt",
+  "sha256": "3f2a6e84b681e06199b397d55b4bdb8cee6862993260cbe2a46e9e2db89dc9fe",
+  "bytes": 100311
+ },
+ "base/Vic3MapCSharp/_Input/map_data/state_regions/99_seas.txt": {
+  "url": "https://raw.githubusercontent.com/Licarious/Vic3MapCSharp/b4084663c7a9cdcf73a44ef127e7aa21b26da7c9/_Input/map_data/state_regions/99_seas.txt",
+  "sha256": "ed5172a46e41150fa7818367b619ea139babc214954a47211e9eea0b023ec412",
+  "bytes": 14040
+ },
+ "base/victoria3-encyclopedia/characters-data.js": {
+  "url": "https://raw.githubusercontent.com/producing-sow/victoria3-encyclopedia/1b282408f1424d153202703d25b8d60d8c988807/characters-data.js",
+  "sha256": "97fdc977a57fd530daeda36ed55fb0d348505fceeb06ab6ef4ca55e8f657b0e5",
+  "bytes": 4451155
+ },
+ "base/victoria3-encyclopedia/companies-data.js": {
+  "url": "https://raw.githubusercontent.com/producing-sow/victoria3-encyclopedia/1b282408f1424d153202703d25b8d60d8c988807/companies-data.js",
+  "sha256": "1a42fdd0f7fc0a3230041d8401034a8928a40e19375da54dcafaefc92a951652",
+  "bytes": 719004
+ },
+ "base/victoria3-encyclopedia/cultures-data.js": {
+  "url": "https://raw.githubusercontent.com/producing-sow/victoria3-encyclopedia/1b282408f1424d153202703d25b8d60d8c988807/cultures-data.js",
+  "sha256": "abd6526806bb357925f3e01d4660c058c1a020d67da3f955a63429bd9c8a21f1",
+  "bytes": 203391
+ },
+ "base/victoria3-encyclopedia/data.js": {
+  "url": "https://raw.githubusercontent.com/producing-sow/victoria3-encyclopedia/1b282408f1424d153202703d25b8d60d8c988807/data.js",
+  "sha256": "903e0568fd05f0c7d8cfec2f31dd157e8418014c98eaeb1da2811023eca65937",
+  "bytes": 259756
+ },
+ "base/victoria3-encyclopedia/geopolitics-data.js": {
+  "url": "https://raw.githubusercontent.com/producing-sow/victoria3-encyclopedia/1b282408f1424d153202703d25b8d60d8c988807/geopolitics-data.js",
+  "sha256": "7f06932440884f4e16504aceace0c52ca30b7bd5bff157ce245b55e98f57ccba",
+  "bytes": 4606231
+ },
+ "base/victoria3-encyclopedia/history/20261115-155517-601648-211f7b0b/source-hashes.json": {
+  "url": "https://raw.githubusercontent.com/producing-sow/victoria3-encyclopedia/1b282408f1424d153202703d25b8d60d8c988807/history/20261115-155517-601648-211f7b0b/source-hashes.json",
+  "sha256": "b4c904d7cdaf2c683086fd50de6ff8c5f0d89612c40f64d38015cb960a687aaa",
+  "bytes": 1038444
+ },
+ "base/victoria3-encyclopedia/laws-data.js": {
+  "url": "https://raw.githubusercontent.com/producing-sow/victoria3-encyclopedia/1b282408f1424d153202703d25b8d60d8c988807/laws-data.js",
+  "sha256": "5e68d1a5345cf09075a6eeb10fb56bea4eab215720816401b4f0db4bc60847ea",
+  "bytes": 818131
+ },
+ "base/victoria3-encyclopedia/map-data.js": {
+  "url": "https://raw.githubusercontent.com/producing-sow/victoria3-encyclopedia/1b282408f1424d153202703d25b8d60d8c988807/map-data.js",
+  "sha256": "c6780b54f3f2bd17ea48e5f1a0fa8a84f4d69fd4ce9b2c0609a3f3f5ed15620f",
+  "bytes": 2375196
+ },
+ "base/victoria3-encyclopedia/military-data.js": {
+  "url": "https://raw.githubusercontent.com/producing-sow/victoria3-encyclopedia/1b282408f1424d153202703d25b8d60d8c988807/military-data.js",
+  "sha256": "d9f01a3076562cb54464688adfe15dd6872fd32a9119146e2b03ac77ad20955e",
+  "bytes": 106730
+ },
+ "base/vic3-compendium/data/defines.json": {
+  "url": "https://raw.githubusercontent.com/HerdMoon/vic3-compendium/5a8361ae8332bae7eebcf89e1696bef89301bf07/data/defines.json",
+  "sha256": "28b838568b394003b66e50423ef9ac52c5a5baa8e0317b956d906da979783a3d",
+  "bytes": 138741
+ },
+ "base/vic3-compendium/data/econ_model.json": {
+  "url": "https://raw.githubusercontent.com/HerdMoon/vic3-compendium/5a8361ae8332bae7eebcf89e1696bef89301bf07/data/econ_model.json",
+  "sha256": "a6b537288c0b9cc37cee93da559e2dcfebff2f0c5a131754b9c6f06937cdf936",
+  "bytes": 77668
+ },
+ "base/vic3-compendium/data/events_jes.json": {
+  "url": "https://raw.githubusercontent.com/HerdMoon/vic3-compendium/5a8361ae8332bae7eebcf89e1696bef89301bf07/data/events_jes.json",
+  "sha256": "86d3c71cef188c4b55c0541131cc22be4a380255396612b076026afd3a7320ea",
+  "bytes": 10199778
+ },
+ "base/vic3-compendium/data/ideologies_igs.json": {
+  "url": "https://raw.githubusercontent.com/HerdMoon/vic3-compendium/5a8361ae8332bae7eebcf89e1696bef89301bf07/data/ideologies_igs.json",
+  "sha256": "e28e2e97c9c6212d7449251954abfde295fc8600e5cf00a7b762948df108a851",
+  "bytes": 478375
+ },
+ "base/vic3-compendium/data/ledgers.json": {
+  "url": "https://raw.githubusercontent.com/HerdMoon/vic3-compendium/5a8361ae8332bae7eebcf89e1696bef89301bf07/data/ledgers.json",
+  "sha256": "b5ac33ec7c4a002eab089736556d6332acfaf19b6a52c848b508601fbed7886c",
+  "bytes": 619134
+ },
+ "base/vic3-compendium/data/metrics.json": {
+  "url": "https://raw.githubusercontent.com/HerdMoon/vic3-compendium/5a8361ae8332bae7eebcf89e1696bef89301bf07/data/metrics.json",
+  "sha256": "b9a0b49f63806d879ad46fe04c0c5a09e7b0cab40410ef84c4d436c07d267604",
+  "bytes": 1397338
+ },
+ "base/vic3-compendium/data/pop_economy.json": {
+  "url": "https://raw.githubusercontent.com/HerdMoon/vic3-compendium/5a8361ae8332bae7eebcf89e1696bef89301bf07/data/pop_economy.json",
+  "sha256": "fe1ca470d1d0781fc76fadc0d6fb8642517f0779f380446c306d5b99747816fc",
+  "bytes": 67203
+ },
+ "base/vic3-compendium/data/treaty_articles.json": {
+  "url": "https://raw.githubusercontent.com/HerdMoon/vic3-compendium/5a8361ae8332bae7eebcf89e1696bef89301bf07/data/treaty_articles.json",
+  "sha256": "29d7e5c6f764678feb0c08d7025f60a59f6cdf8eeaa0b9b9ebc0ec470745b9ae",
+  "bytes": 254609
+ },
+ "base/Vic3database/site/explorable-real-world-resources/data-regions-vanilla.js": {
+  "url": "https://raw.githubusercontent.com/Schimotzki/Vic3database/8281a037d81b3829f9b51db84f0edae8aea7580f/site/explorable-real-world-resources/data-regions-vanilla.js",
+  "sha256": "c80a80d43cc4a08c16c35c54d5f5c42b0dedbefbee87ef22a2635eae3ec620a1",
+  "bytes": 200188
+ },
+ "base/Vic3database/site/seo-meta/meta-vic3.json": {
+  "url": "https://raw.githubusercontent.com/Schimotzki/Vic3database/8281a037d81b3829f9b51db84f0edae8aea7580f/site/seo-meta/meta-vic3.json",
+  "sha256": "636b2b43c65dcbce15ea119a95f60500191d7f1d03a2ef05862afae00cee0e4b",
+  "bytes": 3345868
+ },
+ "base/Vic3database/site/versions/1.15.3/data-pops.js": {
+  "url": "https://raw.githubusercontent.com/Schimotzki/Vic3database/8281a037d81b3829f9b51db84f0edae8aea7580f/site/versions/1.15.3/data-pops.js",
+  "sha256": "78c16b3c3374bb81ee8c57cd3316b819191d39bba8d96cac30caac60a224bc47",
+  "bytes": 62578
+ },
+ "base/Vic3database/site/versions/1.15.3/locale-pops.zh-Hans.js": {
+  "url": "https://raw.githubusercontent.com/Schimotzki/Vic3database/8281a037d81b3829f9b51db84f0edae8aea7580f/site/versions/1.15.3/locale-pops.zh-Hans.js",
+  "sha256": "0fa713dd13e8869bd0cb2b51732166fa507ff4d7829d8f224a998d969dd382fd",
+  "bytes": 13438
+ },
+ "mod/.metadata/changelogs.md": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/.metadata/changelogs.md",
+  "sha256": "1fc4754328bade6fbd141ddcfac74fac11441ab3f97c12cf59167b62f10bedbb",
+  "bytes": 12188
+ },
+ "mod/.metadata/metadata.json": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/.metadata/metadata.json",
+  "sha256": "cb30b678502a40e9abcd79b502c67ef7a109ddca31cc510ba9eaedc766f99598",
+  "bytes": 653
+ },
+ "mod/.metadata/states_list.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/.metadata/states_list.txt",
+  "sha256": "56017a1f93890cb210bcf81a08a210e74d0d5ba11777439b8ef5271042d9dd73",
+  "bytes": 18453
+ },
+ "mod/common/ai_strategies/ztr_admin_strategies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/ai_strategies/ztr_admin_strategies.txt",
+  "sha256": "b7e6e38356999194c6ba909e720c1e9104b57271eaa8076c24e33b820b92963f",
+  "bytes": 15538
+ },
+ "mod/common/ai_strategies/ztr_default_strategy.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/ai_strategies/ztr_default_strategy.txt",
+  "sha256": "0470cc4ce1bc7ffcf818ce531deb6908e2aadd53b4f64591a77179efdfa2e589",
+  "bytes": 33006
+ },
+ "mod/common/ai_strategies/ztr_diplomatic_strategies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/ai_strategies/ztr_diplomatic_strategies.txt",
+  "sha256": "bef71a7f857627065c9da5d8850e4eb84171f4571653f2b1aa1b5364cebfbe6b",
+  "bytes": 14796
+ },
+ "mod/common/amendments/ztrpol_vanilla_amendments.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/amendments/ztrpol_vanilla_amendments.txt",
+  "sha256": "ad5a833edea6de7e7f2c5e74d674c1c821cadd29c3f63718b3d0d084839f2c2d",
+  "bytes": 5893
+ },
+ "mod/common/buildings/ztr_digital_buildings.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/buildings/ztr_digital_buildings.txt",
+  "sha256": "e3d4efc25108bde5581739e4558f1d2715511c70a12cf2114f2bec2ab8800860",
+  "bytes": 4438
+ },
+ "mod/common/buildings/ztr_energy_buildings.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/buildings/ztr_energy_buildings.txt",
+  "sha256": "18133785c8202af31901040861b4c7e047c59f1c4952e77254d59c5f8c37cd08",
+  "bytes": 11189
+ },
+ "mod/common/buildings/ztr_industrial_buildings.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/buildings/ztr_industrial_buildings.txt",
+  "sha256": "e7b02fa87c1904e51ad53ca658b45c70be93379d3d1bb6b7e8691793d35fe9ff",
+  "bytes": 7637
+ },
+ "mod/common/buildings/ztr_mr_buildings.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/buildings/ztr_mr_buildings.txt",
+  "sha256": "6098d92f47bf8d2e4bf8e8a3f0652aa83c147c1e5dfa3e44845b999fe8072a90",
+  "bytes": 957
+ },
+ "mod/common/buildings/ztr_mr_modified_buildings.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/buildings/ztr_mr_modified_buildings.txt",
+  "sha256": "96d1dd8c532ca5586e0e22a21616119d7998697a759aeab84dac62c588835dff",
+  "bytes": 4702
+ },
+ "mod/common/buildings/ztr_resources_buildings.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/buildings/ztr_resources_buildings.txt",
+  "sha256": "0785b33e8cb47a72e930bc420c621ffb5ce5b2989e1eb7b8ce8487c2124b4451",
+  "bytes": 6026
+ },
+ "mod/common/buildings/ztr_unique_buildings.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/buildings/ztr_unique_buildings.txt",
+  "sha256": "374359c6bedba68dc059b473ca259d7bff08b475227f8d725f2dec7cf7f00fca",
+  "bytes": 3514
+ },
+ "mod/common/buildings/ztr_vanilla_modified_buildings.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/buildings/ztr_vanilla_modified_buildings.txt",
+  "sha256": "e8d85184a5586ce6783e362a4ece7b7d907336476fd6aefe276c051c9e3ff065",
+  "bytes": 7313
+ },
+ "mod/common/buildings/ztr_vanilla_optimization_buildings.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/buildings/ztr_vanilla_optimization_buildings.txt",
+  "sha256": "4437df08aee8eb23f6b4d82f1ad03e9f7cf001dbf2a7b9b5a18cdfedfd018a3d",
+  "bytes": 4081
+ },
+ "mod/common/building_groups/ztr_building_groups.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/building_groups/ztr_building_groups.txt",
+  "sha256": "98b44bc38744536f7cd8113429b9806cb811461a9a704800db2633388ccb418f",
+  "bytes": 3314
+ },
+ "mod/common/building_groups/ztr_modified_mr_building_groups.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/building_groups/ztr_modified_mr_building_groups.txt",
+  "sha256": "4e49ca5622431a5fa34a414ee3329c80204cf48382cac4123167a4270981104d",
+  "bytes": 444
+ },
+ "mod/common/building_groups/ztr_mr_building_groups.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/building_groups/ztr_mr_building_groups.txt",
+  "sha256": "c250af34746728a618540bdcd120ee793809ebcc06194d5a40479655cd5c12c5",
+  "bytes": 400
+ },
+ "mod/common/buy_packages/ztr_buy_packages.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/buy_packages/ztr_buy_packages.txt",
+  "sha256": "46552d6d2b32e8d73c489b127041bcef3e30c8a6045522af0de34432600dfe3e",
+  "bytes": 6553
+ },
+ "mod/common/coat_of_arms/coat_of_arms/ztr_africa.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/coat_of_arms/coat_of_arms/ztr_africa.txt",
+  "sha256": "cd5438bbeda22fd814f9f4eee5c115aca6144ab7af1bb98c11a956cc45bbc72b",
+  "bytes": 5012
+ },
+ "mod/common/coat_of_arms/coat_of_arms/ztr_china_civil_war.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/coat_of_arms/coat_of_arms/ztr_china_civil_war.txt",
+  "sha256": "1a4d37dae2c9bd25e40bfe71a4cac780167d15b5c3077386f0db37574108ec48",
+  "bytes": 1891
+ },
+ "mod/common/coat_of_arms/coat_of_arms/ztr_guianas.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/coat_of_arms/coat_of_arms/ztr_guianas.txt",
+  "sha256": "fcfeaae115bcc9d90f9c724d2bc47911797b58d7f40ce421ac852ac83e6ad09f",
+  "bytes": 296
+ },
+ "mod/common/coat_of_arms/coat_of_arms/ztr_oceania.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/coat_of_arms/coat_of_arms/ztr_oceania.txt",
+  "sha256": "c68653bb17189b5d89fc67a2382b14cc9ecc4ab379352a5837df2a0c4c228d4f",
+  "bytes": 159
+ },
+ "mod/common/coat_of_arms/coat_of_arms/ztr_power_bloc.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/coat_of_arms/coat_of_arms/ztr_power_bloc.txt",
+  "sha256": "da28008778e6ae870543eac851e8c49e47d890028f65f1a6660253f8aabaf1c5",
+  "bytes": 1280
+ },
+ "mod/common/coat_of_arms/coat_of_arms/ztr_superstates_countries.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/coat_of_arms/coat_of_arms/ztr_superstates_countries.txt",
+  "sha256": "db5f201bccc3247ae13980e34e2b633e67b0a5abf8abde257ebac03d9389e817",
+  "bytes": 10342
+ },
+ "mod/common/coat_of_arms/coat_of_arms/ztr_vanilla_africa.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/coat_of_arms/coat_of_arms/ztr_vanilla_africa.txt",
+  "sha256": "46981d6c426f6f8365f214a690234c63ccd2ae959611937e83ae05a64342bb41",
+  "bytes": 1053
+ },
+ "mod/common/coat_of_arms/template_lists/ztr_coa_templates.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/coat_of_arms/template_lists/ztr_coa_templates.txt",
+  "sha256": "c42cb2e796f6b756cad77a8f4ad5f55e602153a1fa4ce37ffc87f235d6e439b0",
+  "bytes": 12145
+ },
+ "mod/common/combat_unit_types/ztr_artillery_combat_unit_types.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/combat_unit_types/ztr_artillery_combat_unit_types.txt",
+  "sha256": "424828ca0e1faa6be434c302efe81d6730593e54d3eb20d18dbcf5bda5dcb2cc",
+  "bytes": 2993
+ },
+ "mod/common/combat_unit_types/ztr_infantry_combat_unit_types.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/combat_unit_types/ztr_infantry_combat_unit_types.txt",
+  "sha256": "c644ed3b56393da3242fe311f59c01cd41f46887fba1383166a298dcb1abb916",
+  "bytes": 6653
+ },
+ "mod/common/combat_unit_types/ztr_tank_combat_unit_types.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/combat_unit_types/ztr_tank_combat_unit_types.txt",
+  "sha256": "848632db1761d07edd0a77f2480a556cd9125be2bc37027327b9aef0ae5bbb27",
+  "bytes": 4188
+ },
+ "mod/common/company_types/ztr_99_basic_companies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_99_basic_companies.txt",
+  "sha256": "709e2e4655f985e6869ddf97d6c0bd52289f70843674b54d1105e3070a8bd44e",
+  "bytes": 13388
+ },
+ "mod/common/company_types/ztr_airline_companies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_airline_companies.txt",
+  "sha256": "947c9ad704358bb6bcea8c57984c4458c8ee2d8900dca7ee88e2c30ae98a0f05",
+  "bytes": 20762
+ },
+ "mod/common/company_types/ztr_automotive_companies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_automotive_companies.txt",
+  "sha256": "e8ca9ba8abc85124e80dae365ec03f74e814600512754d6b6ecf141168e8b9cb",
+  "bytes": 26685
+ },
+ "mod/common/company_types/ztr_companies_africa.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_africa.txt",
+  "sha256": "60361cbaa964fc414a48729682983a3af710ced95deb04b7cff60ed4e5ab79e6",
+  "bytes": 120
+ },
+ "mod/common/company_types/ztr_companies_americas.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_americas.txt",
+  "sha256": "382b67a287a79fd0a3d145c9f86468ca11155f45d9870aab1a54e1d5d2bbaf2b",
+  "bytes": 816
+ },
+ "mod/common/company_types/ztr_companies_asia.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_asia.txt",
+  "sha256": "52f3148565a7de0441ea8491fdafcce396c517b78bf9f9d4ca8c60608fe57e2c",
+  "bytes": 538
+ },
+ "mod/common/company_types/ztr_companies_austria_hungary.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_austria_hungary.txt",
+  "sha256": "5ffd207f75833d9a68d3bbf36f56b3ae342c19b19378fbc8a353ab10f9e000f4",
+  "bytes": 547
+ },
+ "mod/common/company_types/ztr_companies_china.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_china.txt",
+  "sha256": "6f097809c437133c5effd4c38553277f01c7a0b663fc982b5e4df583988f724c",
+  "bytes": 345
+ },
+ "mod/common/company_types/ztr_companies_cots.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_cots.txt",
+  "sha256": "9bfc14fa3d960be931d430c16adef062e7b1649c85a655b4427a436bc171084b",
+  "bytes": 423
+ },
+ "mod/common/company_types/ztr_companies_europe.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_europe.txt",
+  "sha256": "67ff6d22587f5f7c6cdc1a48a004cb17a7bf2215bd63400b0ec8f06a567f5cfd",
+  "bytes": 4298
+ },
+ "mod/common/company_types/ztr_companies_france.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_france.txt",
+  "sha256": "1df6ce4184835c2de67ded4e0b910029cf992d9325b5af7803bf82f7bbbcb6cd",
+  "bytes": 2171
+ },
+ "mod/common/company_types/ztr_companies_germany.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_germany.txt",
+  "sha256": "5cf1eff3ec21926488c7939c24c327e690c25e8572b5f11cb692ff8db8ed0ac8",
+  "bytes": 832
+ },
+ "mod/common/company_types/ztr_companies_great_britain.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_great_britain.txt",
+  "sha256": "1b8441a9faedd2d81e9cbe468c27960a3c1943e0b50de5a93a124723bdf3af8a",
+  "bytes": 1798
+ },
+ "mod/common/company_types/ztr_companies_ip2.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_ip2.txt",
+  "sha256": "1c415d24703a32c0a63fc01c682346a1663f761d18326c45925bed8ab361001f",
+  "bytes": 342
+ },
+ "mod/common/company_types/ztr_companies_ip3.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_ip3.txt",
+  "sha256": "ad9ef0beb60e9b7aa92033f834a9d5fb5ff50b92fb52220d990c774a1c97ca84",
+  "bytes": 173
+ },
+ "mod/common/company_types/ztr_companies_ip4.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_ip4.txt",
+  "sha256": "6241ffddf5b7059a5bdf46fd1210e1142d53442e331fdb8d3a90d2104c7b2080",
+  "bytes": 395
+ },
+ "mod/common/company_types/ztr_companies_ip5.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_ip5.txt",
+  "sha256": "a5feeedc2786237dcf566f488e4b2badf5ed74f08f58d69d73a9e40f55009752",
+  "bytes": 138
+ },
+ "mod/common/company_types/ztr_companies_italy.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_italy.txt",
+  "sha256": "809f6d83479399b94654e41fde0fd51242bf384b3c114be921bf608c7610c346",
+  "bytes": 410
+ },
+ "mod/common/company_types/ztr_companies_japan.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_japan.txt",
+  "sha256": "9647d5183fe18848fd99a4f6d5b33a4e37d4e269f4f391efd338824130a67752",
+  "bytes": 1767
+ },
+ "mod/common/company_types/ztr_companies_russia.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_russia.txt",
+  "sha256": "577cbac952f85fc033882b249e4580ade9b2637b145aef73868c1ee44671a288",
+  "bytes": 505
+ },
+ "mod/common/company_types/ztr_companies_soi.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_soi.txt",
+  "sha256": "4a373b1cbef5165489b68aa6a2bee28abe3b1b3778c4cd6771992c021a0a56a4",
+  "bytes": 1110
+ },
+ "mod/common/company_types/ztr_companies_totally_normal.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_totally_normal.txt",
+  "sha256": "654d8b47a808acccbc4cc858b19b902e473214ee4679acfd30961f4ae8d0fc42",
+  "bytes": 151
+ },
+ "mod/common/company_types/ztr_companies_usa.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_companies_usa.txt",
+  "sha256": "0a0b01e1ae791461ff471e43db3412bc183213cff380fc75bd9f803265c8217f",
+  "bytes": 3340
+ },
+ "mod/common/company_types/ztr_comunication_companies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_comunication_companies.txt",
+  "sha256": "ac5e6cdcf7c0d709c77db59ff09e784cf37ed44e438e934f256608343f51b47a",
+  "bytes": 16084
+ },
+ "mod/common/company_types/ztr_consulting_firm_companies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_consulting_firm_companies.txt",
+  "sha256": "dede31b03eae166722926de959b7eddbdaa162c52cce88012f95a928d87b93c0",
+  "bytes": 8245
+ },
+ "mod/common/company_types/ztr_cosmetics_companies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_cosmetics_companies.txt",
+  "sha256": "e77a101214b25fcc1d7692c1d496ab48a7811657771a520230cd3d8fd87b0501",
+  "bytes": 8509
+ },
+ "mod/common/company_types/ztr_digital_media_industry.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_digital_media_industry.txt",
+  "sha256": "900decac88d9362f1ca8b975080ff17a28f67dfb602a3e50a2c827eb3e218ff7",
+  "bytes": 15219
+ },
+ "mod/common/company_types/ztr_ecommerce_companies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_ecommerce_companies.txt",
+  "sha256": "34dd0cc8e64f07091d534874fa0362457df78770c1e31eb8610c5b7a578d2e5f",
+  "bytes": 5406
+ },
+ "mod/common/company_types/ztr_entertainment_companies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_entertainment_companies.txt",
+  "sha256": "194215cc5a9d5367af5f70d38fa568c5f60e1450a94a511d323c1569622a1059",
+  "bytes": 11763
+ },
+ "mod/common/company_types/ztr_furniture_companies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_furniture_companies.txt",
+  "sha256": "8afe30a7c82eeda32ff08371753f54e104195d15a373b59b9861feff8d8b386d",
+  "bytes": 16194
+ },
+ "mod/common/company_types/ztr_mining_companies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_mining_companies.txt",
+  "sha256": "fc12a72574e2946e46453eaa8c432a453c9dff6b5eed9bc6542e499738cf37d1",
+  "bytes": 18839
+ },
+ "mod/common/company_types/ztr_oil_gas_companies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_oil_gas_companies.txt",
+  "sha256": "23a86b3e7f79e00fb62b2f103ceefdf5a72d7f43163c60a76d49ebc08d878100",
+  "bytes": 11046
+ },
+ "mod/common/company_types/ztr_pharma_companies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_pharma_companies.txt",
+  "sha256": "5a201da1de7f145745c0c9c6038f660489e79351ded68eb3b06affcc12720c72",
+  "bytes": 15401
+ },
+ "mod/common/company_types/ztr_tech_companies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_tech_companies.txt",
+  "sha256": "0b5d4ad72a5c9f795ee109417db337046db3f651dde1f466f900fdb59faa07f4",
+  "bytes": 24694
+ },
+ "mod/common/company_types/ztr_textile_companies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/company_types/ztr_textile_companies.txt",
+  "sha256": "92d37c5795536f1e39b3a80139c365c98cc1687b976952ecdde88939f91e872f",
+  "bytes": 17407
+ },
+ "mod/common/country_definitions/ztr_china_civil_war_countries.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/country_definitions/ztr_china_civil_war_countries.txt",
+  "sha256": "65fee63045d1fea4fac2babfd81a97118b0e24e8fca4e9b86f5a7164ea407e52",
+  "bytes": 429
+ },
+ "mod/common/country_definitions/ztr_countries.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/country_definitions/ztr_countries.txt",
+  "sha256": "c6c3dc8277bcb5fdf772be4428fe42b640f9646b871152334741011d72868ebd",
+  "bytes": 5653
+ },
+ "mod/common/country_definitions/ztr_superstates.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/country_definitions/ztr_superstates.txt",
+  "sha256": "ec90b220340195e17c1ac97253aa8d2237d56efe7582cffa9f86a220c4816f8d",
+  "bytes": 3830
+ },
+ "mod/common/customizable_localization/ztrpol_ig_pole_loc.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/customizable_localization/ztrpol_ig_pole_loc.txt",
+  "sha256": "892e5a771f737d74525ee1ca8ccec100366756cdc5a4744e64bd04871bd87950",
+  "bytes": 6702
+ },
+ "mod/common/customizable_localization/ztrpol_index_names.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/customizable_localization/ztrpol_index_names.txt",
+  "sha256": "861e1f4cbf36922f7b716ab6fce39297da1ec182996f88ccb941f42624de424b",
+  "bytes": 1636
+ },
+ "mod/common/customizable_localization/ztr_china_loc.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/customizable_localization/ztr_china_loc.txt",
+  "sha256": "d207c23d2f080f94e4d2f12f8ebd0cb74f67e512e064de33461044e16b678faa",
+  "bytes": 1878
+ },
+ "mod/common/customizable_localization/ztr_demography_flavour.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/customizable_localization/ztr_demography_flavour.txt",
+  "sha256": "2eb7326fbe58040499da9c83db06760a87455f624b9e8d837c3c3fda63b15ea7",
+  "bytes": 2012
+ },
+ "mod/common/customizable_localization/ztr_development_loc.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/customizable_localization/ztr_development_loc.txt",
+  "sha256": "b67f1a7ffa5e369d1024705fbe37dcf694df95fb8bde46da6f57a47ba8439270",
+  "bytes": 3693
+ },
+ "mod/common/customizable_localization/ztr_global_warming_ordered_list.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/customizable_localization/ztr_global_warming_ordered_list.txt",
+  "sha256": "07862bc38181df0be420860b31ee18e8ccde33505f198c3996d05f5c9a8ee93f",
+  "bytes": 3603
+ },
+ "mod/common/customizable_localization/ztr_hurricane_names.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/customizable_localization/ztr_hurricane_names.txt",
+  "sha256": "96a1ec8a6a6febbe65765fccd036600b0f64062205ec6e58316eae6428396611",
+  "bytes": 5579
+ },
+ "mod/common/customizable_localization/ztr_licence_custom_loc.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/customizable_localization/ztr_licence_custom_loc.txt",
+  "sha256": "615e66c18f2685cd81803cee6327fabdcb4ab36ec3bcad22cc7d7cc7a2c045c9",
+  "bytes": 983
+ },
+ "mod/common/customizable_localization/ztr_patent_custom_loc.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/customizable_localization/ztr_patent_custom_loc.txt",
+  "sha256": "500eb5206a537da398e03188f0e68c54c4a620b6c65618dd8daaba800dd64116",
+  "bytes": 36956
+ },
+ "mod/common/customizable_localization/ztr_research_agreement_custom_loc.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/customizable_localization/ztr_research_agreement_custom_loc.txt",
+  "sha256": "0bb53bb687fe1e45b70567accb0f89d049341cec16df59cb21b5efb88117d9fd",
+  "bytes": 1658
+ },
+ "mod/common/customizable_localization/ztr_un_governance.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/customizable_localization/ztr_un_governance.txt",
+  "sha256": "199a09f67ac10078a1023662d1f27919d0685acbd674713342276b995ec093fd",
+  "bytes": 65488
+ },
+ "mod/common/customizable_localization/ztr_un_help.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/customizable_localization/ztr_un_help.txt",
+  "sha256": "457503e8d247e7a093706bdf526029ed8edda0ed267f0eac06ed4065aadf3d6c",
+  "bytes": 16829
+ },
+ "mod/common/decisions/ztr_atomic_decisions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/decisions/ztr_atomic_decisions.txt",
+  "sha256": "4b9eff90572cb7da92fc8b778bbe40eea54b5a870adaa507761d2da31197ec28",
+  "bytes": 4736
+ },
+ "mod/common/decisions/ztr_decolonization_decisions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/decisions/ztr_decolonization_decisions.txt",
+  "sha256": "9d3d37ebe4c8dc01b1ca94e38d44cf8f6cd521e84828640011590e25d926e216",
+  "bytes": 82710
+ },
+ "mod/common/decisions/ztr_flavor_decisions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/decisions/ztr_flavor_decisions.txt",
+  "sha256": "1f4d0bd79a4035daf580a23b7469fc0496df055523d2ebd389d3da7b6879c9cf",
+  "bytes": 5346
+ },
+ "mod/common/decisions/ztr_population_decisions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/decisions/ztr_population_decisions.txt",
+  "sha256": "4b3b18ab405069abcdcf44699135428309f81a1c7b8680f11368979559218200",
+  "bytes": 2890
+ },
+ "mod/common/decisions/ztr_unique_buildings_decision.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/decisions/ztr_unique_buildings_decision.txt",
+  "sha256": "8b5bf755e908806dcaf65d329b41e3d010a81f62349ff866263f19ce0635bac7",
+  "bytes": 1562
+ },
+ "mod/common/decisions/ztr_un_decisions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/decisions/ztr_un_decisions.txt",
+  "sha256": "4cd36df6f26e02ad4cca82e795c3973600f77bdfbd3c12f586bb69ea07f28402",
+  "bytes": 3984
+ },
+ "mod/common/decrees/ztr_decree.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/decrees/ztr_decree.txt",
+  "sha256": "8cf6f9511f35eebbf069f4bacbc0a5ba0334b44be169f1aec72a6692d764c1de",
+  "bytes": 136
+ },
+ "mod/common/defines/ztr_defines.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/defines/ztr_defines.txt",
+  "sha256": "76e03fee71ea300da0ca09bba4cef272363bf91f060740b6638a85c26282c1f4",
+  "bytes": 5451
+ },
+ "mod/common/diplomatic_actions/ztr_invite_to_power_bloc.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/diplomatic_actions/ztr_invite_to_power_bloc.txt",
+  "sha256": "ca824d0c14a97955ad2d83ca640ceeb603952aeba20370571529246ae1876f83",
+  "bytes": 11767
+ },
+ "mod/common/diplomatic_actions/ztr_join_power_bloc.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/diplomatic_actions/ztr_join_power_bloc.txt",
+  "sha256": "97d08069a5feeebaa78cfc23c5d04594ae2d641b90ecc891a6f81fff0a5a7b00",
+  "bytes": 5707
+ },
+ "mod/common/diplomatic_actions/ztr_merge_power_bloc_diplomacy.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/diplomatic_actions/ztr_merge_power_bloc_diplomacy.txt",
+  "sha256": "8a075eb08fe946d5f0974bbd47d93622d2362491c0d460ec67213518cbed9802",
+  "bytes": 10897
+ },
+ "mod/common/diplomatic_actions/ztr_nuclear_ultimatum.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/diplomatic_actions/ztr_nuclear_ultimatum.txt",
+  "sha256": "823ee1967fdd29844f84ecc8ad574c52a6f9bc573b260e90cf4327ddf67819b1",
+  "bytes": 11624
+ },
+ "mod/common/diplomatic_actions/ztr_propose_research_agreement.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/diplomatic_actions/ztr_propose_research_agreement.txt",
+  "sha256": "3b581e935c539c728413d4135cda588463f867452bd4612e009e483dc14875d7",
+  "bytes": 5301
+ },
+ "mod/common/diplomatic_actions/ztr_station_nuclear_weapons.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/diplomatic_actions/ztr_station_nuclear_weapons.txt",
+  "sha256": "eee1695f9c3da5c185a16afd66dc709357261fde9cc30f9efa32df900c3da4c2",
+  "bytes": 10102
+ },
+ "mod/common/diplomatic_actions/ztr_unify_countries.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/diplomatic_actions/ztr_unify_countries.txt",
+  "sha256": "fe4d7ca3515a6184b7f15f80823256c4014882650a025c6dc45cef5fe3f9dce3",
+  "bytes": 7169
+ },
+ "mod/common/diplomatic_actions/ztr_unprovoked_nuclear_strike.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/diplomatic_actions/ztr_unprovoked_nuclear_strike.txt",
+  "sha256": "0e571bfb0d2019ba8af1963d96ff4efec91b8d6435318c875486fd0b1a0e24f5",
+  "bytes": 2270
+ },
+ "mod/common/diplomatic_actions/ztr_war_nuclear_strike.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/diplomatic_actions/ztr_war_nuclear_strike.txt",
+  "sha256": "3c2d4031ee32b79b046ab5503794efb78855e4e8ecc1fdd8fc2abfa519cbe6f2",
+  "bytes": 2550
+ },
+ "mod/common/diplomatic_catalysts/ztr_diplomatic_catalysts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/diplomatic_catalysts/ztr_diplomatic_catalysts.txt",
+  "sha256": "d4663ad05fc3b8b36ae33d3e5177fe9b54d81a52cd60afa7acd8f8fa9545d116",
+  "bytes": 365
+ },
+ "mod/common/diplomatic_plays/ztr_diplomatic_plays_china.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/diplomatic_plays/ztr_diplomatic_plays_china.txt",
+  "sha256": "9f4286fcb37cf44c298eddaa8ccbe1ac4e0ce65c77fdbf44d6288dead3f4d5e4",
+  "bytes": 498
+ },
+ "mod/common/diplomatic_plays/ztr_diplomatic_plays_nuclear.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/diplomatic_plays/ztr_diplomatic_plays_nuclear.txt",
+  "sha256": "608742b3a4ff09653032458e28e35b6a22bec56b39fb00232f1d0b642d625fc6",
+  "bytes": 1123
+ },
+ "mod/common/dynamic_country_names/ztr_superstates_dynamic_names.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/dynamic_country_names/ztr_superstates_dynamic_names.txt",
+  "sha256": "000fc64dc41b6246785c1ed62685ee7825eb8ba1fdc1b3639434a82dc4b7c1e8",
+  "bytes": 5022
+ },
+ "mod/common/flag_definitions/ztr_superstates_flags.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/flag_definitions/ztr_superstates_flags.txt",
+  "sha256": "4c3f6e3c8fe8783a5e2a363207fd520def3caa8ab8f901f27eb23ce27e8aeb78",
+  "bytes": 5282
+ },
+ "mod/common/game_concepts/ztr_game_concepts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/game_concepts/ztr_game_concepts.txt",
+  "sha256": "e3f36c4f3e2acc80e79fba695bb4620ea98e57903249ab0adf07951dd167df3e",
+  "bytes": 3028
+ },
+ "mod/common/game_concepts/ztr_patent_concepts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/game_concepts/ztr_patent_concepts.txt",
+  "sha256": "dbe2056b5e521be561a81a23e9eeb04440c3930056aeacf3af26832e7ce6093f",
+  "bytes": 1906
+ },
+ "mod/common/game_concepts/ztr_un_concepts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/game_concepts/ztr_un_concepts.txt",
+  "sha256": "06c40ded4ea6a5ffd7468cd3164e390bae79d7c6374ff64313b5948403ba0a24",
+  "bytes": 1853
+ },
+ "mod/common/game_rules/ztr_game_rules.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/game_rules/ztr_game_rules.txt",
+  "sha256": "a61c5784d731d7bcb6bf4a8c9f07868b43bae8d3a604c77356f10c12b450b92d",
+  "bytes": 1172
+ },
+ "mod/common/geographic_regions/ztr_geographic_regions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/geographic_regions/ztr_geographic_regions.txt",
+  "sha256": "ff629b08fad1af6cd80c56286d97731f1d733378f1fd975cf6fdaa3a85c6b95c",
+  "bytes": 3544
+ },
+ "mod/common/goods/ztr_mr_goods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/goods/ztr_mr_goods.txt",
+  "sha256": "2178bfa7f81f0b6c5d4c248f13b754bf2295d845161cf0fe4d8f5bc603e1db07",
+  "bytes": 1077
+ },
+ "mod/common/goods/ztr_new_goods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/goods/ztr_new_goods.txt",
+  "sha256": "dc3f657bc90222b3f110c769b6bcc431430b4ca2a46eb47e6dbf9ab890cc6a76",
+  "bytes": 7387
+ },
+ "mod/common/goods/ztr_vanilla_goods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/goods/ztr_vanilla_goods.txt",
+  "sha256": "ff6665c7d1fcc20012af31f62ee0c4ac6b1df97ea3aacad4fdb796dbd5db8ab6",
+  "bytes": 494
+ },
+ "mod/common/harvest_condition_types/ztr_climate_harvest_conditions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/harvest_condition_types/ztr_climate_harvest_conditions.txt",
+  "sha256": "58c4746bd5c037a319bd4bf3b8a3199e837eee978af116c064e9ecb21c2fcba0",
+  "bytes": 9108
+ },
+ "mod/common/harvest_condition_types/ztr_vanilla_modified_harvest_conditions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/harvest_condition_types/ztr_vanilla_modified_harvest_conditions.txt",
+  "sha256": "caeee1eea1e1aa900f7dcd398600e7d3950e924d5c8bd2974821eb869760e082",
+  "bytes": 3184
+ },
+ "mod/common/history/buildings/elgar_opera.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/history/buildings/elgar_opera.txt",
+  "sha256": "cc83d50b1d2385272c824f5f64add778ebcb15be9b739b6ac512b97d6ad2e6ac",
+  "bytes": 23512
+ },
+ "mod/common/history/buildings/manzoni_printing.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/history/buildings/manzoni_printing.txt",
+  "sha256": "f5bc82a187ec54d5c3dadd3ba21de2dc3d3017ee3ed83bd9eee988dbadaa7f10",
+  "bytes": 8853
+ },
+ "mod/common/history/buildings/mr_buildings.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/history/buildings/mr_buildings.txt",
+  "sha256": "bbb272278ba19725b60c6a1e90e8ab3e23cea06af819e1f7cfd7148001466030",
+  "bytes": 4399
+ },
+ "mod/common/history/buildings/ztr_buildings.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/history/buildings/ztr_buildings.txt",
+  "sha256": "1854e1721b890589de50421d50cb13b32f82f57b6fc098698c699b0971c31e0c",
+  "bytes": 22571
+ },
+ "mod/common/history/global/ztr_global.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/history/global/ztr_global.txt",
+  "sha256": "0af5a0ff9bca68251a4484fd7afc4c80e49c9f10a59bcb6fa36f699a173c47e7",
+  "bytes": 381
+ },
+ "mod/common/history/global/ztr_starting_technologies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/history/global/ztr_starting_technologies.txt",
+  "sha256": "90cca33ea1a725e9bd9f5fef522d75473cbdf28d46dd63b2699b9ef1eed35546",
+  "bytes": 904
+ },
+ "mod/common/history/global/ztr_starting_technologies_historical.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/history/global/ztr_starting_technologies_historical.txt",
+  "sha256": "ce93d1ec87fb9d9576c5b1ce20483ac3af46619fdddfd3c8348b792ab01b7f3b",
+  "bytes": 2457
+ },
+ "mod/common/ideologies/ztrpol_ig_pole_ideologies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/ideologies/ztrpol_ig_pole_ideologies.txt",
+  "sha256": "724b4d9a850588ba105e7eb6c947025cd319862315324646a8c8b89e4b49ddf2",
+  "bytes": 20293
+ },
+ "mod/common/ideologies/ztrpol_leader_ideologies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/ideologies/ztrpol_leader_ideologies.txt",
+  "sha256": "c038c2655152c87f9e4787d577687d87ca330d8ff0f6c602b4476437cfc6e50b",
+  "bytes": 72789
+ },
+ "mod/common/ideologies/ztrpol_movement_ideologies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/ideologies/ztrpol_movement_ideologies.txt",
+  "sha256": "16518a6a25d66d880ed629adaa4312cb3c7eb0ee80510e379ae6bff779ba9718",
+  "bytes": 6420
+ },
+ "mod/common/ideologies/ztrpol_tier_ideologies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/ideologies/ztrpol_tier_ideologies.txt",
+  "sha256": "0604c5be4b4bf5defca2c0f6f3ed458ca61097e674ddc357e31f1a99ab1c5449",
+  "bytes": 2007
+ },
+ "mod/common/ideologies/ztr_ideologies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/ideologies/ztr_ideologies.txt",
+  "sha256": "af99c4f382860647f1863ea797be17d1f8fb199e4c277fdc14c5cdf1bac54957",
+  "bytes": 10334
+ },
+ "mod/common/institutions/ztr_environmental_policy.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/institutions/ztr_environmental_policy.txt",
+  "sha256": "f990a722d54b84a597ee11d1ddd831303b39dc6c75a44b150f9a4b87d8607af7",
+  "bytes": 219
+ },
+ "mod/common/institutions/ztr_higher_education.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/institutions/ztr_higher_education.txt",
+  "sha256": "1c16ee4f81487bfe703ecaf6ffc66907829f1dc82ac69fb471f22b0c6f62716b",
+  "bytes": 197
+ },
+ "mod/common/interest_group_traits/ztrpol_ig_pole_traits.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/interest_group_traits/ztrpol_ig_pole_traits.txt",
+  "sha256": "df950c4910d37cce0e709e58a4597c6d8628d4234ee29a5b7965378cc341c57a",
+  "bytes": 10051
+ },
+ "mod/common/journal_entries/ztr_je_arabia.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_arabia.txt",
+  "sha256": "9f01050f78e76e58be3c123e4f141eaf1e5e0e91d454148276f757eac97d5909",
+  "bytes": 1986
+ },
+ "mod/common/journal_entries/ztr_je_atomic.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_atomic.txt",
+  "sha256": "9c81b4e312daf1e72c63c707157552822a3d5b1ee22f96fe6e927769152727e8",
+  "bytes": 7813
+ },
+ "mod/common/journal_entries/ztr_je_austria.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_austria.txt",
+  "sha256": "d030ed42e657dd11b7b69ea16b9738c19989162b3eb486427b6b6b033cd4edd9",
+  "bytes": 10439
+ },
+ "mod/common/journal_entries/ztr_je_china.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_china.txt",
+  "sha256": "7a2332a05534136cde7c5ee73747c5d509efddb6111492e3c0fa9739732e336f",
+  "bytes": 10159
+ },
+ "mod/common/journal_entries/ztr_je_decolonization.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_decolonization.txt",
+  "sha256": "f94b491ab241c7fc96765c4226fbd62f46f80f5e822c4555adf4bad5e4685325",
+  "bytes": 9859
+ },
+ "mod/common/journal_entries/ztr_je_development.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_development.txt",
+  "sha256": "67f7eca3d19e89f0145d00d292ccf903b1b5f531ce726a487e5d61667c97b6d8",
+  "bytes": 4074
+ },
+ "mod/common/journal_entries/ztr_je_france.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_france.txt",
+  "sha256": "aa99d2c0d15671f8bffa64719ca7bc63114f1a949db7cf52e9af250cb484704b",
+  "bytes": 2855
+ },
+ "mod/common/journal_entries/ztr_je_geopolitic.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_geopolitic.txt",
+  "sha256": "6298dc895c104977ec7d03374e4f87595f5cdd832bb045c4e6b010373a917157",
+  "bytes": 3082
+ },
+ "mod/common/journal_entries/ztr_je_global_warming.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_global_warming.txt",
+  "sha256": "24abb35da353b5df7ab234a60161765ad0689c5816b223292a4a525e128704e1",
+  "bytes": 1540
+ },
+ "mod/common/journal_entries/ztr_je_indexes.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_indexes.txt",
+  "sha256": "2291378724810dea5f4db4c5c05f7ca74b04585b74e2f111b25d833134164b04",
+  "bytes": 2356
+ },
+ "mod/common/journal_entries/ztr_je_ireland.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_ireland.txt",
+  "sha256": "9993963b64be4742025fb9e8bc15c91096e777c7054e8593c92e1383940ce487",
+  "bytes": 3245
+ },
+ "mod/common/journal_entries/ztr_je_population.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_population.txt",
+  "sha256": "bce34d6a741a0a1afb3ba61b741371d0d9b91f25bfbf1d5472723afe3cfa5e3a",
+  "bytes": 4672
+ },
+ "mod/common/journal_entries/ztr_je_prestige_goods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_prestige_goods.txt",
+  "sha256": "a5f86bfd6fd52a83296a4c50ee8cfe82b5c68a8c2232a9185012e8cc98c5299a",
+  "bytes": 15629
+ },
+ "mod/common/journal_entries/ztr_je_russia_soviet.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_russia_soviet.txt",
+  "sha256": "72c02d64d6500a5b52d8b0cf64974409461de4d24822ae0b4d95f5e1803e7f8f",
+  "bytes": 12086
+ },
+ "mod/common/journal_entries/ztr_je_technology.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_technology.txt",
+  "sha256": "ca819428720a946348a3c656a55b5fcb0d7fea27ad63c18feede66885db11757",
+  "bytes": 16388
+ },
+ "mod/common/journal_entries/ztr_je_turkey.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_turkey.txt",
+  "sha256": "e7cb3117d81d836f2005649ac4299aba54c79cc39b00a4cdf4170d0124650262",
+  "bytes": 18855
+ },
+ "mod/common/journal_entries/ztr_je_un.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_un.txt",
+  "sha256": "14c169c5bf409ae7b18cbdf22f7f1b36c699562623e6a20b713332bb9275a701",
+  "bytes": 10085
+ },
+ "mod/common/journal_entries/ztr_je_un_institutions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_je_un_institutions.txt",
+  "sha256": "88c80cc7ad290e4dc34ba137e4ce0fd0de3e74054a6842bf3d3a9cfb172565d8",
+  "bytes": 2219
+ },
+ "mod/common/journal_entries/ztr_vanilla_je.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entries/ztr_vanilla_je.txt",
+  "sha256": "2b3a988d1a383688415c2387a71019dbff8d977573fa69d7348540b03eb693fa",
+  "bytes": 12756
+ },
+ "mod/common/journal_entry_groups/ztr_journal_entry_groups.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/journal_entry_groups/ztr_journal_entry_groups.txt",
+  "sha256": "72111034b9e2a62ba8b236a04e86e66b20a7b22720f5fca1598fb8b55954f367",
+  "bytes": 1235
+ },
+ "mod/common/laws/ztr_advanced_education.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/laws/ztr_advanced_education.txt",
+  "sha256": "86d07662e56ca939a7ce3a4a8aa3a70cd2e71a6fb003f7c62a00699d58cc85b9",
+  "bytes": 2261
+ },
+ "mod/common/laws/ztr_bioethics.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/laws/ztr_bioethics.txt",
+  "sha256": "7321606782ee4911bfd982752c190c97c4dee6c7f3fac39596a8de9120c89a38",
+  "bytes": 2966
+ },
+ "mod/common/laws/ztr_data_policy.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/laws/ztr_data_policy.txt",
+  "sha256": "9b3d38a9bcaa6a2d96dd9f3805fec6e622c454689d2ec3859f8a4cf350c17199",
+  "bytes": 1487
+ },
+ "mod/common/laws/ztr_economic_system.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/laws/ztr_economic_system.txt",
+  "sha256": "f1cff6d2f431a4d21d09a33e187fe62b9ccf7c49e36b07545fc1aabbdad721f1",
+  "bytes": 8119
+ },
+ "mod/common/laws/ztr_environmental_policy.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/laws/ztr_environmental_policy.txt",
+  "sha256": "5a9b950a2beea482e970bd4e7e2a64500c3492b5ec33ad09a659ac8c8027651e",
+  "bytes": 2688
+ },
+ "mod/common/laws/ztr_lgbtq_rigths.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/laws/ztr_lgbtq_rigths.txt",
+  "sha256": "45b9a983110d748e2ef518adf8251ce26e6f1fd8dc852e77fb30f864bd7c8b8d",
+  "bytes": 2125
+ },
+ "mod/common/laws/ztr_mining_policy.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/laws/ztr_mining_policy.txt",
+  "sha256": "e592f5dddcfc36e86bbaa946b1ae0ff416a4445c3161f6897139537bfa309adb",
+  "bytes": 2440
+ },
+ "mod/common/laws/ztr_national_electric_system.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/laws/ztr_national_electric_system.txt",
+  "sha256": "1a6a3b8dd75a2920b2afa4800611f57c0f7b1461a669f7efb6327604febf35c7",
+  "bytes": 796
+ },
+ "mod/common/laws/ztr_navy_model.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/laws/ztr_navy_model.txt",
+  "sha256": "5ba9277f54698b762759d7df7096b26d3ea8eb8387d07c305a3ba743feed7714",
+  "bytes": 238
+ },
+ "mod/common/laws/ztr_nuclear_uranium_usage.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/laws/ztr_nuclear_uranium_usage.txt",
+  "sha256": "741418b7050d4aa6df81932171f00140dd9869d43a5cf780e143c96d0f133882",
+  "bytes": 1480
+ },
+ "mod/common/laws/ztr_russian_revolution_laws.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/laws/ztr_russian_revolution_laws.txt",
+  "sha256": "78009e9a43aad3e53169676f21eac3d2c0355dcad82922d592bccf56806b8f62",
+  "bytes": 254
+ },
+ "mod/common/laws/ztr_un_updated_children_rights.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/laws/ztr_un_updated_children_rights.txt",
+  "sha256": "9f801ad578dd9ab9254be75f3e9c52c87c6d0b21b3a556edf704a87e0ca7b7c5",
+  "bytes": 552
+ },
+ "mod/common/laws/ztr_un_updated_colonial_affairs.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/laws/ztr_un_updated_colonial_affairs.txt",
+  "sha256": "dc01f9e900a88d5da869f9a727d9fc36b533e63e3c177673b4c4295f34e6fd78",
+  "bytes": 8284
+ },
+ "mod/common/laws/ztr_un_updated_labor_rights.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/laws/ztr_un_updated_labor_rights.txt",
+  "sha256": "cc632cb3a49fd4c031622b0d7a41ca15473c6711acf234011c49090a51399f91",
+  "bytes": 708
+ },
+ "mod/common/laws/ztr_un_updated_rights_of_women.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/laws/ztr_un_updated_rights_of_women.txt",
+  "sha256": "c7f353e5d41a77515ac4ce0bd074a19f910bb59ea86916dcfd9d6cec945602c1",
+  "bytes": 3037
+ },
+ "mod/common/laws/ztr_un_updated_slavery.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/laws/ztr_un_updated_slavery.txt",
+  "sha256": "ef1c22d18a84b017d4dedda167d664d433c973a56d7e8150d0755ed18e8f90de",
+  "bytes": 2957
+ },
+ "mod/common/law_groups/ztr_laws.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/law_groups/ztr_laws.txt",
+  "sha256": "1016b8c9628cc9315bca84eb79191338312ac84e075502a71df84f1b249fd61c",
+  "bytes": 2790
+ },
+ "mod/common/messages/ztr_demography_messages.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/messages/ztr_demography_messages.txt",
+  "sha256": "428a98ea68860f722afa59dea777a69143dfd46e484ea8bcccb41deda5ac75c2",
+  "bytes": 490
+ },
+ "mod/common/messages/ztr_prestige_goods_messages.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/messages/ztr_prestige_goods_messages.txt",
+  "sha256": "82968e1ca5b98bfe3f5ad2a53fec44dfd5e36d691fec19498de4b46728e5efff",
+  "bytes": 924
+ },
+ "mod/common/mobilization_options/ztr_new_mobilization_option.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/mobilization_options/ztr_new_mobilization_option.txt",
+  "sha256": "9d94271862ea4f763bddfad6bead4fa569a8f06d436499443825d8a437d83c05",
+  "bytes": 27172
+ },
+ "mod/common/mobilization_options/ztr_vanilla_mobilization_option.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/mobilization_options/ztr_vanilla_mobilization_option.txt",
+  "sha256": "16946de2a569dc622e6b733f006aee3a711ab1404330940ea80240651c2012cb",
+  "bytes": 8394
+ },
+ "mod/common/mobilization_option_groups/ztr_mobilization_option_groups.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/mobilization_option_groups/ztr_mobilization_option_groups.txt",
+  "sha256": "5edf4d268a7268ebd53c53c5c405e21190c673741f048d65ebffa8b02f6bc97c",
+  "bytes": 984
+ },
+ "mod/common/modifier_type_definitions/ztr_bool_modifier_types.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/modifier_type_definitions/ztr_bool_modifier_types.txt",
+  "sha256": "a030e013da0fe70481bd8cb964c7a917f49e5e389edabc86d3e2c800d4bb13a9",
+  "bytes": 2514
+ },
+ "mod/common/modifier_type_definitions/ztr_building_modifier_types.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/modifier_type_definitions/ztr_building_modifier_types.txt",
+  "sha256": "6f68d718273257abdc8cbf2ae900265f333438db095c5d44ccc46482b2aa2047",
+  "bytes": 5993
+ },
+ "mod/common/modifier_type_definitions/ztr_harvest_condition_modifier_types.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/modifier_type_definitions/ztr_harvest_condition_modifier_types.txt",
+  "sha256": "e31552ff50ae7920eb784b13534e10c9e9a71d1abc58d46e76144b327f6fa07d",
+  "bytes": 2205
+ },
+ "mod/common/modifier_type_definitions/ztr_military_modifier_types.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/modifier_type_definitions/ztr_military_modifier_types.txt",
+  "sha256": "a433aa7c8ac69e80d1386cb5f9be4bd2f55cb06b0640a19590464e52f6f0c0c4",
+  "bytes": 5849
+ },
+ "mod/common/modifier_type_definitions/ztr_mr_modifier_types.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/modifier_type_definitions/ztr_mr_modifier_types.txt",
+  "sha256": "9fcc0c0fb15d8256471551bfec514e23aa0a1b9a7e645bbb02bdd86ec212f5a5",
+  "bytes": 1632
+ },
+ "mod/common/modifier_type_definitions/ztr_new_goods_modifier_types.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/modifier_type_definitions/ztr_new_goods_modifier_types.txt",
+  "sha256": "4da12234d72ba5d38931f16309d370a25ddc26be7f304481e41c41e16f3f7452",
+  "bytes": 10972
+ },
+ "mod/common/modifier_type_definitions/ztr_patent_modifier_types.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/modifier_type_definitions/ztr_patent_modifier_types.txt",
+  "sha256": "8234a2f5ad7c5bc170cbb28a9c00b7e57638fc21e3f94011cb87138bd664a1b7",
+  "bytes": 477
+ },
+ "mod/common/modifier_type_definitions/ztr_patent_sector_modifier_types.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/modifier_type_definitions/ztr_patent_sector_modifier_types.txt",
+  "sha256": "da0df50c56becfc04fe68ef6e8320a1f81e2ee2d11b95450540393609f0fa256",
+  "bytes": 2130
+ },
+ "mod/common/named_colors/ztr_goods_colors.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/named_colors/ztr_goods_colors.txt",
+  "sha256": "003a57d3e37b7ebe417dae1a3cb651487a16a64858f6a9dc61d4f1ffce20e79a",
+  "bytes": 3110
+ },
+ "mod/common/named_colors/ztr_journal_entry_map_colors.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/named_colors/ztr_journal_entry_map_colors.txt",
+  "sha256": "e33abf7f1181af30ee1156746b0b422f378c4ca1324a15cd43f1980781a34966",
+  "bytes": 3426
+ },
+ "mod/common/named_colors/ztr_superstates_colors.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/named_colors/ztr_superstates_colors.txt",
+  "sha256": "66e4bb3a1ff096282c2d861d78c28161492485cc4c254a359e1f3547be235cde",
+  "bytes": 577
+ },
+ "mod/common/on_actions/ztr_airport_on_actions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/on_actions/ztr_airport_on_actions.txt",
+  "sha256": "66d18d390929e7344e7277db956ed586578ba14c6279504f2e8d57f16bf1e497",
+  "bytes": 448
+ },
+ "mod/common/on_actions/ztr_demography_on_actions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/on_actions/ztr_demography_on_actions.txt",
+  "sha256": "27b1429def641383ec91878c70609c74cf801c24bb6dba6869b9e9ca1a93c1ba",
+  "bytes": 1412
+ },
+ "mod/common/on_actions/ztr_extraction_on_actions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/on_actions/ztr_extraction_on_actions.txt",
+  "sha256": "87ffb4225a9a026298cedd24234f625aaf0d94ac943bddd46a82786c0dc9ccba",
+  "bytes": 2392
+ },
+ "mod/common/on_actions/ztr_harvest_condition_on_actions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/on_actions/ztr_harvest_condition_on_actions.txt",
+  "sha256": "23d1c6180a598994a9d1a5dc1422c36332c34d656e0e70963e52edf53f6ac61c",
+  "bytes": 4983
+ },
+ "mod/common/on_actions/ztr_map_modes_on_actions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/on_actions/ztr_map_modes_on_actions.txt",
+  "sha256": "0498ee6f20c4b45144ca8d238ee594e2fb4f9c3d78f08f7cf8f41a129725ed45",
+  "bytes": 279
+ },
+ "mod/common/on_actions/ztr_on_actions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/on_actions/ztr_on_actions.txt",
+  "sha256": "d2d7ff97ef1c6c73f24e6a9cdd2883caf2bc86055d9521049e82f5c9aae2dfbe",
+  "bytes": 19086
+ },
+ "mod/common/on_actions/ztr_patent_on_actions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/on_actions/ztr_patent_on_actions.txt",
+  "sha256": "ec5934e6b5ceeb1a435175d850ef8aa7d9d7cd59347f90586f20c62afaff7d36",
+  "bytes": 1133
+ },
+ "mod/common/on_actions/ztr_rc_on_actions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/on_actions/ztr_rc_on_actions.txt",
+  "sha256": "5294f28ee74988b45f83d381d6e2c26dc6503e660b6fbd9dd20a4cc4e96b2193",
+  "bytes": 700
+ },
+ "mod/common/parties/ztrpol_parties.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/parties/ztrpol_parties.txt",
+  "sha256": "adda3358c7e6cf70f277f947afc09b5087ee4a2a28a3b8ac7843f5af199dd4b1",
+  "bytes": 10135
+ },
+ "mod/common/parties/ztrpol_vanilla_agrarian_party.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/parties/ztrpol_vanilla_agrarian_party.txt",
+  "sha256": "f5ada4e125652521162c1696423471cf23daaee0b7063ce53ab543978e3c69c0",
+  "bytes": 13357
+ },
+ "mod/common/parties/ztrpol_vanilla_communist_party.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/parties/ztrpol_vanilla_communist_party.txt",
+  "sha256": "4b46f19cc822aef4c36d25534ee1172e1101c3ad665f705aa881fc5f5acdf9ca",
+  "bytes": 14976
+ },
+ "mod/common/parties/ztrpol_vanilla_conservative_party.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/parties/ztrpol_vanilla_conservative_party.txt",
+  "sha256": "4b4da01732e3afdc3bc6c91e5ef58208158f7cbe779e945e81c64bab8d5d8979",
+  "bytes": 27590
+ },
+ "mod/common/parties/ztrpol_vanilla_fascist_party.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/parties/ztrpol_vanilla_fascist_party.txt",
+  "sha256": "ee5eb8abd84b6338522274811429c594cfefebed1c0d6560f8c2d8f25ae5d14f",
+  "bytes": 16410
+ },
+ "mod/common/parties/ztrpol_vanilla_free_trade_party.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/parties/ztrpol_vanilla_free_trade_party.txt",
+  "sha256": "02b57e516b7be72ec755719be76c9dc5bc264f4ebbbf9e896f3bcf0cb6623d5a",
+  "bytes": 16416
+ },
+ "mod/common/parties/ztrpol_vanilla_liberal_party.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/parties/ztrpol_vanilla_liberal_party.txt",
+  "sha256": "021ae7e747efe7a655b31b21b524a7c170e4698c0b7b7f1c6a88f89c8b4e8cec",
+  "bytes": 25395
+ },
+ "mod/common/parties/ztrpol_vanilla_military_party.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/parties/ztrpol_vanilla_military_party.txt",
+  "sha256": "24fe29426322b51cda188a764d56c239eb04dd2aa7dbf3650978e35086c5b8f2",
+  "bytes": 11395
+ },
+ "mod/common/parties/ztrpol_vanilla_radical_party.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/parties/ztrpol_vanilla_radical_party.txt",
+  "sha256": "cae073dbacd329d14422847421be876440f409167ea2677ef564d2218738faf8",
+  "bytes": 16799
+ },
+ "mod/common/parties/ztrpol_vanilla_religious_party.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/parties/ztrpol_vanilla_religious_party.txt",
+  "sha256": "76f8c767bf7ac9409fd9de8458c11064738d8a4f096697cd560c49155c68128d",
+  "bytes": 12938
+ },
+ "mod/common/parties/ztrpol_vanilla_socialist_party.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/parties/ztrpol_vanilla_socialist_party.txt",
+  "sha256": "f404e7dda5ef3ec1549431e05f274518cc7ace2028f7c36e2b0e1dc29d02bab5",
+  "bytes": 16581
+ },
+ "mod/common/political_lobbies/ztrpol_vanilla_political_lobbies.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/political_lobbies/ztrpol_vanilla_political_lobbies.txt",
+  "sha256": "a2afde9fc7a6b79e3bb48b84cb1bd2b9068a6c0c6684340fc21aeaafad8a3b85",
+  "bytes": 45279
+ },
+ "mod/common/political_lobby_appeasement/ztr_political_lobby_appeasement.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/political_lobby_appeasement/ztr_political_lobby_appeasement.txt",
+  "sha256": "d85255230c12f498c4ae1790febb62ea505071b7f3ca74a596796da3f226c782",
+  "bytes": 171
+ },
+ "mod/common/political_movements/ztrpol_movements.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/political_movements/ztrpol_movements.txt",
+  "sha256": "e5c30a1791e2fd521a5ca8ed4d4952efccde9655938c71ff02459bb9e18fe7ac",
+  "bytes": 49416
+ },
+ "mod/common/political_movements/ztrpol_vanilla_ideological_movements.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/political_movements/ztrpol_vanilla_ideological_movements.txt",
+  "sha256": "a263e9d2f08e988a58a2950aea2fcc43f4bac8d7edcb3bfe29d7037cc142d8b6",
+  "bytes": 62808
+ },
+ "mod/common/political_movement_pop_support/ztrpol_movement_pop_support.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/political_movement_pop_support/ztrpol_movement_pop_support.txt",
+  "sha256": "032b1ede9ad54877f276c6c5d635d51943e75191bdcd912a18e30aeeeb5c00ba",
+  "bytes": 1335
+ },
+ "mod/common/pop_needs/ztr_mr_pop_needs.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/pop_needs/ztr_mr_pop_needs.txt",
+  "sha256": "12098c3062a185a16e4779a05f7a0e206717f8377df158fbb8a94c733f43f0f3",
+  "bytes": 3232
+ },
+ "mod/common/pop_needs/ztr_pop_needs.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/pop_needs/ztr_pop_needs.txt",
+  "sha256": "b00b88bde44c23fb6d4303f55a646505c4053a7106d6f8c3caea33ef871ee0be",
+  "bytes": 1978
+ },
+ "mod/common/power_bloc_identities/ztr_power_bloc_identities.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/power_bloc_identities/ztr_power_bloc_identities.txt",
+  "sha256": "0381b1bbac6fb2ff90171d993c079ae796810681f5d8bd8add44dc2dee5f3351",
+  "bytes": 4225
+ },
+ "mod/common/power_bloc_principle_groups/ztr_power_bloc_principle_groups.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/power_bloc_principle_groups/ztr_power_bloc_principle_groups.txt",
+  "sha256": "6f4d71e5760d9e331cf605149fff2668fe5db76deb82e3f765832c72be0285ed",
+  "bytes": 372
+ },
+ "mod/common/prestige_goods/ztr_generic_prestige_goods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/prestige_goods/ztr_generic_prestige_goods.txt",
+  "sha256": "c282f80a431058c432351fa64934a0845edecb3527935efb33755aff148caf70",
+  "bytes": 2651
+ },
+ "mod/common/prestige_goods/ztr_prestige_goods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/prestige_goods/ztr_prestige_goods.txt",
+  "sha256": "304d62c1a1110857e6c2336d0ae4085dbf3051c2a2b400e8575c61d6cef725fc",
+  "bytes": 7708
+ },
+ "mod/common/production_methods/ztr_agriculture_production_methods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_methods/ztr_agriculture_production_methods.txt",
+  "sha256": "29a06c64679a9782adbf8f0fd475897ccb4d84b33581759d6b1bff13714a8f8d",
+  "bytes": 24996
+ },
+ "mod/common/production_methods/ztr_construction_production_methods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_methods/ztr_construction_production_methods.txt",
+  "sha256": "c2c2d1c4c0656501e14a77b29ee13a79b76a8111fca757af6c6b753937a2f57c",
+  "bytes": 2046
+ },
+ "mod/common/production_methods/ztr_data_production_methods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_methods/ztr_data_production_methods.txt",
+  "sha256": "2aeecd7500ec2df83a03bec470c70413697044f25fbf4b6c78ad30c6372cd15a",
+  "bytes": 49304
+ },
+ "mod/common/production_methods/ztr_energy_production_methods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_methods/ztr_energy_production_methods.txt",
+  "sha256": "376fee00327139e51af62eaed3f63490b7d3149ac5a2b405548ee2b0f44ff1ab",
+  "bytes": 38151
+ },
+ "mod/common/production_methods/ztr_extraction_production_methods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_methods/ztr_extraction_production_methods.txt",
+  "sha256": "4218212868c459a0e3440625d31bbc9c18ddda5c0e52300ac4b98dd44e669409",
+  "bytes": 3994
+ },
+ "mod/common/production_methods/ztr_military_production_methods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_methods/ztr_military_production_methods.txt",
+  "sha256": "9f3f3423a23823eaeda0a72ca5af3702ca67482e35837f3f15a67cb325d01687",
+  "bytes": 15418
+ },
+ "mod/common/production_methods/ztr_modified_mr_production_methods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_methods/ztr_modified_mr_production_methods.txt",
+  "sha256": "98fe3d23588c9c5012e26bf4e1795b446f0d124cf6a73bf7dd963649fbd8118b",
+  "bytes": 22771
+ },
+ "mod/common/production_methods/ztr_mr_production_methods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_methods/ztr_mr_production_methods.txt",
+  "sha256": "6f681211c057ad6407bcb2539c41b1b8053e9f76472b08ed7f8fcd78edee36fa",
+  "bytes": 1170
+ },
+ "mod/common/production_methods/ztr_new_production_methods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_methods/ztr_new_production_methods.txt",
+  "sha256": "016453ab5b003261179889a72a3d9fe2f6b1260c1eaa823e698aa3e4e653483d",
+  "bytes": 235861
+ },
+ "mod/common/production_methods/ztr_space_production_methods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_methods/ztr_space_production_methods.txt",
+  "sha256": "c7dd0216b2c6e329945f9e81ec74283dbf4895ac0244f4e60b0e00a8cda8c54a",
+  "bytes": 4565
+ },
+ "mod/common/production_methods/ztr_unique_buildings_production_methods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_methods/ztr_unique_buildings_production_methods.txt",
+  "sha256": "eed3ea83cf1af395195b7f82f4af48d83d27881d509bf12f4961b1bcffd4c8c4",
+  "bytes": 5097
+ },
+ "mod/common/production_methods/ztr_vanilla_production_methods.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_methods/ztr_vanilla_production_methods.txt",
+  "sha256": "84ea798b96df48ebb5ae72722a700c0fe4382ca40bb927fdf8d78d91fb365f57",
+  "bytes": 45304
+ },
+ "mod/common/production_method_groups/ztr_data_production_method_groups.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_method_groups/ztr_data_production_method_groups.txt",
+  "sha256": "35868a6a5d15e4b04a01106375b6d16f0160a2f2d96c03296a07daf6e65fe3bc",
+  "bytes": 11608
+ },
+ "mod/common/production_method_groups/ztr_energy_production_method_groups.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_method_groups/ztr_energy_production_method_groups.txt",
+  "sha256": "f168cea95670f57c057026183f6a548ab04a6da50db0583fd07b327b5d4250e9",
+  "bytes": 4491
+ },
+ "mod/common/production_method_groups/ztr_extraction_production_method_groups.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_method_groups/ztr_extraction_production_method_groups.txt",
+  "sha256": "466047441c4dcc985779d9310a417df753fe136a19d7cdf760cb940d6106c088",
+  "bytes": 603
+ },
+ "mod/common/production_method_groups/ztr_modified_mr_production_method_groups.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_method_groups/ztr_modified_mr_production_method_groups.txt",
+  "sha256": "1ba91a16a7c53a1569570dbdce4ef104c9d2204bb0ce65f7ebf5cb734fc49872",
+  "bytes": 3375
+ },
+ "mod/common/production_method_groups/ztr_mr_production_method_groups.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_method_groups/ztr_mr_production_method_groups.txt",
+  "sha256": "108f3e6d0f7df81a2438045411da86da1b14594771b08c8949e5489c52d193e0",
+  "bytes": 1346
+ },
+ "mod/common/production_method_groups/ztr_new_production_method_groups.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_method_groups/ztr_new_production_method_groups.txt",
+  "sha256": "e1b3d12d27ce42038919b3b02c0e9b5ad2510793619e768bc3920aa2fa4651be",
+  "bytes": 26465
+ },
+ "mod/common/production_method_groups/ztr_unique_buildings_production_method_groups.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_method_groups/ztr_unique_buildings_production_method_groups.txt",
+  "sha256": "eff7875a0c68d974876028f4727b19308a5d92ab0f62a476c73b5dd71e5c799a",
+  "bytes": 609
+ },
+ "mod/common/production_method_groups/ztr_vanilla_production_method_groups.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/production_method_groups/ztr_vanilla_production_method_groups.txt",
+  "sha256": "bbd184ea3ba924c409c30dd288492d3a9b3e6f98c0b82c9ec30f14391720b524",
+  "bytes": 16158
+ },
+ "mod/common/scripted_buttons/ztr_buttons.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_buttons/ztr_buttons.txt",
+  "sha256": "798ac1acfd5aeed7c3068875271c5e0ac3cc2db39cef3d2424efc54a50a1263c",
+  "bytes": 8442
+ },
+ "mod/common/scripted_buttons/ztr_imf_buttons.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_buttons/ztr_imf_buttons.txt",
+  "sha256": "b2340668f445a02a992e6504a19a7e57dc11d45d7d67d18c0ca7aa23538dd010",
+  "bytes": 2648
+ },
+ "mod/common/scripted_buttons/ztr_patent_buttons.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_buttons/ztr_patent_buttons.txt",
+  "sha256": "96053a7b86551ed60ec0854031b16e89d7457a53a245d736f01a8f11264dacb7",
+  "bytes": 590
+ },
+ "mod/common/scripted_buttons/ztr_research_center_buttons.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_buttons/ztr_research_center_buttons.txt",
+  "sha256": "eeb775803eb8342503aed4adb233da9ed09bd7e0a67d31e62a54d4f02356c3bc",
+  "bytes": 13827
+ },
+ "mod/common/scripted_buttons/ztr_un_buttons.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_buttons/ztr_un_buttons.txt",
+  "sha256": "59ab2a5787d8b5251a636b14d8593704128d1856d8f7f57897e41cf785232c4a",
+  "bytes": 8901
+ },
+ "mod/common/scripted_effects/ztrpol_ig_pole_effects.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztrpol_ig_pole_effects.txt",
+  "sha256": "2ac35372eb7f6bd1b8a4d3ee6cc1124b2a1bff6e32cc1204004ffdcf405d8cac",
+  "bytes": 57672
+ },
+ "mod/common/scripted_effects/ztrpol_pole_effects.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztrpol_pole_effects.txt",
+  "sha256": "096238bc6c6a643560692c6f765fa52aae755b590658589bfe16d5fdb708d40e",
+  "bytes": 2972
+ },
+ "mod/common/scripted_effects/ztrpol_tier_effects.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztrpol_tier_effects.txt",
+  "sha256": "028db6cc587d088d5c7cb694a412578f8eee022fc0f7d678d75f19b75a579a36",
+  "bytes": 31647
+ },
+ "mod/common/scripted_effects/ztr_airport_effects.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_airport_effects.txt",
+  "sha256": "4352fc6d49e12bcfc56702ebf65b5d4d13ddd7e17a7aeac4674c6f33e0893ace",
+  "bytes": 443
+ },
+ "mod/common/scripted_effects/ztr_atomic_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_atomic_scripts.txt",
+  "sha256": "8ddb410a8ffdec75c0f03e266f0d04363b7f4c872fb7bf6c161c3d5b093f23b1",
+  "bytes": 24129
+ },
+ "mod/common/scripted_effects/ztr_china_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_china_scripts.txt",
+  "sha256": "ffdc8a1ec01cebbf717bf66307e71bda507ec3e09dc61302446db18e3711a618",
+  "bytes": 25630
+ },
+ "mod/common/scripted_effects/ztr_compatibility_effects.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_compatibility_effects.txt",
+  "sha256": "9ad4288da6eea484f81841a18eca8638c22c19b4053ee635d43b59f13116479e",
+  "bytes": 1769
+ },
+ "mod/common/scripted_effects/ztr_country_define_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_country_define_scripts.txt",
+  "sha256": "a8da0fb9a50a261f2646d4bf3c2014b6cb0a7994a403eb854d78ebd5e7d3e750",
+  "bytes": 83727
+ },
+ "mod/common/scripted_effects/ztr_decolonization_script.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_decolonization_script.txt",
+  "sha256": "1c042e0c89df3e76b2c8a2a9cae976fb85213eb1d3972405fe7f4997e5a8bc9c",
+  "bytes": 28507
+ },
+ "mod/common/scripted_effects/ztr_demography_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_demography_scripts.txt",
+  "sha256": "77dca79a4944e8d7e798d0258b1df2e7e3d51fd64a90d6f27be71be3f0e37e02",
+  "bytes": 13550
+ },
+ "mod/common/scripted_effects/ztr_development_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_development_scripts.txt",
+  "sha256": "18e68763b3e69bd5c5718a9bfb3d55c1c560692880b7a292651b9a0846374c42",
+  "bytes": 3486
+ },
+ "mod/common/scripted_effects/ztr_energy_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_energy_scripts.txt",
+  "sha256": "c6fc4df0fa7d5458a7ff17774bdde226abc2f14b8323ab33f089ecb819de9918",
+  "bytes": 916
+ },
+ "mod/common/scripted_effects/ztr_extraction_story_effects.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_extraction_story_effects.txt",
+  "sha256": "277068a762ec162d941a19d59255ede08e94015eca83e3b4f2e0db117c2fb049",
+  "bytes": 3409
+ },
+ "mod/common/scripted_effects/ztr_geopolitic_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_geopolitic_scripts.txt",
+  "sha256": "bd601b7fd89815051e41b3b11a666558524647976a9992f91a1db41341e442e9",
+  "bytes": 2806
+ },
+ "mod/common/scripted_effects/ztr_global_warming_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_global_warming_scripts.txt",
+  "sha256": "717628e358c45c6ab4c6ede8092cbf0700dad69d478c35d65e9ab0659a1fd3de",
+  "bytes": 18606
+ },
+ "mod/common/scripted_effects/ztr_main_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_main_scripts.txt",
+  "sha256": "0bb30b9e07d17c2c63cebd4c53cb55d93359cead01d1e0fd5126ad33e393ef9f",
+  "bytes": 26775
+ },
+ "mod/common/scripted_effects/ztr_map_modes_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_map_modes_scripts.txt",
+  "sha256": "5cc11dc0cf4361a5d217c02505184141d654a2aa6423c9004da7d7310b8615ea",
+  "bytes": 569
+ },
+ "mod/common/scripted_effects/ztr_mr_state_traits_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_mr_state_traits_scripts.txt",
+  "sha256": "46078ceaea2f7761f8b577d1b4b83f91bf1fe973f3aa2fd9fc6a7f60cf57e038",
+  "bytes": 2063
+ },
+ "mod/common/scripted_effects/ztr_patent_effects.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_patent_effects.txt",
+  "sha256": "e0c6374cb9ab6c0cdbf0cb0149f31755a955f841ea4a4c6b04a58eda01b7aa8e",
+  "bytes": 109655
+ },
+ "mod/common/scripted_effects/ztr_quota_effects.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_quota_effects.txt",
+  "sha256": "ff68114d739d11aac17c6a47e4cb1b03fadf5185f53459969d5ee5b6a3bbbe54",
+  "bytes": 630647
+ },
+ "mod/common/scripted_effects/ztr_ra_shared_research_effects.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_ra_shared_research_effects.txt",
+  "sha256": "b5b156703211f3dc2c0f98dfa758c35f9bc66f59b8827b36b9d3e20946a4646f",
+  "bytes": 64111
+ },
+ "mod/common/scripted_effects/ztr_resource_creation_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_resource_creation_scripts.txt",
+  "sha256": "5c9cbd43a704af897da41d0181fcf21dfd0adbe1c083fb823be413e4c4bcd92b",
+  "bytes": 20858
+ },
+ "mod/common/scripted_effects/ztr_russian_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_russian_scripts.txt",
+  "sha256": "6f76221050b4ce22cabbbbd4ac153f86ee799b6bdc1d83257270cd6bb20ba3d5",
+  "bytes": 20738
+ },
+ "mod/common/scripted_effects/ztr_technology_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_technology_scripts.txt",
+  "sha256": "cef30d25ef1f80319dbb4019f13e2f90136836e81e5ce79c622ba3370c1d33a1",
+  "bytes": 11544
+ },
+ "mod/common/scripted_effects/ztr_unclaimed_land_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_unclaimed_land_scripts.txt",
+  "sha256": "70e7b0a4391c340b6f50713422f05344a84b658c64f820ce34275330cad788bb",
+  "bytes": 3517
+ },
+ "mod/common/scripted_effects/ztr_un_compliance_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_un_compliance_scripts.txt",
+  "sha256": "f67edadd03dd1a7daefa0dd7a41ec372db18d9993bc2f219baf2faade2a08aac",
+  "bytes": 4579
+ },
+ "mod/common/scripted_effects/ztr_un_law_opinion_functions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_un_law_opinion_functions.txt",
+  "sha256": "54d10982530d8e2d42dd34452f70c571d9472d48c994eb863181579bc23239e3",
+  "bytes": 130015
+ },
+ "mod/common/scripted_effects/ztr_un_scripts.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_effects/ztr_un_scripts.txt",
+  "sha256": "e55903d0e9e50be05f60dcd7990a6d87b1f9b559f8345d4ae646a36a8f20639b",
+  "bytes": 47984
+ },
+ "mod/common/scripted_guis/ztr_journal_entry_sguis.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_guis/ztr_journal_entry_sguis.txt",
+  "sha256": "b1ec239ef88479df979054b61358fd77edbf10462ed5c00447518c1031f529c2",
+  "bytes": 10331
+ },
+ "mod/common/scripted_progress_bars/ztrpol_vanilla_progress_bars.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_progress_bars/ztrpol_vanilla_progress_bars.txt",
+  "sha256": "aa98a780fe74413fe8f059ff5737c4d98b970628240367f61797a05eecb4e509",
+  "bytes": 4630
+ },
+ "mod/common/scripted_progress_bars/ztr_demography_formula.md": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_progress_bars/ztr_demography_formula.md",
+  "sha256": "5f8fa4b40ee74dca820bd9847b684bedbab6764050c7f733be4c9a4cfa08f0ab",
+  "bytes": 26536
+ },
+ "mod/common/scripted_progress_bars/ztr_progress_bars.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_progress_bars/ztr_progress_bars.txt",
+  "sha256": "a9a39ecde34c35b6e80a7550745df08db061926a49997e4e1261ec7265602a0a",
+  "bytes": 12690
+ },
+ "mod/common/scripted_triggers/ztrpol_ig_pole_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztrpol_ig_pole_triggers.txt",
+  "sha256": "b52b1115c7ab0cf2e33a17b398d6c306d91d53a779005da28f8ab995a78ab380",
+  "bytes": 600
+ },
+ "mod/common/scripted_triggers/ztrpol_leader_ideology_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztrpol_leader_ideology_triggers.txt",
+  "sha256": "29766203be94ad0da82bc7b94a3b41447787dce21fced4902f000738db9f316b",
+  "bytes": 7294
+ },
+ "mod/common/scripted_triggers/ztrpol_movement_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztrpol_movement_triggers.txt",
+  "sha256": "68f04f90f8a57753235d20f79c62aa103bb4dbe614114f45bf60901bc331e5e4",
+  "bytes": 880
+ },
+ "mod/common/scripted_triggers/ztrpol_pole_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztrpol_pole_triggers.txt",
+  "sha256": "5ad6f6b1e35893c931dfcc4a8de49da52fd25fc5fd0e1040747fb0edcf2cc1b8",
+  "bytes": 3373
+ },
+ "mod/common/scripted_triggers/ztrpol_tier_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztrpol_tier_triggers.txt",
+  "sha256": "08a75827d43165af5a8d1fa40e379fb0c5eca89c422c4b97c9141b393134eeec",
+  "bytes": 31153
+ },
+ "mod/common/scripted_triggers/ztrpol_vanilla_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztrpol_vanilla_triggers.txt",
+  "sha256": "0438cae569ed68e9d56cfb0eee1b66139c203c204839e6858857b440f086d715",
+  "bytes": 3100
+ },
+ "mod/common/scripted_triggers/ztrpol_vanilla_triggers_replace.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztrpol_vanilla_triggers_replace.txt",
+  "sha256": "2f3cacb34284414ee90a5162dbe9fe5ed18f2a223d9a4626c03f19c8da689822",
+  "bytes": 1090
+ },
+ "mod/common/scripted_triggers/ztr_ai_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_ai_triggers.txt",
+  "sha256": "9cdf339d024162c2bd7da9a70424f2dc87a5b73ff4fd2d00fb0fe7f83e13c6be",
+  "bytes": 2817
+ },
+ "mod/common/scripted_triggers/ztr_city_graphics_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_city_graphics_triggers.txt",
+  "sha256": "1b4d06fe6d8b1adaf590fcf13272f16251f7668c2a519d2f7f2549f0d56a6c4e",
+  "bytes": 5850
+ },
+ "mod/common/scripted_triggers/ztr_compatibility_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_compatibility_triggers.txt",
+  "sha256": "d922a89529ecd14ff85f08b13e7abea7f4ca1f0b15b2721393667ed041ac72b2",
+  "bytes": 721
+ },
+ "mod/common/scripted_triggers/ztr_decolonization_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_decolonization_triggers.txt",
+  "sha256": "55a0a4869c310f0451951e194e13addc0e630163fe0b84df9bc5828233e6c465",
+  "bytes": 46620
+ },
+ "mod/common/scripted_triggers/ztr_demography_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_demography_triggers.txt",
+  "sha256": "168e016d7e4723a0c6265ab1f36694ba93302369a6852559d678004d40916019",
+  "bytes": 1493
+ },
+ "mod/common/scripted_triggers/ztr_development_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_development_triggers.txt",
+  "sha256": "bf2bf07198d1279a8f8f9eb53dd74e914c3f8e28aef2516c937895fc6198efff",
+  "bytes": 292
+ },
+ "mod/common/scripted_triggers/ztr_extraction_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_extraction_triggers.txt",
+  "sha256": "1ec7a3233ca43dcc8fe3608edde7a409f0f71234b3706b3d4a8263c4e53c2085",
+  "bytes": 14384
+ },
+ "mod/common/scripted_triggers/ztr_flavor_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_flavor_triggers.txt",
+  "sha256": "725d4eb1b27e22df2256bd50c18c8a897ddb9702ebbbdaa43b2e9437eafc3715",
+  "bytes": 4920
+ },
+ "mod/common/scripted_triggers/ztr_geopolitic_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_geopolitic_triggers.txt",
+  "sha256": "4b743151b6760107f100422b3805207cf6398e7a4b1965b80bf2a49ff12c7da1",
+  "bytes": 1115
+ },
+ "mod/common/scripted_triggers/ztr_gfx_units.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_gfx_units.txt",
+  "sha256": "044604b629e0e6ddcf6c7f4d20403086fe4eedfac8732be23c1682c4f1e97194",
+  "bytes": 8584
+ },
+ "mod/common/scripted_triggers/ztr_literacy_trigger.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_literacy_trigger.txt",
+  "sha256": "141ed0afd6069785c637fbae07b4ad2f50ece266bb0602441ec4d69c044cd299",
+  "bytes": 2378
+ },
+ "mod/common/scripted_triggers/ztr_main_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_main_triggers.txt",
+  "sha256": "69bda2cbc8b52acfcab7189693da115fe038ce10d01f5a3ee3c85110db1bd986",
+  "bytes": 13062
+ },
+ "mod/common/scripted_triggers/ztr_nuclear_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_nuclear_triggers.txt",
+  "sha256": "8a09cf638d30e26bb4d8cdcef735052aeeca9cf575cbe75714b0e61521553717",
+  "bytes": 6687
+ },
+ "mod/common/scripted_triggers/ztr_patent_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_patent_triggers.txt",
+  "sha256": "a9063b5ce3412f9568725b8532df7c294ab42a7640f85b03c12949f8c40b37e7",
+  "bytes": 28295
+ },
+ "mod/common/scripted_triggers/ztr_research_agreement_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_research_agreement_triggers.txt",
+  "sha256": "ed9761dbc3f09b3d671109395ab0cdca3f343c7a7b07bf061022aef6c241734b",
+  "bytes": 1837
+ },
+ "mod/common/scripted_triggers/ztr_unclaimed_land_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_unclaimed_land_triggers.txt",
+  "sha256": "1f43294dac384f93982f73179c3e33a6662fbdfa94cbe377ba3d5ff7a8e83a65",
+  "bytes": 581
+ },
+ "mod/common/scripted_triggers/ztr_un_compliance_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_un_compliance_triggers.txt",
+  "sha256": "404ead816793c94bceefce2f5bedfd808518d058c6c2fae70b8831db70dc1fab",
+  "bytes": 4996
+ },
+ "mod/common/scripted_triggers/ztr_un_law_opinion_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_un_law_opinion_triggers.txt",
+  "sha256": "ce2fa7f9b78f8901a6a95db7205de816d5e6068dc68e92e1e368519bc0390dff",
+  "bytes": 6626
+ },
+ "mod/common/scripted_triggers/ztr_un_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_un_triggers.txt",
+  "sha256": "a0b0082a4a9a3744c93be9deee997b305a16fb55be652fb5f3cd820fdecc07b5",
+  "bytes": 5534
+ },
+ "mod/common/scripted_triggers/ztr_vanilla_triggers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/scripted_triggers/ztr_vanilla_triggers.txt",
+  "sha256": "6258e004eec6cbd244dfda9afc5428e7a2ab3925b1a18972b41cf1e7fe162931",
+  "bytes": 1988
+ },
+ "mod/common/script_values/ztrpol_leader_ideology_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztrpol_leader_ideology_values.txt",
+  "sha256": "b5a81f09c9046f67154a2567835fa45b30804ec97bcffb9b8c6c2ece6b9db3b1",
+  "bytes": 24661
+ },
+ "mod/common/script_values/ztrpol_movement_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztrpol_movement_values.txt",
+  "sha256": "8528c72ffd12469a03d6d7c07b0d2c25624719871cf6c73db5f7f7e5e336fc6b",
+  "bytes": 2319
+ },
+ "mod/common/script_values/ztr_ai_script_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_ai_script_values.txt",
+  "sha256": "449ef5c4618a45285819a0a6735134027713b9a95a001d3201723338c7c21e25",
+  "bytes": 12429
+ },
+ "mod/common/script_values/ztr_building_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_building_values.txt",
+  "sha256": "0030b322a3fc1b9e060ec90696cc3be7e436818898c7b78f0dc2001719dcc3e0",
+  "bytes": 1053
+ },
+ "mod/common/script_values/ztr_china_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_china_values.txt",
+  "sha256": "73f934b9a35db75ac1a784cc6f09f41b8618f552c0987f6762f7d2f928c30806",
+  "bytes": 1060
+ },
+ "mod/common/script_values/ztr_decolonization_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_decolonization_values.txt",
+  "sha256": "1d6632c7a1d339dc1ff6283e28fd5ac0275e69ac95e0e1a7aea1803ad018f2c2",
+  "bytes": 29448
+ },
+ "mod/common/script_values/ztr_demography_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_demography_values.txt",
+  "sha256": "8dd654ba27770170208270057b4d22cb354258d1e1ef169d70265910c990d300",
+  "bytes": 16496
+ },
+ "mod/common/script_values/ztr_development_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_development_values.txt",
+  "sha256": "670c1985c23eb949ba76bf04b98cfe5a1a6a48b83a38dbd50b49fd38a18a12b4",
+  "bytes": 2675
+ },
+ "mod/common/script_values/ztr_extraction_story_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_extraction_story_values.txt",
+  "sha256": "7bc43b86fa4752ac0663f1ffcb515e32b5d9bac5137e2102fa7ce06229c0e48d",
+  "bytes": 1195
+ },
+ "mod/common/script_values/ztr_general_value.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_general_value.txt",
+  "sha256": "74d58831189ce20ff1210df8d6750ad736ce2623621dab0e8cce2ccc4f42bf0c",
+  "bytes": 1521
+ },
+ "mod/common/script_values/ztr_global_warming_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_global_warming_values.txt",
+  "sha256": "61752207047c5cbdbe654b61e131823cd1860df86f24bb2030dee1160aed6d1b",
+  "bytes": 3418
+ },
+ "mod/common/script_values/ztr_map_modes_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_map_modes_values.txt",
+  "sha256": "2830b93141e41242b48dbee89c380d5a7404c9cb9926403ccdc1afddc7bebac7",
+  "bytes": 2044
+ },
+ "mod/common/script_values/ztr_nuclear_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_nuclear_values.txt",
+  "sha256": "d7f17456f1dcd5cb56372d8f6ee8dc6056d3ef2e01ebd592df41e35f73e35267",
+  "bytes": 5386
+ },
+ "mod/common/script_values/ztr_patent_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_patent_values.txt",
+  "sha256": "9618418ebabeb2eca8926d7d7495f970e4236f25c37acfd37867fb59b61d672f",
+  "bytes": 179388
+ },
+ "mod/common/script_values/ztr_research_agreement_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_research_agreement_values.txt",
+  "sha256": "e02b6844349b668a99991db508cdcee9568f9a1f5389fd0e455490bd85fb7856",
+  "bytes": 8160
+ },
+ "mod/common/script_values/ztr_research_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_research_values.txt",
+  "sha256": "c888254d0aa32f71ceaef98f37a7eec0ead2fe2b9bc47f5b1915e3c8650abec8",
+  "bytes": 15083
+ },
+ "mod/common/script_values/ztr_un_compliance_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_un_compliance_values.txt",
+  "sha256": "4c008097ae8e1896090354640068ea1521119c597f490af6777f4194c10555dd",
+  "bytes": 2630
+ },
+ "mod/common/script_values/ztr_un_dues_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_un_dues_values.txt",
+  "sha256": "93a3c145469a946ae0a9335909a28562e2a522c1b1eab58b90931931b947a1d8",
+  "bytes": 4531
+ },
+ "mod/common/script_values/ztr_un_opinion_values.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/script_values/ztr_un_opinion_values.txt",
+  "sha256": "65cc0985020ad00851275df96cec0d47ca3bcb1ca6ca0d45243165734cb097e9",
+  "bytes": 2426
+ },
+ "mod/common/ship_modifications/ztr_navy_advanced_ship_modifications.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/ship_modifications/ztr_navy_advanced_ship_modifications.txt",
+  "sha256": "f5d74d1c64add1e1c0600c02f084d3d7821823ada18810e13a81f2c248f2cc9d",
+  "bytes": 13603
+ },
+ "mod/common/ship_modifications/ztr_navy_modern_hull_modifications.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/ship_modifications/ztr_navy_modern_hull_modifications.txt",
+  "sha256": "4a0d6026484f5d5172f2f2480fd753d06af706f50f8a0db0f18a4b391803cf74",
+  "bytes": 31936
+ },
+ "mod/common/ship_modifications/ztr_navy_ship_modifications.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/ship_modifications/ztr_navy_ship_modifications.txt",
+  "sha256": "84aeb22ddafa383b85498bd61260de8aa40ab5ff8a312943bccfb1437ecef563",
+  "bytes": 23197
+ },
+ "mod/common/ship_modifications/ztr_vanilla_ship_modifications.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/ship_modifications/ztr_vanilla_ship_modifications.txt",
+  "sha256": "8169376a7181d9add86686090d1f2437014298edebfb5218b18dbbe00aec7462",
+  "bytes": 1481
+ },
+ "mod/common/ship_modification_slots/ztr_navy_ship_modification_slots.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/ship_modification_slots/ztr_navy_ship_modification_slots.txt",
+  "sha256": "4a92134db455be6dacfb591bc052282dd1d2c3f7f313cb88126b42530febda04",
+  "bytes": 431
+ },
+ "mod/common/ship_name_definitions/ztr_modern_ship_name_definitions.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/ship_name_definitions/ztr_modern_ship_name_definitions.txt",
+  "sha256": "4447c5d4a9d2d8948a6dc5cf64ca4cfa21017100e056cc5720b71d1f775be0f2",
+  "bytes": 9534
+ },
+ "mod/common/ship_types/ztr_navy_ship_types.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/ship_types/ztr_navy_ship_types.txt",
+  "sha256": "37a86880b5299dbf9699804e00ac34903707e64ad714ba73a9166415044700cf",
+  "bytes": 26220
+ },
+ "mod/common/state_traits/ztr_extraction_state_traits.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/state_traits/ztr_extraction_state_traits.txt",
+  "sha256": "48e793fa084094e97553c4e4dca0aa1de566ab4da639ceb0269e31a994bc150a",
+  "bytes": 4005
+ },
+ "mod/common/state_traits/ztr_mr_state_traits.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/state_traits/ztr_mr_state_traits.txt",
+  "sha256": "c6450d22e18f55c555f2a74ca88c37b9236f5c66679734689f1d9a03889b39f3",
+  "bytes": 208
+ },
+ "mod/common/state_traits/ztr_renewable_state_traits.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/state_traits/ztr_renewable_state_traits.txt",
+  "sha256": "6bfa9a19b2953ebf195b39213d58341b151bd9be5a33319abc1af9d8b521972b",
+  "bytes": 5972
+ },
+ "mod/common/static_modifiers/ztr_economy_modifiers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/static_modifiers/ztr_economy_modifiers.txt",
+  "sha256": "469168863757b3e0459f871265f33740263b68d3a5df996796112e60d219e78e",
+  "bytes": 2425
+ },
+ "mod/common/static_modifiers/ztr_eu_modifiers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/static_modifiers/ztr_eu_modifiers.txt",
+  "sha256": "854b2cb89d90fa3b27824ca5e31adffdadfd8b476305406174f5eca3748547ad",
+  "bytes": 625
+ },
+ "mod/common/static_modifiers/ztr_extraction_modifiers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/static_modifiers/ztr_extraction_modifiers.txt",
+  "sha256": "4dc46684dc6abaca317f7299f34ab80c429770c281fb96b1a6914be858a0c542",
+  "bytes": 10517
+ },
+ "mod/common/static_modifiers/ztr_flavor_modifiers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/static_modifiers/ztr_flavor_modifiers.txt",
+  "sha256": "acbd589f89b9e3e711f762c1971a553227df39b7c8c554882038e1a818a82727",
+  "bytes": 19276
+ },
+ "mod/common/static_modifiers/ztr_geopolitic_modifiers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/static_modifiers/ztr_geopolitic_modifiers.txt",
+  "sha256": "815d66e3f42ca6aafbe395ec25207369d05067e604d00196f871627393720693",
+  "bytes": 226
+ },
+ "mod/common/static_modifiers/ztr_patent_modifiers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/static_modifiers/ztr_patent_modifiers.txt",
+  "sha256": "2b1114861081b717e7a10639f763fc4c1e983f6a7b35fe2ba7a2e7295cd9efa8",
+  "bytes": 3624
+ },
+ "mod/common/static_modifiers/ztr_population_modifiers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/static_modifiers/ztr_population_modifiers.txt",
+  "sha256": "643e7b84c635c5c435cee9b68e4bbc4764e83282182e87d35993463367ef2b97",
+  "bytes": 5896
+ },
+ "mod/common/static_modifiers/ztr_technology_modifiers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/static_modifiers/ztr_technology_modifiers.txt",
+  "sha256": "79cd4644cf172c94643d788dbe5044e1ccc123a6c0d8641da42493199dd3920e",
+  "bytes": 4340
+ },
+ "mod/common/static_modifiers/ztr_un_modifiers.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/static_modifiers/ztr_un_modifiers.txt",
+  "sha256": "a1c25dfe33788d301ba6b5d0e6ba5b0f6e494628f049cb7d9dd0744e6c53f0c9",
+  "bytes": 8697
+ },
+ "mod/common/technology/eras/00_eras.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/technology/eras/00_eras.txt",
+  "sha256": "f5f913f2555334de309b7a7e21fde92555ead9f7a389f7c31c210f30fbc04a69",
+  "bytes": 1108
+ },
+ "mod/common/technology/eras/_eras.info": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/technology/eras/_eras.info",
+  "sha256": "4c495cb42adb4ea6e59b228e1e301077a9447286978ea045cf7a914b2200c266",
+  "bytes": 248
+ },
+ "mod/common/technology/technologies/ztr_modified_mr_military.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/technology/technologies/ztr_modified_mr_military.txt",
+  "sha256": "69a09e8d4cc6771dc163b762321f5d6e29ba65d201754ffb28cedab2b122ff0c",
+  "bytes": 515
+ },
+ "mod/common/technology/technologies/ztr_modified_mr_production.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/technology/technologies/ztr_modified_mr_production.txt",
+  "sha256": "5f538ef6722acd934e82bfbc5a552a99f33f81006669241edaf687d5b08b7b9c",
+  "bytes": 3848
+ },
+ "mod/common/technology/technologies/ztr_modified_mr_society.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/technology/technologies/ztr_modified_mr_society.txt",
+  "sha256": "2d90a6103685884ed1ea1e7b1e610bbc8b88d87ef5e5d454a6edb9d447aa3180",
+  "bytes": 3808
+ },
+ "mod/common/technology/technologies/ztr_modified_vanilla_military.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/technology/technologies/ztr_modified_vanilla_military.txt",
+  "sha256": "e68b4f58548a4a0a6d673e8ef69b8b580d2238c9a1bb3fee12dd5482e129ca78",
+  "bytes": 2541
+ },
+ "mod/common/technology/technologies/ztr_modified_vanilla_production.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/technology/technologies/ztr_modified_vanilla_production.txt",
+  "sha256": "3672937c78ea5c294b5a5fb6119823e3008d30dd42313841517499d2fe623bab",
+  "bytes": 2220
+ },
+ "mod/common/technology/technologies/ztr_modified_vanilla_society.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/technology/technologies/ztr_modified_vanilla_society.txt",
+  "sha256": "08a7b89e2eeb14d6723656706dbb3d0db423ebaad1aee29b9cb5a9f6a011bd87",
+  "bytes": 2368
+ },
+ "mod/common/technology/technologies/ztr_mr_military.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/technology/technologies/ztr_mr_military.txt",
+  "sha256": "bef68fb939a9fdafbc8c6f5a3df77671b7efe9d89eebab7596330ef6ae376f99",
+  "bytes": 2941
+ },
+ "mod/common/technology/technologies/ztr_mr_production.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/technology/technologies/ztr_mr_production.txt",
+  "sha256": "b407484a669a51147bcc47d9d2e5b3fbd633f0740542ba923fec3cfc617df938",
+  "bytes": 2660
+ },
+ "mod/common/technology/technologies/ztr_mr_society.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/technology/technologies/ztr_mr_society.txt",
+  "sha256": "7f70b27a000e955ea389e707da986afc94986603dea90632112f23bf557abff8",
+  "bytes": 4561
+ },
+ "mod/common/technology/technologies/ztr_new_military.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/technology/technologies/ztr_new_military.txt",
+  "sha256": "9741b072cef7db00b43a19e45e03a6432a8e7b55c26f27ac7d5d43d87325677e",
+  "bytes": 27316
+ },
+ "mod/common/technology/technologies/ztr_new_production.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/technology/technologies/ztr_new_production.txt",
+  "sha256": "ad06b7b79377b194b68cbba4fed53a5fb4133f05e90b4415da48944b3cd68b6c",
+  "bytes": 52001
+ },
+ "mod/common/technology/technologies/ztr_new_society.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/technology/technologies/ztr_new_society.txt",
+  "sha256": "9e86dfd051fd74b2b181e99d27f606d6c4ff56c8138a74419f9b40c0b9fccff2",
+  "bytes": 33380
+ },
+ "mod/common/treaty_articles/ztr_goods_transfer.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/treaty_articles/ztr_goods_transfer.txt",
+  "sha256": "b567f3f0c3a9c60dd94d71d8204ecbef02a97e7e7a64a4aebc159f8c8aacae32",
+  "bytes": 24858
+ },
+ "mod/common/treaty_articles/ztr_nuclear_de_escalation_treaty.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/treaty_articles/ztr_nuclear_de_escalation_treaty.txt",
+  "sha256": "5501e84e5e2992eafd179ffcca7da927199d6cc751316b0b34c160ce1fc074c3",
+  "bytes": 7417
+ },
+ "mod/common/treaty_articles/ztr_pause_nuclear_weapons_development.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/treaty_articles/ztr_pause_nuclear_weapons_development.txt",
+  "sha256": "bd938e17f6b1418c5a0fb77e1e88dbd4a5c2257ec731a1a7ff1e9b6dd3eece87",
+  "bytes": 7613
+ },
+ "mod/common/treaty_articles/ztr_research_agreement.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/treaty_articles/ztr_research_agreement.txt",
+  "sha256": "ea7d2e34efaae444cfaa877a0f4c439cedee6a57af73686d35d97a39a6f5007b",
+  "bytes": 6204
+ },
+ "mod/common/treaty_articles/ztr_technology_licence.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/treaty_articles/ztr_technology_licence.txt",
+  "sha256": "1ac00d57e47874ffa0156db5ac450831d70030adcd85fbe56a45be5ea7888bcb",
+  "bytes": 15657
+ },
+ "mod/common/treaty_articles/ztr_un_vote_commitment.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/common/treaty_articles/ztr_un_vote_commitment.txt",
+  "sha256": "bed6f374d7a9ece5c20f3f50ff73e8de2745c8205db4614c8ba78e6af30742d7",
+  "bytes": 8182
+ },
+ "mod/events/bic_breakup.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/bic_breakup.txt",
+  "sha256": "c8863638a048623fd29fe0a2f26f844ab8b0ac030bb86b8a4f493a12a010e1b5",
+  "bytes": 3950
+ },
+ "mod/events/major_famine_events.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/major_famine_events.txt",
+  "sha256": "f270f63558d37ff7e1e907dffbe593576aaa1eb8500830c2db7c28717933fa17",
+  "bytes": 5221
+ },
+ "mod/events/neighbor_events.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/neighbor_events.txt",
+  "sha256": "ba0adb1954149668a5b04e94135eeb404d6863a4cf7c1f05f51fb474fbca0c61",
+  "bytes": 12939
+ },
+ "mod/events/red_scare_events.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/red_scare_events.txt",
+  "sha256": "6e790f88a9e38684bae5d18efee2524d26820eca785ab55771627056f5517642",
+  "bytes": 34973
+ },
+ "mod/events/spanish_flu_events.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/spanish_flu_events.txt",
+  "sha256": "b3a4edac7b8299861d12c77fa66165e1fa95cdc5ea00d11ce88e3c18239b4332",
+  "bytes": 24997
+ },
+ "mod/events/yeet_pops.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/yeet_pops.txt",
+  "sha256": "7f8c2824b12c33909fb0046b4882b49fc974ee5e11f0c99dd99ecc4131472715",
+  "bytes": 4534
+ },
+ "mod/events/ztr_arable_land.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/ztr_arable_land.txt",
+  "sha256": "6b20223ceb9b43ef7338a8fd43cb511d5d98ead6c3452702647e37e64bf290ab",
+  "bytes": 5611
+ },
+ "mod/events/ztr_atomic.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/ztr_atomic.txt",
+  "sha256": "0c2bef439a30db97aed332e9cafe10d1a68ecadb2c00d95073e584cf5ba3ab69",
+  "bytes": 12621
+ },
+ "mod/events/ztr_culture_obsession_unused.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/ztr_culture_obsession_unused.txt",
+  "sha256": "4760882f1b9be49ed65324e77bf4582dde9cea2653676ed7f511253c569c58f3",
+  "bytes": 3376
+ },
+ "mod/events/ztr_extraction_events.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/ztr_extraction_events.txt",
+  "sha256": "197c5ba58a1831f6418713babefcc0b699e1d831d56b152b27adfb8b02150d02",
+  "bytes": 7452
+ },
+ "mod/events/ztr_extraction_story_events.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/ztr_extraction_story_events.txt",
+  "sha256": "90625350ee7b7d4364fea6bc908cd8909f657ab83c52a17ea4a23a0582a47315",
+  "bytes": 41053
+ },
+ "mod/events/ztr_global_warming.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/ztr_global_warming.txt",
+  "sha256": "f1cce183f6ea09d8361347dbb8905f39d97f82d1ab01926231111f8a931d6e2e",
+  "bytes": 5527
+ },
+ "mod/events/ztr_global_warming_stages.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/ztr_global_warming_stages.txt",
+  "sha256": "43fd1c24db7531e98f5b16d90874f56a7b58bcbad6a6dfb2af1b86c2a54d3456",
+  "bytes": 2491
+ },
+ "mod/events/ztr_main_events.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/ztr_main_events.txt",
+  "sha256": "da64074782579d65f7c6bb83278dafca38b77649c8930e3095be84f067cf4931",
+  "bytes": 10026
+ },
+ "mod/events/ztr_modern_individualism.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/ztr_modern_individualism.txt",
+  "sha256": "a3b20429e1b7f5fcff61e2e2121a0847e2aff694f0bae52f1024cf08b9732207",
+  "bytes": 1659
+ },
+ "mod/events/ztr_patent_events.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/ztr_patent_events.txt",
+  "sha256": "cef095ff32e911f0f835391b093f7b4afc5f473712c0e1b5543b7e0b413b1696",
+  "bytes": 6285
+ },
+ "mod/events/ztr_superpower.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/ztr_superpower.txt",
+  "sha256": "d9bd79755cb3b6b1b55e35185a9b3d512d2dfde646c8e238b6761dffa57c0e6c",
+  "bytes": 1443
+ },
+ "mod/events/ztr_technology.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/ztr_technology.txt",
+  "sha256": "05ed35089e4b232e3cf15c7c495b8ffa5eeaa5084dcc4221eea8933b3582057e",
+  "bytes": 8037
+ },
+ "mod/events/agitators_events/agitators_law_events.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/agitators_events/agitators_law_events.txt",
+  "sha256": "317b468094ddbfb0955e843829ab5e40d471495280c92403aafc2f375c1e0e02",
+  "bytes": 63434
+ },
+ "mod/events/australia/new_zealand_creation.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/australia/new_zealand_creation.txt",
+  "sha256": "ac88e06ae3edeab0b2bbd353e7e9a6684e4268a99187df4cf3fe82321319cf35",
+  "bytes": 2124
+ },
+ "mod/events/austria/austrian_empire_collapse.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/austria/austrian_empire_collapse.txt",
+  "sha256": "f3be076df2c7b06a16d0c9308b3312fb73e17a2c6cfe22371e4836ee328d960e",
+  "bytes": 49616
+ },
+ "mod/events/brazil/brazil_pop.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/brazil/brazil_pop.txt",
+  "sha256": "4586afec1197053e47d7fc6c95c536f2157e66a43dcfcf29eeadf087d5ac708c",
+  "bytes": 2499
+ },
+ "mod/events/china/the_future_of_china.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/china/the_future_of_china.txt",
+  "sha256": "a5e6cdf8034b8248d4f11c28bd9649d468b63d025102e67df03727005d231b97",
+  "bytes": 24737
+ },
+ "mod/events/china/ztr_communist_china.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/china/ztr_communist_china.txt",
+  "sha256": "386550ced4c5d217ac3e4a3a1d24ba43bbac833eaf71a3002e4a5e8b7b2f821f",
+  "bytes": 15963
+ },
+ "mod/events/communism/ztr_proletariat.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/communism/ztr_proletariat.txt",
+  "sha256": "214b63948dad5ca21ff8aedd964afba7f3c64b4bc12d3f0e158e44515d474537",
+  "bytes": 16103
+ },
+ "mod/events/decolonization/colony_pop.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/decolonization/colony_pop.txt",
+  "sha256": "7f4105b9b1866b1f0907fcaf23826703e4cc79d457ed273fec11fbaf053be2d7",
+  "bytes": 5355
+ },
+ "mod/events/decolonization/ztr_decolonization.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/decolonization/ztr_decolonization.txt",
+  "sha256": "0053f70beb1f424668849708721e5e3522fda19ca26027f66c5036208502ea3f",
+  "bytes": 330210
+ },
+ "mod/events/decolonization/ztr_decolonization_phases.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/decolonization/ztr_decolonization_phases.txt",
+  "sha256": "3b6055343f1b390de79898d55034add110e08946a033a52a33dea44c6d9a00ea",
+  "bytes": 32303
+ },
+ "mod/events/decolonization/ztr_decolonization_slavery.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/decolonization/ztr_decolonization_slavery.txt",
+  "sha256": "8b0f0ceed9f55240a5493d581d3533baf19ab65bd8ef474c23c4b9dcf0df333e",
+  "bytes": 13133
+ },
+ "mod/events/france/france_pop.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/france/france_pop.txt",
+  "sha256": "ffaf05b0d46c18c4468ad88e4b6a19e5d6baac69f263cd8a85d48636b4133721",
+  "bytes": 1344
+ },
+ "mod/events/germany/germany_pop.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/germany/germany_pop.txt",
+  "sha256": "c8b79197c4653cf71235487c356f237bc5cdb9045aeb5dc0b2469c2a6e81039e",
+  "bytes": 2870
+ },
+ "mod/events/germany/super_germany.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/germany/super_germany.txt",
+  "sha256": "ca4e2779116a173808562c23718691c507ca2cab4dda28f24294b17e2d7bae9c",
+  "bytes": 12115
+ },
+ "mod/events/germany/ztr_austrian_german_partition_treaty.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/germany/ztr_austrian_german_partition_treaty.txt",
+  "sha256": "fa0b2754001c181ca3ccab9b460f78801ac6c15a776040e7e9ecae14a3cb79a8",
+  "bytes": 11372
+ },
+ "mod/events/india/durrand_line_event.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/india/durrand_line_event.txt",
+  "sha256": "5074c0878361e1dc98138fb4439074e249d8ec2e7af4c1e3b4d508b402f24575",
+  "bytes": 1602
+ },
+ "mod/events/india/india_independence.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/india/india_independence.txt",
+  "sha256": "1095d184a0d0fb8110de58748471c5c1e3014ba5773eea854c8b7d53eda38c65",
+  "bytes": 5172
+ },
+ "mod/events/international_organizations/imf_events.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/international_organizations/imf_events.txt",
+  "sha256": "d8286a760169dcab77734d092dc3e16580197e10fb52ab1784f888c141e3d2ae",
+  "bytes": 4020
+ },
+ "mod/events/international_organizations/imf_modernization.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/international_organizations/imf_modernization.txt",
+  "sha256": "3c2c2618d80d6d5a23980590902e434eaf493238bd9ebae9f2355e7d950a884e",
+  "bytes": 18151
+ },
+ "mod/events/international_organizations/un_events.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/international_organizations/un_events.txt",
+  "sha256": "b20ecea8858059f8c9b38e2e70486c274bf806c9f2c3b9d2683233818b856b17",
+  "bytes": 42234
+ },
+ "mod/events/international_organizations/ztr_un_compliance_events.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/international_organizations/ztr_un_compliance_events.txt",
+  "sha256": "2c993094632a702912c8a5b1e0bd612e646b4a0680fe0809a06b47ab22d6bd83",
+  "bytes": 10194
+ },
+ "mod/events/international_organizations/ztr_un_iaea_events.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/international_organizations/ztr_un_iaea_events.txt",
+  "sha256": "d235146341362f51bd678e8b8cb2f35a60e3701a0aa2979300d9ba56797185ab",
+  "bytes": 5893
+ },
+ "mod/events/japan/japan_economy.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/japan/japan_economy.txt",
+  "sha256": "de4aa8aeb3a449f6c75f11e33c4608031f182a1ebebd7572d87e6bb563494332",
+  "bytes": 969
+ },
+ "mod/events/law_events/anarchy_law.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/law_events/anarchy_law.txt",
+  "sha256": "2e89e65694766ac2fb6bb8ddd196e45fc51963da3b46e1a0c93c02e4d3386e4a",
+  "bytes": 9354
+ },
+ "mod/events/middle_east/middle_east_events.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/middle_east/middle_east_events.txt",
+  "sha256": "229abbe3bc626297d72774b912ae8c80d5e28a783f73cc66ea844af64d17bb2b",
+  "bytes": 16166
+ },
+ "mod/events/ottoman_empire/ottoman_empire_collapse.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/ottoman_empire/ottoman_empire_collapse.txt",
+  "sha256": "8484b0af2152e15e81fdd791b7e145c325a87885de47dbc7e49c37f7e7f4960f",
+  "bytes": 27609
+ },
+ "mod/events/politics/ztrpol_ig_ideology_events.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/politics/ztrpol_ig_ideology_events.txt",
+  "sha256": "00d299e19a1331fdbe163ad860ffdcb164a48cd14e7fdd3c4a474184da8c802a",
+  "bytes": 968
+ },
+ "mod/events/russia/russian_revolution.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/russia/russian_revolution.txt",
+  "sha256": "068417711d8c05ae9b8a9c4a878699e042ccc32803809a257ab1882811e0ef72",
+  "bytes": 38075
+ },
+ "mod/events/saudi_arabia/arabia_unification.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/saudi_arabia/arabia_unification.txt",
+  "sha256": "b4f050c8af6f552af1d5df8e2c12f4510f34603d765010c3fe0e1300ad35611f",
+  "bytes": 2527
+ },
+ "mod/events/soi_events/00_lobbies_events_04.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/soi_events/00_lobbies_events_04.txt",
+  "sha256": "262d639f55f07f16a0a2ed264ac5511723853fc19c829dbb42e863d31b3d4de8",
+  "bytes": 122554
+ },
+ "mod/events/switzerland/swiss_neutrality.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/switzerland/swiss_neutrality.txt",
+  "sha256": "3830506267768552a2f30a97dc756d92a32ef276445a3d0f067ff8f69b841ed5",
+  "bytes": 1208
+ },
+ "mod/events/united_kingdom/irish_independence.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/united_kingdom/irish_independence.txt",
+  "sha256": "1ac58d8fad12ee64bfaf9515895a682ff12c045ef3c9e99f5fbdf6965b931402",
+  "bytes": 17279
+ },
+ "mod/events/usa/usa_economy.txt": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/events/usa/usa_economy.txt",
+  "sha256": "324a437f8a4046536c5cf967ef3fd523a80bbc534bff58adc3f700c78cdc05a2",
+  "bytes": 4612
+ },
+ "mod/gui/01_goods_texticons.gui": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/gui/01_goods_texticons.gui",
+  "sha256": "aaf4dafb48f81649f9e7d00818575e6cc24587836375ae91d1b5a62341251b4b",
+  "bytes": 6654
+ },
+ "mod/gui/companies_panel.gui": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/gui/companies_panel.gui",
+  "sha256": "d9a802ebe3c159e04ea5962d5fc723b21c56d32d2e0f51197c4f5ede7681cbbd",
+  "bytes": 42008
+ },
+ "mod/gui/ztr_patent_texticons.gui": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/gui/ztr_patent_texticons.gui",
+  "sha256": "2d69e601237bd0afd18c45ded136787501da873c63cb36e4773804bb099cdf74",
+  "bytes": 5330
+ },
+ "mod/gui/ztr_texticons.gui": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/gui/ztr_texticons.gui",
+  "sha256": "69990f3f1a81742ddc20942f58fb9a3d6b4409676789764c9357ee683d973ad8",
+  "bytes": 7132
+ },
+ "mod/localization/english/ztr_atomic_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_atomic_l_english.yml",
+  "sha256": "57babd7a7c254e41b5ded599a96073cdf141edc05c1627dd9296e6f48690e9f1",
+  "bytes": 37049
+ },
+ "mod/localization/english/ztr_austria_events_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_austria_events_l_english.yml",
+  "sha256": "3ffad7df1635fd7a259269b4df3ce4cf7b83ff74b22347b2b45e49e0b403abfe",
+  "bytes": 10329
+ },
+ "mod/localization/english/ztr_buildings_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_buildings_l_english.yml",
+  "sha256": "adba0b430d05964a946fa5a3561f5edf8e21314d23d62a1061ebefb4e86ba161",
+  "bytes": 14889
+ },
+ "mod/localization/english/ztr_companies_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_companies_l_english.yml",
+  "sha256": "c4247e193bc936f5aeb84c1a4bd2be1896c819716690c0fa33133ea83d219080",
+  "bytes": 9303
+ },
+ "mod/localization/english/ztr_concepts_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_concepts_l_english.yml",
+  "sha256": "fd6379c26fa586094b3c4367d478dd13e5d751d5b7f134ba2ce695edd5c8e53c",
+  "bytes": 40999
+ },
+ "mod/localization/english/ztr_decisions_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_decisions_l_english.yml",
+  "sha256": "2ad6e30bed387cd399e9f948978c9f967f4dac65ebaa02de1e56b7c7eb5a3ea9",
+  "bytes": 37084
+ },
+ "mod/localization/english/ztr_decolonization_events_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_decolonization_events_l_english.yml",
+  "sha256": "cd325dff71ab0fe17f1d8d29bd6e445f42a446e7b4a960e695d16d177d21763e",
+  "bytes": 124918
+ },
+ "mod/localization/english/ztr_demography_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_demography_l_english.yml",
+  "sha256": "90dd3080958a87126f54b40bd8bba3c787f5526cba63be18034d48d006e4fa38",
+  "bytes": 16959
+ },
+ "mod/localization/english/ztr_events_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_events_l_english.yml",
+  "sha256": "2212e5226ee11df0fb0a599fc3691133cf01fdce48148a92752b23a1462d8ca8",
+  "bytes": 161375
+ },
+ "mod/localization/english/ztr_extraction_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_extraction_l_english.yml",
+  "sha256": "5aa5a9f46551c5a89c1448fd49b8e6ada23f745f9878092f996a21fbfd3d98ef",
+  "bytes": 35559
+ },
+ "mod/localization/english/ztr_game_rules_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_game_rules_l_english.yml",
+  "sha256": "22cace8e03e710269344b470d85977e732484f3acd5b072395d5fcf7453a9e3e",
+  "bytes": 5490
+ },
+ "mod/localization/english/ztr_goods_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_goods_l_english.yml",
+  "sha256": "afc1a74de25446aa6d5a6fae3869b5ddb9cf363e75da13e4c1e92680963f985c",
+  "bytes": 21104
+ },
+ "mod/localization/english/ztr_harvest_conditions_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_harvest_conditions_l_english.yml",
+  "sha256": "bb8c1e5d647b7a7170b166718743535affc7cb626e32f8c9adae653cdd517821",
+  "bytes": 4616
+ },
+ "mod/localization/english/ztr_ideologies_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_ideologies_l_english.yml",
+  "sha256": "a7d9f4e4366ce4238190838549d505bb018c60110207d0c2153ae54da1f7b893",
+  "bytes": 16186
+ },
+ "mod/localization/english/ztr_institution_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_institution_l_english.yml",
+  "sha256": "587b59f3e33ecb0ab96c0e2348fd139d6a4b87d7cce30fdbd180a1b7431d034a",
+  "bytes": 1035
+ },
+ "mod/localization/english/ztr_inventions_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_inventions_l_english.yml",
+  "sha256": "7e0a683ebe88174f151165712a0e25cfeaa290b2c8b7bda134c15419a371140c",
+  "bytes": 116225
+ },
+ "mod/localization/english/ztr_journal_entries_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_journal_entries_l_english.yml",
+  "sha256": "213bb3233024eb74d2a846a74b3ac0826b71afd18ab735b568a1f73993d6a179",
+  "bytes": 126590
+ },
+ "mod/localization/english/ztr_laws_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_laws_l_english.yml",
+  "sha256": "cbdce69d3e5d42443a9bac023fc419b304bc22aed62d601c5c9099a9724f3523",
+  "bytes": 13595
+ },
+ "mod/localization/english/ztr_mr_inventions_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_mr_inventions_l_english.yml",
+  "sha256": "f7203546b9e0d7f023dd5d145d2315adf185784b5b2d9fc20f845d69a5491824",
+  "bytes": 14538
+ },
+ "mod/localization/english/ztr_new_countries_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_new_countries_l_english.yml",
+  "sha256": "6b38c18158fe070712c5ef5564ee2c47532ef62debd20cda6a7044e21b9d491e",
+  "bytes": 1930
+ },
+ "mod/localization/english/ztr_other_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_other_l_english.yml",
+  "sha256": "e46d863895691bbbfa96d17873b423a0b6cbd9eb6ca11037e71d45e67962e871",
+  "bytes": 57331
+ },
+ "mod/localization/english/ztr_patents_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_patents_l_english.yml",
+  "sha256": "7c8883e20471fb338dde853ae5e858011fd7c5cd79cf83de860ee933e2899b91",
+  "bytes": 75558
+ },
+ "mod/localization/english/ztr_patent_companies_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_patent_companies_l_english.yml",
+  "sha256": "7a81c9b86d13666b6048a38f5b450a82b90213e2476f19dd98ded36793a70e91",
+  "bytes": 83778
+ },
+ "mod/localization/english/ztr_political_ig_traits_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_political_ig_traits_l_english.yml",
+  "sha256": "ea5b9a88988492390385eb482810549c8ef1631a5396577dcee962db2a9bc8c4",
+  "bytes": 3864
+ },
+ "mod/localization/english/ztr_political_movements_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_political_movements_l_english.yml",
+  "sha256": "18b18430d1f3db5177396ae35609b8de6f1a2823e0e0110497be081cf5daadab",
+  "bytes": 10598
+ },
+ "mod/localization/english/ztr_political_parties_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_political_parties_l_english.yml",
+  "sha256": "1575405d5058b38ccfd6339c1ef0b09ac4e97c02e6be2bb499c309b4b9759e2d",
+  "bytes": 3673
+ },
+ "mod/localization/english/ztr_prestige_goods_je_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_prestige_goods_je_l_english.yml",
+  "sha256": "f3aca00996bcf7ed87ee1b71c7ebd97ff7ff13628cc6fdca777f8fb86e956677",
+  "bytes": 10007
+ },
+ "mod/localization/english/ztr_production_methods_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_production_methods_l_english.yml",
+  "sha256": "fa9d3a33ba920d548f224d06fa40d5dd43219937b54111426a09b7b011ec34b2",
+  "bytes": 48869
+ },
+ "mod/localization/english/ztr_state_traits_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_state_traits_l_english.yml",
+  "sha256": "d1ec0a3fca654c1bf3bb3a1f3adcdb8020a41ed20ed899445153c4411ee8dc3d",
+  "bytes": 14449
+ },
+ "mod/localization/english/ztr_superstates_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/ztr_superstates_l_english.yml",
+  "sha256": "d86e73afc67041fe9c17e1632a4a527a22ec7f7dc6202b2f90b59f2f4a56c0a8",
+  "bytes": 3618
+ },
+ "mod/localization/english/replace/overwriting_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/replace/overwriting_l_english.yml",
+  "sha256": "c6635450efc8eaee3b328ea9b6e85ba96422af4268159c47b527f9d31be0e2bf",
+  "bytes": 2977
+ },
+ "mod/localization/english/replace/ztr_patent_tech_desc_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/replace/ztr_patent_tech_desc_l_english.yml",
+  "sha256": "7dc0c12138ca52bcf16d49b8bcd9e4def54a993a7ea10e6e6ad52815b591210a",
+  "bytes": 139891
+ },
+ "mod/localization/english/replace/ztr_patent_tooltips_l_english.yml": {
+  "url": "https://raw.githubusercontent.com/mattia2110/tech-and-res/f199c8f8fcd76e4fc6fd1de43528949a33ab1197/localization/english/replace/ztr_patent_tooltips_l_english.yml",
+  "sha256": "aebcd43cfe0b224614b47bd9bd1baef52a4b73bc9d396bef9cf259aab5ddb508",
+  "bytes": 1058
+ },
+ "extra/ships.json": {
+  "url": "https://raw.githubusercontent.com/alcaras/v3ref/bd8e3f7da313a57d0509559d59cff7617cc49513/src/data/ships.json",
+  "sha256": "c4834b8c41483235f9f4fa3a5ba84905b44e2005e68cf3b897f2152daf346677",
+  "bytes": 203332
+ },
+ "extra/subjects.json": {
+  "url": "https://raw.githubusercontent.com/alcaras/v3ref/bd8e3f7da313a57d0509559d59cff7617cc49513/src/data/subjects.json",
+  "sha256": "e900314dc04c82783b474b1fca7cd3e9290cbea16a5d04dd2f9968632c5e0c69",
+  "bytes": 3313
+ },
+ "extra/plays.json": {
+  "url": "https://raw.githubusercontent.com/alcaras/v3ref/bd8e3f7da313a57d0509559d59cff7617cc49513/src/data/plays.json",
+  "sha256": "c9551f188c3042f46299f72842f38f1ac59a4af19679794391a250f34de82c30",
+  "bytes": 26102
+ },
+ "extra/power_blocs.json": {
+  "url": "https://raw.githubusercontent.com/alcaras/v3ref/bd8e3f7da313a57d0509559d59cff7617cc49513/src/data/power_blocs.json",
+  "sha256": "c5d02677071ee2d6468823b884923981177c7d5c38d31fbcc507ec521f34ae98",
+  "bytes": 74328
+ },
+ "extra/techs.json": {
+  "url": "https://raw.githubusercontent.com/alcaras/v3ref/bd8e3f7da313a57d0509559d59cff7617cc49513/src/data/techs.json",
+  "sha256": "c52afbdac30a8534c9b88a4bed4407b8a144b77e2fb1a2e45e753bbe250a321c",
+  "bytes": 149660
+ },
+ "extra/religions.json": {
+  "url": "https://raw.githubusercontent.com/alcaras/v3ref/bd8e3f7da313a57d0509559d59cff7617cc49513/src/data/religions.json",
+  "sha256": "21873ae250cf20f524981453389f10bbd38578b7808c98d138234ce2abd890ed",
+  "bytes": 3916
+ },
+ "extra/achievements_status.json": {
+  "url": "https://raw.githubusercontent.com/HerdMoon/vic3-compendium/5a8361ae8332bae7eebcf89e1696bef89301bf07/data/achievements_status.json",
+  "sha256": "39da7eefea4171d950cf606bfe8885c3e7bbabc2769a8ddc7d5bf8695cd1319c",
+  "bytes": 128292
+ },
+ "extra/modifiers.log": {
+  "url": "https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Modding-Digests/d77a1c02e69ce377d9d2a613118f5b29c266a165/1.15.3/docs/modifiers.log",
+  "sha256": "6215c8fcfaf624ec83902305f313c739023d8d9f344a3e445098dce974f07e74",
+  "bytes": 908089
+ },
+ "extra/on_actions.log": {
+  "url": "https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Modding-Digests/d77a1c02e69ce377d9d2a613118f5b29c266a165/1.15.3/docs/on_actions.log",
+  "sha256": "5c76431c1f7408956d7b6a8204677bb0ded3f872bfa61bf0053600ccddd936cc",
+  "bytes": 25102
+ },
+ "extra/effects.log": {
+  "url": "https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Modding-Digests/d77a1c02e69ce377d9d2a613118f5b29c266a165/1.15.3/docs/effects.log",
+  "sha256": "5cdf605890f5dda725d6202bc04dc82519767c5aba9dfe34563623eee437cec5",
+  "bytes": 1076079
+ },
+ "extra/event_targets.log": {
+  "url": "https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Modding-Digests/d77a1c02e69ce377d9d2a613118f5b29c266a165/1.15.3/docs/event_targets.log",
+  "sha256": "1e185307edda8e373aa4815d6a177ebbc47aa32dabfe6904d9194a0be87bc16a",
+  "bytes": 68721
+ },
+ "extra/event_scopes.log": {
+  "url": "https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Modding-Digests/d77a1c02e69ce377d9d2a613118f5b29c266a165/1.15.3/docs/event_scopes.log",
+  "sha256": "1d2cf50eacf22669cf1d2cdecf6625e4f3e19b47bd7d3c4a5cf0b32bdb28d7b8",
+  "bytes": 13286
+ },
+ "extra/triggers.log": {
+  "url": "https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Modding-Digests/d77a1c02e69ce377d9d2a613118f5b29c266a165/1.15.3/docs/triggers.log",
+  "sha256": "1e87e8a8f49909936068b90367f619155bbe8dbef2c5308c872c77e84aa86283",
+  "bytes": 499144
+ }
+}

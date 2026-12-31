@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>消费包对照 · VIX3</title>
+<style>
+*{box-sizing:border-box;scrollbar-width:thin;scrollbar-color:#c4d1e3 transparent}body{margin:0;display:flex;flex-direction:column;height:100dvh;background:#fff;color:#1e344e;font:14px/1.5 "Segoe UI","Microsoft YaHei UI",sans-serif;font-variant-numeric:tabular-nums;--blue:#165fc3;--edge:#dee6ee;--muted:#667990;--mono:Consolas,monospace}
+header,.row,.tabs,.summary,.controls,footer,.name,.matrixTools{display:flex;align-items:center;gap:12px}
+header,footer{padding:0 24px;flex:none;height:58px;border-bottom:1px solid var(--edge)}
+h1,h2,h3,p{margin:0}h1{font-size:17px}h2{font-size:15px}h3{font-size:13px}
+.brand{font-weight:750;font-size:21px;letter-spacing:-.4px;display:flex;gap:9px;align-items:center;color:#16365b}
+.brand svg{width:25px}.sep{height:20px;border-left:1px solid var(--edge);margin:0 5px}
+small,footer,.muted{font-size:12px;color:var(--muted)}.push{margin-left:auto}
+button,input,select{font:inherit;color:inherit;border-radius:5px;min-width:0}button,select{cursor:pointer}
+button{border:0;background:transparent;padding:5px 9px;font-size:13px}button:hover{background:#e8f1fc;color:var(--blue)}button:disabled{color:#a0afbd;cursor:default}
+input,select,.outline{height:32px;border:1px solid #cedaea;background:#fff;padding:4px 9px;font-size:13px}
+input:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid #77a9e9;outline-offset:1px}
+#close{font-size:20px;line-height:1}
+.tabs{gap:3px;background:#eef3f9;padding:3px;border-radius:6px}
+.tabs button{padding:5px 14px;color:#475e78}
+.tabs .on{background:white;color:var(--blue);font-weight:600;box-shadow:0 1px 4px #152c511a}
+.controls{padding:13px 24px;border-bottom:1px solid var(--edge);gap:8px;flex-wrap:wrap}
+#level{font:600 16px var(--mono);width:59px;text-align:center;appearance:textfield}
+#level::-webkit-inner-spin-button{appearance:none}
+#slide{width:clamp(125px,23vw,430px);flex:1;accent-color:#216bd4;cursor:pointer;box-shadow:none}
+#quick{display:flex;gap:2px}#quick button{font:13px var(--mono);min-width:34px}
+#quick .on,.tag{background:#e9f2ff;color:var(--blue);font-weight:600}
+.summary{border-bottom:1px solid var(--edge);padding:14px 0;gap:0}
+.summary>div{flex:1;padding:0 24px;min-width:max-content}.summary>div+div{border-left:1px solid var(--edge)}
+.summary strong{font:600 22px/1.4 var(--mono);display:block}
+.blue{color:var(--blue)}.green{color:#007966}.amber{color:#935319}
+.tag{padding:2px 6px;border-radius:4px;font-size:11.5px;white-space:nowrap}
+.tag.green{background:#e3f6f0;color:#0a7461}.tag.amber{background:#fff1e0;color:#915105}
+main{min-height:0;flex:1;display:grid;grid-template-columns:minmax(0,1.23fr) minmax(440px,1fr)}
+article,aside{min-width:0;overflow:auto;padding:0 22px 18px}
+aside{border-left:1px solid var(--edge);background:#fbfcfe}aside .row{margin-bottom:8px}
+.head{padding:15px 0 12px;display:flex;align-items:center;gap:9px;min-height:50px}
+table{width:100%;border-collapse:separate;border-spacing:0;white-space:nowrap;text-align:right;font:13px/1.46 var(--mono)}
+th,td{padding:7px 10px;border-bottom:1px solid #e5ebf2}th{position:sticky;top:0;background:#f0f5fa;color:#526780;font:500 12px "Microsoft YaHei UI",sans-serif;z-index:2}
+td:first-child,th:first-child{text-align:left;font:13px "Microsoft YaHei UI",sans-serif}
+td:first-child button{padding:0;color:#185eb5;white-space:nowrap}tbody tr:hover{background:#f4f8fe}
+tbody tr.chosen{background:#e9f3ff}tr.chosen td:first-child{box-shadow:inset 3px 0 #216cd4}
+#budget tbody tr{cursor:pointer}#budget td:nth-child(2){color:#697c94;font-size:12px}
+#budget td:nth-child(4){font-weight:700;color:#184d91}
+#budget td:first-child{min-width:123px}
+#budget td:last-child{width:25%}
+#budget .tag{margin-left:6px;font-size:10px;padding:1px 4px}
+.meter{display:grid;grid-template-columns:minmax(36px,1fr) 54px;align-items:center;gap:5px}
+.meter span{background:#e7eef7;height:6px;display:block;border-radius:4px}
+.meter i{display:block;background:#4584d5;border-radius:4px;height:6px}
+tfoot td{font-weight:600;color:#1b416b;background:#f4f7fb}
+#product td:first-child{white-space:normal;min-width:112px}
+#product td{background:#fff;font-size:12.5px}
+#product td s{font-size:11px;color:#75869b;margin-right:5px}
+#product td .tag{margin-left:5px}
+#product tr.removed td{color:#828d9c;background:#f5f7fa;text-decoration:line-through}
+#product .note{padding-top:10px}
+#product select{max-width:165px;font-weight:600}
+.note{color:#5b7189;font-size:12px;line-height:1.7;margin:6px 0}
+.block{padding:13px 0;border-top:1px solid var(--edge);margin-top:15px}
+.block .row{margin-bottom:6px}
+.chips{display:flex;gap:5px;flex-wrap:wrap}
+.chips button{border:1px solid #d9e2ed;background:#fff;padding:3px 7px;font-size:12px}
+.chips .on,.chips button:hover{background:#eaf3ff;color:var(--blue);border-color:#96b8e8}
+#series{height:88px;display:flex;align-items:flex-end;gap:1px;position:relative;border-bottom:1px solid #bacde3;margin:10px 0 2px}
+#series button{padding:0;flex:1;min-width:0;position:relative;height:100%;border-radius:0;display:flex;align-items:flex-end}
+#series i{width:100%;background:#91b4e5;min-height:0}
+#series button.on{background:#d9eaff;box-shadow:0 0 0 1px #226ed5}
+#series button:hover i,#series button.on i{background:#1766d1}
+.ticks{display:flex;justify-content:space-between;font:11px var(--mono);color:#667a91}
+footer{height:auto;min-height:35px;padding-block:6px;background:#f7f9fc;border-top:1px solid var(--edge)}
+[hidden]{display:none!important}
+#matrix{grid-column:1/-1;display:flex;flex-direction:column;min-height:0}
+.matrixTools{padding:10px 20px;flex-wrap:wrap}#matrixView{overflow:auto;min-height:0;flex:1}
+#matrixView td,#matrixView th{min-width:74px;padding:8px 7px}
+#matrixView td:first-child,#matrixView th:first-child{position:sticky;left:0;z-index:1;background:#f5f8fb;padding-left:13px}
+#matrixView th:first-child{z-index:3}
+#matrixView tr.chosen td:first-child{background:#e4eeff}
+#matrixView td{cursor:pointer;font-size:12.5px}
+#matrixView td:hover{box-shadow:inset 0 0 0 1.5px var(--blue)}
+#matrixView td.changed{background:#edf7f2;color:#007463}
+#matrixView tr.chosen td{border-bottom-color:#82aee4;border-top:1px solid #82aee4}
+#matrixView td:nth-child(2){font-weight:700}
+#matrixView th{top:0}#matrixView th:nth-child(2){color:var(--blue)}
+@media(max-width:1190px){main{grid-template-columns:minmax(0,1.2fr) minmax(400px,1fr)}th,td{padding:7px 6px}aside,article{padding-inline:12px}#quick button{padding-inline:6px}.summary>div{padding-inline:16px}header,.controls,footer{padding-inline:15px}}
+@media(max-width:970px){body{height:auto;min-height:100dvh}header{height:auto;padding-block:10px;flex-wrap:wrap}.controls{gap:6px}#quick{width:100%;justify-content:space-between}.summary{overflow:auto}.summary strong{font-size:17px}main{display:block}aside{border-left:0;border-top:1px solid var(--edge)}article{overflow-x:auto}#matrixView{max-height:62dvh}#product .head{flex-wrap:wrap}#stamp{display:none}footer{flex-wrap:wrap}.matrixTools{padding:10px}.tabs button{padding-inline:8px}}
+@media(max-width:570px){header{gap:6px}.brand{font-size:17px}.brand svg{width:20px}.tabs{order:3;width:100%}.tabs button{flex:1}#quick{overflow:auto}#slide{min-width:65px}#quick button{min-width:27px}.summary>div{padding-inline:11px}.summary{flex-wrap:wrap;gap:9px 0}.summary>div{flex-basis:33%}.summary>div:nth-child(4){border-left:0}#budget td:last-child,#budget th:last-child{display:none}th,td{padding:7px 4px}#budget td:first-child{min-width:88px}aside,article{padding-inline:9px}.head .muted{display:none}}
+</style></head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 32 32" fill="#1466df"><path d="M2 8 16 1 30 8 16 15ZM2 11l6 3v6l5 2.5v7L2 24Zm28 0v13l-14 7v-13l6-3v7l2-1v-7Z"/></svg>VIX3</div><i class="sep"></i><h1>消费包对照</h1>
+<span class="tag">原版 + Tech &amp; Res</span>
+<div class="tabs push"><button id="single" class="on">分档查看</button><button id="multi">全部 99 档</button></div>
+<small id="stamp">只读参考 · 不含草稿</small><button id="close" title="关闭对照" hidden>×</button></header>
+<div class="controls"><strong>财富等级</strong><button id="prev" class="outline" aria-label="上一档">−</button><input id="level" type="number" min="1" max="99" value="20" aria-label="财富等级"><button id="next" class="outline" aria-label="下一档">+</button><input id="slide" type="range" min="1" max="99" value="20" aria-label="拖动调整财富等级"><div id="quick"></div></div>
+<div class="summary" id="summary"></div>
+<main>
+<article id="budget"></article>
+<aside id="product"></aside>
+<section id="matrix" hidden><div class="matrixTools"><h2>财富等级 × 需求组</h2><select id="mode" aria-label="对照模式"><option value="now">合并预算</option><option value="base">原版预算</option><option value="delta">模组增量</option><option value="share">合并预算占比</option></select><small>点击数值查看该档需求与可替代商品</small></div><div id="matrixView"></div></section>
+</main>
+<footer>预算单位为每万等效消费人口的每周基价金额。权重影响同组分配，份额限制以组内预算为基准。<span class="push">原版 1.15.3　·　Tech &amp; Res f199c8f8</span></footer>
+<script type="application/json" id="data">@@PACKAGES@@</script>
+<script>
+'use strict';
+const $=k=>document.getElementById(k),{packages:levels,groups}=JSON.parse($('data').textContent);
+const frame=window.frameElement,embedded=frame?.closest('#packageViewer');
+const num=x=>x.toLocaleString('zh-CN',{maximumFractionDigits:3}),pct=x=>num(+(x*100).toFixed(2))+'%',sum=xs=>xs.reduce((a,b)=>a+b,0);
+const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+let level=20,focus=groups.findIndex(x=>x.name==='娱乐'),multi=false;
+if(embedded){
+ $('close').hidden=false;$('close').onclick=()=>embedded.close();
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')embedded.close()});
+ level=Number(frame.dataset.level)||20;
+ const i=groups.findIndex(x=>x.name===frame.dataset.need);if(i>=0)focus=i
+}
+const labels=['权重','最低份额','最高份额'];
+const delta=n=>n?`<span class="green">+${num(n)}</span>`:'<span class="muted">—</span>';
+const val=n=>n?num(n):'<span class="muted">—</span>';
+const tag=(text,color='')=>`<span class="tag ${color}">${text}</span>`;
+const age=g=>`${g.start}–${g.end} 级`;
+const sort=[...groups.keys()].sort((a,b)=>groups[a].start-groups[b].start);
+$('quick').innerHTML=[1,5,10,15,20,25,30,40,50,75,99].map(n=>`<button data-level="${n}">${n}</button>`).join('');
+function detail(v){
+ const total=sum(v.now),cur=groups[focus];
+ $('budget').innerHTML=`<div class="head"><h2>需求组预算</h2><small>财富 ${level} 级</small><span class="push muted">选择需求组查看商品规则</span></div>
+ <table><thead><tr><th>需求组</th><th>出现等级</th><th>原版</th><th>合并</th><th>增量</th><th>合并占比</th></tr></thead><tbody>${sort.map(i=>{
+  const g=groups[i],share=v.now[i]/total;
+  return `<tr data-need="${i}" class="${i===focus?'chosen':''}"><td><button>${esc(g.name)}</button>${g.new?tag('新增','green'):''}</td><td>${age(g)}</td><td>${val(v.base[i])}</td><td>${val(v.now[i])}</td><td>${delta(v.now[i]-v.base[i])}</td><td><div class="meter"><span><i style="width:${share*100}%"></i></span>${share?pct(share):'—'}</div></td></tr>`
+ }).join('')}</tbody><tfoot><tr><td>合计</td><td></td><td>${num(sum(v.base))}</td><td>${num(total)}</td><td>${delta(total-sum(v.base))}</td><td>100%</td></tr></tfoot></table>
+ <p class="note">“—” 表示此档没有该项预算或没有增量。财富 10 级起单独增加娱乐预算。休闲从 20 级开始，两组分别计算。</p>`;
+ const changes=cur.items.filter(x=>JSON.stringify(x.base)!==JSON.stringify(x.now));
+ const status=x=>!x.base?tag('新增','green'):!x.now?tag('移除','amber'):JSON.stringify(x.base)!==JSON.stringify(x.now)?tag('调整'):'';
+ const cell=(x,i)=>{
+  const f=i?pct:num,a=x.base?.[i],b=x.now?.[i];
+  return b==null?f(a):a==null||a===b?f(b):`<s>${f(a)}</s><b class="blue">${f(b)}</b>`
+ };
+ const ratios=levels.map(p=>p.now[focus]/sum(p.now)),peak=Math.max(...ratios);
+ $('product').innerHTML=`<div class="head"><h2>商品替代</h2><select id="need" aria-label="需求组">${sort.map(i=>`<option value="${i}" ${i===focus?'selected':''}>${esc(groups[i].name)}</option>`).join('')}</select><span class="push">${cur.new?tag('模组新增','green'):cur.changed?tag('模组调整'):tag('沿用原版')}</span></div>
+ <div class="row"><small>默认商品 <b>${esc(cur.default)}</b></small><small>本组 ${cur.items.filter(x=>x.now).length} 种商品</small><small class="push">${v.now[focus]?'本档预算 '+num(v.now[focus]):'本档尚无该项预算'}</small></div>
+ <table><thead><tr><th>商品</th>${labels.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${cur.items.map(x=>`<tr class="${x.now?'':'removed'}"><td>${esc(x.name)}${status(x)}</td>${labels.map((_,j)=>`<td>${cell(x,j)}</td>`).join('')}</tr>`).join('')}</tbody></table>
+ <p class="note">${cur.new?'本组所有商品均由模组新增。':changes.length?'划线为原版数值或已移除的商品，蓝色数值为调整后的设定。':'本组商品、权重与份额上下限与原版相同。'}${cur.extras.length?' 模组附加设定为'+cur.extras.map(esc).join('、')+'。':''}</p>
+ <div class="block"><div class="row"><h3>${esc(cur.name)}占整档预算的比例</h3><small class="push">当前 ${pct(ratios[level-1])}　峰值 ${pct(peak)}</small></div>
+ <div id="series">${ratios.map((ratio,j)=>`<button class="${j+1===level?'on':''}" data-level="${j+1}" title="财富 ${j+1} 级 · 预算 ${num(levels[j].now[focus])} · 占比 ${pct(ratio)}" aria-label="查看财富 ${j+1} 级" tabindex="-1"><i style="height:${100*ratio/peak}%"></i></button>`).join('')}</div><div class="ticks"><span>1 级</span><span>25 级</span><span>50 级</span><span>75 级</span><span>99 级</span></div></div>
+ <div class="block"><div class="row"><h3>Tech &amp; Res 改动涉及的需求组</h3><small class="push">新增 1 组 · 调整 10 组</small></div>
+ <div class="chips">${groups.map((g,i)=>g.changed?`<button data-need="${i}" class="${i===focus?'on':''}">${esc(g.name)}</button>`:'').join('')}</div>
+ <p class="note">模组把水加入食品和饮品，把软件加入通讯，把计算机加入高档物品与休闲。这些变化会改变商品分配，即使该组的总预算没有变动。</p></div>`;
+ $('need').onchange=e=>selectNeed(+e.target.value)
+}
+function matrix(){
+ const mode=$('mode').value;
+ const cells=(a,b,total)=>mode==='share'?(b?pct(b/total):'—'):mode==='delta'?delta(b-a):val(mode==='base'?a:b);
+ $('matrixView').innerHTML=`<table><thead><tr><th>财富等级</th><th>合计</th>${sort.map(i=>`<th>${esc(groups[i].name)}</th>`).join('')}<th>政治力量</th></tr></thead><tbody>${levels.map(v=>{
+  const total=sum(v.now);
+  return `<tr data-row="${v.level}"><td><button>${v.level} 级</button></td><td>${cells(sum(v.base),total,total)}</td>${sort.map(i=>`<td data-col="${i}" class="${v.base[i]!==v.now[i]&&mode!=='base'?'changed':''}">${cells(v.base[i],v.now[i],total)}</td>`).join('')}<td>${num(v.power)}</td></tr>`
+ }).join('')}</tbody></table>`
+}
+function show(n,center=false){
+ level=Math.max(1,Math.min(99,Math.round(n)||1));
+ const v=levels[level-1],a=sum(v.base),b=sum(v.now);
+ $('level').value=$('slide').value=level;$('prev').disabled=level===1;$('next').disabled=level===99;
+ for(const el of $('quick').children)el.classList.toggle('on',+el.dataset.level===level);
+ const stats=[['原版预算',num(a),''],['模组增量',b>a?'+'+num(b-a):'0','green'],['合并预算',num(b),'blue'],['本档需求组',v.now.filter(Boolean).length+' / 16',''],['政治力量',num(v.power),'']];
+ $('summary').innerHTML=stats.map(([k,value,cl])=>`<div><small>${k}</small><strong class="${cl}">${value}</strong></div>`).join('');
+ $('single').classList.toggle('on',!multi);$('multi').classList.toggle('on',multi);
+ $('matrix').hidden=!multi;$('budget').hidden=$('product').hidden=multi;
+ if(multi){
+  const area=$('matrixView');if(!area.firstChild)matrix();
+  area.querySelector('.chosen')?.classList.remove('chosen');
+  const tr=area.querySelector(`[data-row="${level}"]`);tr.classList.add('chosen');
+  if(center)area.scrollTop=tr.getBoundingClientRect().top-area.getBoundingClientRect().top+area.scrollTop-area.clientHeight/2
+ }else detail(v)
+}
+function selectNeed(i){focus=i;show(level);$('product').scrollTop=0;if(innerWidth<=970)$('product').scrollIntoView({block:'start'})}
+$('single').onclick=()=>{multi=false;show(level)};
+$('multi').onclick=()=>{multi=true;show(level,true)};
+$('mode').onchange=()=>{matrix();show(level,true)};
+$('prev').onclick=()=>show(level-1,true);$('next').onclick=()=>show(level+1,true);
+$('slide').oninput=e=>show(+e.target.value,true);
+$('level').onchange=e=>show(+e.target.value,true);
+$('level').onkeydown=e=>{if(e.key==='Enter')e.target.blur()};
+document.addEventListener('click',e=>{
+ const el=e.target.closest('[data-level],[data-need],[data-row]');if(!el)return;
+ if(el.dataset.level)show(+el.dataset.level,true);
+ else if(el.dataset.need!=null)selectNeed(+el.dataset.need);
+ else {multi=false;focus=+(e.target.closest('[data-col]')?.dataset.col??focus);show(+el.dataset.row);$('product').scrollTop=$('budget').scrollTop=0}
+});
+show(level)
+</script></body></html>

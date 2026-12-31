@@ -1,0 +1,18 @@
+﻿宗教ID,中文,英文,传承ID,传承,以此为默认的文化数,开局人口,来源
+catholic,天主教,Catholic,heritage_christian,基督教,67,150897600,game/common/religions/religion.txt
+protestant,新教,Protestant,heritage_christian,基督教,28,70704287,game/common/religions/religion.txt
+orthodox,东正教,Orthodox,heritage_christian,基督教,15,57880617,game/common/religions/religion.txt
+oriental_orthodox,东方正统教会,Oriental Orthodox,heritage_christian,基督教,6,6303306,game/common/religions/religion.txt
+sunni,逊尼派,Sunni,heritage_islamic,伊斯兰教,56,114699342,game/common/religions/religion.txt
+shiite,什叶派,Shiite,heritage_islamic,伊斯兰教,7,10940122,game/common/religions/religion.txt
+ibadi,伊巴德派,Ibadi,heritage_islamic,伊斯兰教,0,210553,game/common/religions/religion.txt
+jewish,犹太教,Jewish,heritage_jewish,犹太教,2,3821191,game/common/religions/religion.txt
+mahayana,大乘佛教,Mahayana,heritage_dharmic,达摩宗教,3,151135879,game/common/religions/religion.txt
+gelugpa,格鲁派,Gelugpa,heritage_dharmic,达摩宗教,5,12113245,game/common/religions/religion.txt
+theravada,上座部佛教,Theravada,heritage_dharmic,达摩宗教,8,10982504,game/common/religions/religion.txt
+confucian,儒家,Confucian,heritage_taoic,道,6,248419059,game/common/religions/religion.txt
+hindu,印度教,Hindu,heritage_dharmic,达摩宗教,20,121441830,game/common/religions/religion.txt
+shinto,神道教,Shinto,heritage_taoic,道,0,0,game/common/religions/religion.txt
+sikh,锡克教,Sikh,heritage_dharmic,达摩宗教,1,958780,game/common/religions/religion.txt
+animist,泛灵论,Animist,heritage_indigenous,原生宗教,96,61157864,game/common/religions/religion.txt
+atheist,无神论,Atheist,heritage_materialist,唯物主义,2,0,game/common/religions/religion.txt

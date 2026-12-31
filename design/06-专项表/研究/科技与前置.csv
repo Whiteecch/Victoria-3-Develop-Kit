@@ -1,0 +1,450 @@
+﻿T&R时代,原生类别,科技ID,科技名,叠加方式,T&R时代基础研究费,前置ID,前置名,定位
+era_1,military,admiralty,海军部,原版,7500,navigation,导航,H ledgers.json#technologies
+era_1,military,army_reserves,陆军预备役,原版,7500,line_infantry,线列步兵,H ledgers.json#technologies
+era_1,military,artillery,火炮,原版,7500,gunsmithing,枪械制造,H ledgers.json#technologies
+era_1,military,curtiss_montgolfier_balloon_tech,蒙哥菲耶热气球,REPLACE_OR_CREATE · 底表未收录,7500,,,R common/technology/technologies/ztr_mr_military.txt:3
+era_1,military,drydocks,干船坞,原版,7500,navigation,导航,H ledgers.json#technologies
+era_1,military,gunsmithing,枪械制造,原版,7500,standing_army,常备军,H ledgers.json#technologies
+era_1,military,line_infantry,线列步兵,原版,7500,mandatory_service; military_drill,强制兵役、军事操练,H ledgers.json#technologies
+era_1,military,mandatory_service,强制兵役,原版,7500,standing_army,常备军,H ledgers.json#technologies
+era_1,military,military_drill,军事操练,原版,7500,standing_army,常备军,H ledgers.json#technologies
+era_1,military,napoleonic_warfare,拿破仑战术,原版,7500,line_infantry; artillery,线列步兵、火炮,H ledgers.json#technologies
+era_1,military,navigation,导航,原版,7500,,,H ledgers.json#technologies
+era_1,military,paddle_steamer,明轮蒸汽船,原版,7500,admiralty,海军部,H ledgers.json#technologies
+era_1,military,standing_army,常备军,原版,7500,,,H ledgers.json#technologies
+era_1,production,agassiz_geology_tech,地质学,REPLACE_OR_CREATE · 底表未收录,7500,shaft_mining,竖井开采,R common/technology/technologies/ztr_modified_mr_production.txt:3
+era_1,production,alloysworking,合金加工,模组定义,7500,shaft_mining,竖井开采,R common/technology/technologies/ztr_new_production.txt:3
+era_1,production,coal_gasification,煤气化,模组定义,7500,shaft_mining,竖井开采,R common/technology/technologies/ztr_new_production.txt:16
+era_1,production,cotton_gin,轧棉机,原版,7500,manufacturies,制造厂,H ledgers.json#technologies
+era_1,production,distillation,蒸馏,原版,7500,manufacturies,制造厂,H ledgers.json#technologies
+era_1,production,enclosure,圈地,原版,7500,,,H ledgers.json#technologies
+era_1,production,lathe,车床,原版,7500,cotton_gin,轧棉机,H ledgers.json#technologies
+era_1,production,manufacturies,制造厂,原版,7500,,,H ledgers.json#technologies
+era_1,production,prospecting,勘探,原版,7500,shaft_mining,竖井开采,H ledgers.json#technologies
+era_1,production,sericulture,养蚕学,原版,7500,,,H ledgers.json#technologies
+era_1,production,shaft_mining,竖井开采,原版,7500,enclosure; manufacturies,圈地、制造厂,H ledgers.json#technologies
+era_1,production,steelworking,炼钢,原版,7500,shaft_mining,竖井开采,H ledgers.json#technologies
+era_1,production,verrier_physics_tech,经典物理学,REPLACE_OR_CREATE · 底表未收录,7500,,,R common/technology/technologies/ztr_mr_production.txt:3
+era_1,society,academia,学术界,原版,7500,rationalism,理性主义,H ledgers.json#technologies
+era_1,society,banking,银行业,原版,7500,currency_standards,货币本位制,H ledgers.json#technologies
+era_1,society,centralization,中央集权,原版,7500,tech_bureaucracy,官僚体系,H ledgers.json#technologies
+era_1,society,colonization,殖民,原版,7500,international_relations,国际关系,H ledgers.json#technologies
+era_1,society,currency_standards,货币本位制,原版,7500,international_trade; centralization,国际贸易、中央集权,H ledgers.json#technologies
+era_1,society,democracy,民主,原版,7500,rationalism,理性主义,H ledgers.json#technologies
+era_1,society,elgar_classicism_tech,古典主义,REPLACE_OR_CREATE · 底表未收录,7500,academia,学术界,R common/technology/technologies/ztr_mr_society.txt:3
+era_1,society,empiricism,经验主义,原版,7500,academia,学术界,H ledgers.json#technologies
+era_1,society,international_relations,国际关系,原版,7500,tech_bureaucracy,官僚体系,H ledgers.json#technologies
+era_1,society,international_trade,国际贸易,原版,7500,tech_bureaucracy,官僚体系,H ledgers.json#technologies
+era_1,society,law_enforcement,执法,原版,7500,tech_bureaucracy; urban_planning,官僚体系、城镇规划,H ledgers.json#technologies
+era_1,society,mass_communication,大众传播,原版,7500,democracy,民主,H ledgers.json#technologies
+era_1,society,medical_degrees,医学学位,原版,7500,academia,学术界,H ledgers.json#technologies
+era_1,society,panum_vaccination_tech,疫苗接种,REPLACE_OR_CREATE · 底表未收录,7500,medical_degrees,医学学位,R common/technology/technologies/ztr_mr_society.txt:25
+era_1,society,rationalism,理性主义,原版,7500,,,H ledgers.json#technologies
+era_1,society,stock_exchange,证券交易所,原版,7500,international_trade,国际贸易,H ledgers.json#technologies
+era_1,society,tech_bureaucracy,官僚体系,原版,7500,urbanization,城镇化,H ledgers.json#technologies
+era_1,society,urban_planning,城镇规划,原版,7500,urbanization,城镇化,H ledgers.json#technologies
+era_1,society,urbanization,城镇化,原版,7500,,,H ledgers.json#technologies
+era_2,military,curtiss_messenger_pidgeons_tech,信鸽通信,REPLACE_OR_CREATE · 底表未收录,8500,curtiss_montgolfier_balloon_tech,蒙哥菲耶热气球,R common/technology/technologies/ztr_mr_military.txt:19
+era_2,military,electric_telegraph,电报,REPLACE,8500,logistics,后勤学,R common/technology/technologies/ztr_modified_vanilla_military.txt:6
+era_2,military,field_works,野战工事,原版,8500,napoleonic_warfare,拿破仑战术,H ledgers.json#technologies
+era_2,military,general_staff,总参谋部,原版,8500,army_reserves,陆军预备役,H ledgers.json#technologies
+era_2,military,hydraulic_cranes,液压起重机,原版,8500,drydocks,干船坞,H ledgers.json#technologies
+era_2,military,logistics,后勤学,原版,8500,napoleonic_warfare; army_reserves,拿破仑战术、陆军预备役,H ledgers.json#technologies
+era_2,military,percussion_cap,火帽,原版,8500,gunsmithing,枪械制造,H ledgers.json#technologies
+era_2,military,power_of_the_purse,钱袋权,原版,8500,admiralty,海军部,H ledgers.json#technologies
+era_2,military,rifling,膛线,原版,8500,percussion_cap,火帽,H ledgers.json#technologies
+era_2,military,screw_frigate,螺旋桨蒸汽护卫舰,原版,8500,paddle_steamer,明轮蒸汽船,H ledgers.json#technologies
+era_2,military,shell_gun,霰弹炮,原版,8500,artillery,火炮,H ledgers.json#technologies
+era_2,military,triage,分诊,原版,8500,logistics,后勤学,H ledgers.json#technologies
+era_2,production,atmospheric_engine,大气式蒸汽机,INJECT,8500,shaft_mining; verrier_physics_tech,竖井开采、经典物理学,R common/technology/technologies/ztr_modified_vanilla_production.txt:11
+era_2,production,baking_powder,发酵粉,原版,8500,fractional_distillation,分馏,H ledgers.json#technologies
+era_2,production,bessemer_process,贝塞麦转炉炼钢法,原版,8500,steelworking,炼钢,H ledgers.json#technologies
+era_2,production,canneries,罐装机,原版,8500,lathe,车床,H ledgers.json#technologies
+era_2,production,chemical_bleaching,化学漂白,INJECT,8500,crystal_glass; verrier_chemistry_tech,水晶玻璃、化学,R common/technology/technologies/ztr_modified_vanilla_production.txt:17
+era_2,production,crystal_glass,水晶玻璃,原版,8500,lathe,车床,H ledgers.json#technologies
+era_2,production,fractional_distillation,分馏,原版,8500,distillation,蒸馏,H ledgers.json#technologies
+era_2,production,intensive_agriculture,集约农业,原版,8500,enclosure,圈地,H ledgers.json#technologies
+era_2,production,manzoni_rotary_press_tech,轮转印刷机,REPLACE_OR_CREATE · 底表未收录,8500,lathe,车床,R common/technology/technologies/ztr_mr_production.txt:46
+era_2,production,mechanical_tools,机械工具,INJECT,8500,lathe; steelworking,车床、炼钢,R common/technology/technologies/ztr_modified_vanilla_production.txt:5
+era_2,production,mechanized_workshops,机械化工坊,原版,8500,canneries; mechanical_tools,罐装机、机械工具,H ledgers.json#technologies
+era_2,production,nitroglycerin,硝化甘油,原版,8500,intensive_agriculture; prospecting,集约农业、勘探,H ledgers.json#technologies
+era_2,production,railways,铁路,原版,8500,mechanical_tools; atmospheric_engine,机械工具、大气式蒸汽机,H ledgers.json#technologies
+era_2,production,verrier_astronomy_tech,近代天文学,REPLACE_OR_CREATE · 底表未收录,8500,verrier_physics_tech; mechanical_tools,经典物理学、机械工具,R common/technology/technologies/ztr_mr_production.txt:71
+era_2,production,verrier_chemistry_tech,化学,REPLACE_OR_CREATE · 底表未收录,8500,verrier_physics_tech; distillation,经典物理学、蒸馏,R common/technology/technologies/ztr_mr_production.txt:25
+era_2,production,watertube_boiler,水管锅炉,原版,8500,atmospheric_engine,大气式蒸汽机,H ledgers.json#technologies
+era_2,society,central_archives,中央档案馆,原版,8500,centralization,中央集权,H ledgers.json#technologies
+era_2,society,central_banking,中央银行,原版,8500,banking,银行业,H ledgers.json#technologies
+era_2,society,corporate_charters,公司章程,原版,8500,stock_exchange,证券交易所,H ledgers.json#technologies
+era_2,society,dialectics,辩证法,原版,8500,empiricism,经验主义,H ledgers.json#technologies
+era_2,society,egalitarianism,平等主义,原版,8500,democracy,民主,H ledgers.json#technologies
+era_2,society,elgar_irrationalism_tech,非理性主义,REPLACE_OR_CREATE · 底表未收录,8500,romanticism,浪漫主义,R common/technology/technologies/ztr_mr_society.txt:47
+era_2,society,joint_stock_companies,股份公司,原版,8500,banking; corporate_charters,银行业、公司章程,H ledgers.json#technologies
+era_2,society,labor_movement,劳工运动,原版,8500,mass_communication; egalitarianism,大众传播、平等主义,H ledgers.json#technologies
+era_2,society,modern_sewerage,现代排水系统,原版,8500,urban_planning,城镇规划,H ledgers.json#technologies
+era_2,society,nationalism,民族主义,原版,8500,mass_communication; international_relations,大众传播、国际关系,H ledgers.json#technologies
+era_2,society,pharmaceuticals,药物,REPLACE_OR_CREATE,8500,panum_vaccination_tech,疫苗接种,R common/technology/technologies/ztr_mr_society.txt:72
+era_2,society,postal_savings,邮政储蓄,原版,8500,stock_exchange,证券交易所,H ledgers.json#technologies
+era_2,society,psychiatry,精神病学,原版,8500,empiricism,经验主义,H ledgers.json#technologies
+era_2,society,quinine,奎宁,原版,8500,colonization; pharmaceuticals,殖民、药物,H ledgers.json#technologies
+era_2,society,realism,现实主义,原版,8500,romanticism,浪漫主义,H ledgers.json#technologies
+era_2,society,romanticism,浪漫主义,REPLACE_OR_CREATE,8500,elgar_classicism_tech,古典主义,R common/technology/technologies/ztr_mr_society.txt:93
+era_3,military,breech_loading_artillery,后膛炮,原版,10500,rifling; shell_gun,膛线、霰弹炮,H ledgers.json#technologies
+era_3,military,curtiss_reconnaissance_balloon_tech,侦察气球,REPLACE_OR_CREATE · 底表未收录,10500,curtiss_messenger_pidgeons_tech,信鸽通信,R common/technology/technologies/ztr_mr_military.txt:41
+era_3,military,enlistment_offices,征兵办公室,原版,10500,logistics,后勤学,H ledgers.json#technologies
+era_3,military,floating_harbor,浮动码头,原版,10500,gantry_cranes,龙门吊,H ledgers.json#technologies
+era_3,military,gantry_cranes,龙门吊,原版,10500,hydraulic_cranes; screw_frigate,液压起重机、螺旋桨蒸汽护卫舰,H ledgers.json#technologies
+era_3,military,handcranked_machine_gun,手动转柄机枪,原版,10500,repeaters; breech_loading_artillery,连发器、后膛炮,H ledgers.json#technologies
+era_3,military,ironclad_tech,铁甲舰,原版,10500,screw_frigate,螺旋桨蒸汽护卫舰,H ledgers.json#technologies
+era_3,military,jeune_ecole,绿水学派,原版,10500,self_propelled_torpedoes,自航式鱼雷,H ledgers.json#technologies
+era_3,military,military_statistics,军事统计学,原版,10500,electric_telegraph; general_staff,电报、总参谋部,H ledgers.json#technologies
+era_3,military,modern_nursing,现代护理,原版,10500,triage,分诊,H ledgers.json#technologies
+era_3,military,monitor_tech,现代铁甲舰,原版,10500,ironclad_tech; breech_loading_artillery,铁甲舰、后膛炮,H ledgers.json#technologies
+era_3,military,repeaters,连发器,原版,10500,rifling,膛线,H ledgers.json#technologies
+era_3,military,self_propelled_torpedoes,自航式鱼雷,原版,10500,power_of_the_purse,钱袋权,H ledgers.json#technologies
+era_3,production,aniline,苯胺,原版,10500,rubber_mastication,橡胶塑炼,H ledgers.json#technologies
+era_3,production,dynamite,黄色炸药,原版,10500,nitroglycerin,硝化甘油,H ledgers.json#technologies
+era_3,production,electrical_generation,发电,INJECT,10500,rotary_valve_engine; verrier_electromagnetism_tech,旋转阀发动机、电磁学,R common/technology/technologies/ztr_modified_vanilla_production.txt:31
+era_3,production,improved_fertilizer,改良化肥,INJECT,10500,intensive_agriculture; verrier_chemistry_tech,集约农业、化学,R common/technology/technologies/ztr_modified_vanilla_production.txt:25
+era_3,production,manzoni_linotype_tech,莱诺整行铸排机,REPLACE_OR_CREATE · 底表未收录,10500,manzoni_rotary_press_tech,轮转印刷机,R common/technology/technologies/ztr_mr_production.txt:111
+era_3,production,open_hearth_process,平炉炼钢法,原版,10500,bessemer_process,贝塞麦转炉炼钢法,H ledgers.json#technologies
+era_3,production,pumpjacks,泵水机,原版,10500,steam_donkey; dynamite,辅助蒸汽机、黄色炸药,H ledgers.json#technologies
+era_3,production,reinforced_concrete,钢筋混凝土,INJECT,10500,bessemer_process,贝塞麦转炉炼钢法,R common/technology/technologies/ztr_modified_vanilla_production.txt:37
+era_3,production,rotary_valve_engine,旋转阀发动机,原版,10500,watertube_boiler,水管锅炉,H ledgers.json#technologies
+era_3,production,rubber_mastication,橡胶塑炼,原版,10500,fractional_distillation; chemical_bleaching,分馏、化学漂白,H ledgers.json#technologies
+era_3,production,shift_work,轮班工作,原版,10500,mechanized_workshops,机械化工坊,H ledgers.json#technologies
+era_3,production,steam_donkey,辅助蒸汽机,原版,10500,intensive_agriculture,集约农业,H ledgers.json#technologies
+era_3,production,steel_railway_cars,钢制车厢,原版,10500,railways,铁路,H ledgers.json#technologies
+era_3,production,threshing_machine,脱粒机,原版,10500,steam_donkey,辅助蒸汽机,H ledgers.json#technologies
+era_3,production,vacuum_canning,真空装罐,原版,10500,mechanized_workshops,机械化工坊,H ledgers.json#technologies
+era_3,production,verrier_electromagnetism_tech,电磁学,REPLACE_OR_CREATE · 底表未收录,10500,verrier_astronomy_tech,近代天文学,R common/technology/technologies/ztr_mr_production.txt:136
+era_3,production,vulcanization,硫化,原版,10500,rubber_mastication,橡胶塑炼,H ledgers.json#technologies
+era_3,society,anarchism,无政府主义,原版,10500,egalitarianism,平等主义,H ledgers.json#technologies
+era_3,society,camera,相机,REPLACE,10500,realism,现实主义,R common/technology/technologies/ztr_modified_mr_society.txt:35
+era_3,society,civilizing_mission,开化使命,原版,10500,quinine; nationalism,奎宁、民族主义,H ledgers.json#technologies
+era_3,society,corporatism,法团主义,原版,10500,labor_movement; pan-nationalism,劳工运动、泛民族主义,H ledgers.json#technologies
+era_3,society,dubois_nature_protection_tech,自然保护,REPLACE_OR_CREATE · 底表未收录,10500,dubois_theory_of_evolution_tech,进化论,R common/technology/technologies/ztr_mr_society.txt:132
+era_3,society,dubois_theory_of_evolution_tech,进化论,REPLACE_OR_CREATE · 底表未收录,10500,dialectics; pharmaceuticals,辩证法、药物,R common/technology/technologies/ztr_modified_mr_society.txt:7
+era_3,society,human_rights,人权,原版,10500,egalitarianism,平等主义,H ledgers.json#technologies
+era_3,society,identification_documents,身份证件,原版,10500,central_archives,中央档案馆,H ledgers.json#technologies
+era_3,society,investment_banks,投资银行,原版,10500,joint_stock_companies; mutual_funds,股份公司、共同基金,H ledgers.json#technologies
+era_3,society,mutual_funds,共同基金,INJECT,10500,central_banking; postal_savings,中央银行、邮政储蓄,R common/technology/technologies/ztr_modified_vanilla_society.txt:7
+era_3,society,pan-nationalism,泛民族主义,原版,10500,nationalism,民族主义,H ledgers.json#technologies
+era_3,society,philosophical_pragmatism,哲学实用主义,原版,10500,psychiatry,精神病学,H ledgers.json#technologies
+era_3,society,socialism,社会主义,原版,10500,labor_movement; dialectics,劳工运动、辩证法,H ledgers.json#technologies
+era_3,society,steel_frame_buildings,钢框架结构建筑,原版,10500,modern_sewerage,现代排水系统,H ledgers.json#technologies
+era_3,society,theiler_microbiology_tech,微生物学,REPLACE_OR_CREATE · 底表未收录,10500,quinine,奎宁,R common/technology/technologies/ztr_mr_society.txt:113
+era_4,military,automatic_machine_guns,自动机枪,原版,12000,handcranked_machine_gun; bolt_action_rifles,手动转柄机枪、栓动式步枪,H ledgers.json#technologies
+era_4,military,bolt_action_rifles,栓动式步枪,原版,12000,repeaters,连发器,H ledgers.json#technologies
+era_4,military,concrete_dockyards,混凝土码头,原版,12000,floating_harbor,浮动码头,H ledgers.json#technologies
+era_4,military,curtiss_early_aviation_tech,早期航空,REPLACE_OR_CREATE · 底表未收录,12000,curtiss_reconnaissance_balloon_tech,侦察气球,R common/technology/technologies/ztr_mr_military.txt:58
+era_4,military,defense_in_depth,纵深防御,原版,12000,trench_works; handcranked_machine_gun,堑壕工事、手动转柄机枪,H ledgers.json#technologies
+era_4,military,dreadnought_tech,无畏舰,REPLACE,12000,pre_dreadnought_tech; sea_lane_strategies; concrete_dockyards; zeppelins,前无畏舰、海中航线战略、混凝土码头、齐柏林飞艇,R common/technology/technologies/ztr_modified_vanilla_military.txt:55
+era_4,military,landing_craft,登陆艇,原版,12000,jeune_ecole; monitor_tech,绿水学派、现代铁甲舰,H ledgers.json#technologies
+era_4,military,military_aviation,军用航空,REPLACE,12000,zeppelins; curtiss_early_aviation_tech; trench_works,齐柏林飞艇、早期航空、堑壕工事,R common/technology/technologies/ztr_modified_vanilla_military.txt:87
+era_4,military,pre_dreadnought_tech,前无畏舰,原版,12000,ironclad_tech,铁甲舰,H ledgers.json#technologies
+era_4,military,sea_lane_strategies,海中航线战略,原版,12000,jeune_ecole,绿水学派,H ledgers.json#technologies
+era_4,military,submarine,潜艇,原版,12000,self_propelled_torpedoes,自航式鱼雷,H ledgers.json#technologies
+era_4,military,trench_works,堑壕工事,原版,12000,general_staff; electric_telegraph,总参谋部、电报,H ledgers.json#technologies
+era_4,military,war_propaganda,战争宣传,原版,12000,enlistment_offices,征兵办公室,H ledgers.json#technologies
+era_4,military,wargaming,兵棋推演,原版,12000,military_statistics,军事统计学,H ledgers.json#technologies
+era_4,military,zeppelins,齐柏林飞艇,REPLACE,12000,curtiss_early_aviation_tech; wargaming,早期航空、兵棋推演,R common/technology/technologies/ztr_modified_vanilla_military.txt:35
+era_4,production,art_silk,人造丝绸,原版,12000,aniline,苯胺,H ledgers.json#technologies
+era_4,production,automatic_bottle_blowers,自动吹瓶机,原版,12000,vulcanization,硫化,H ledgers.json#technologies
+era_4,production,bauxite_processing,维勒－德维尔炼铝法,模组定义,12000,electrical_capacitors,电容器,R common/technology/technologies/ztr_new_production.txt:136
+era_4,production,cabled_wire,电缆,模组定义,12000,vulcanization,硫化,R common/technology/technologies/ztr_new_production.txt:83
+era_4,production,combustion_engine,内燃机,INJECT,12000,rotary_valve_engine; oil_distillation; electrical_capacitors,旋转阀发动机、原油蒸馏、电容器,R common/technology/technologies/ztr_modified_vanilla_production.txt:86
+era_4,production,conveyors,传送带,REPLACE,12000,vulcanization; shift_work; oil_distillation,硫化、轮班工作、原油蒸馏,R common/technology/technologies/ztr_modified_vanilla_production.txt:45
+era_4,production,electric_arc_process,电弧炉炼钢法,原版,12000,open_hearth_process,平炉炼钢法,H ledgers.json#technologies
+era_4,production,electric_railway,电气化铁路,原版,12000,electrical_capacitors; steel_railway_cars,电容器、钢制车厢,H ledgers.json#technologies
+era_4,production,electrical_capacitors,电容器,原版,12000,electrical_generation,发电,H ledgers.json#technologies
+era_4,production,mechanized_farming,机械化耕作,原版,12000,threshing_machine,脱粒机,H ledgers.json#technologies
+era_4,production,nitrogen_fixation,固氮,原版,12000,improved_fertilizer,改良化肥,H ledgers.json#technologies
+era_4,production,oil_distillation,原油蒸馏,模组定义,12000,pumpjacks,泵水机,R common/technology/technologies/ztr_new_production.txt:58
+era_4,production,pasteurization,巴氏灭菌法,原版,12000,vacuum_canning; electrical_capacitors,真空装罐、电容器,H ledgers.json#technologies
+era_4,production,plastics,塑料,原版,12000,reinforced_concrete,钢筋混凝土,H ledgers.json#technologies
+era_4,production,pneumatic_tools,气动工具,原版,12000,rotary_valve_engine; reinforced_concrete,旋转阀发动机、钢筋混凝土,H ledgers.json#technologies
+era_4,production,quartz_glass,石英玻璃,模组定义,12000,verrier_modern_physics_tech,近代物理学,R common/technology/technologies/ztr_new_production.txt:32
+era_4,production,radio,无线电,INJECT,12000,telephone,电话,R common/technology/technologies/ztr_modified_vanilla_production.txt:79
+era_4,production,steam_turbine,蒸汽轮机,INJECT,12000,electrical_generation,发电,R common/technology/technologies/ztr_modified_vanilla_production.txt:93
+era_4,production,telephone,电话,INJECT,12000,shift_work; electrical_generation,轮班工作、发电,R common/technology/technologies/ztr_modified_vanilla_production.txt:72
+era_4,production,verrier_modern_physics_tech,近代物理学,REPLACE_OR_CREATE · 底表未收录,12000,verrier_electromagnetism_tech,电磁学,R common/technology/technologies/ztr_modified_mr_production.txt:32
+era_4,society,central_planning,中央计划,原版,12000,identification_documents,身份证件,H ledgers.json#technologies
+era_4,society,corporate_management,企业治理,原版,12000,investment_banks,投资银行,H ledgers.json#technologies
+era_4,society,dubois_genetics_tech,遗传学,REPLACE_OR_CREATE · 底表未收录,12000,dubois_nature_protection_tech,自然保护,R common/technology/technologies/ztr_modified_mr_society.txt:104
+era_4,society,elevator,电梯,INJECT,12000,steel_frame_buildings,钢框架结构建筑,R common/technology/technologies/ztr_modified_vanilla_society.txt:24
+era_4,society,elgar_modern_art_tech,现代艺术,REPLACE_OR_CREATE · 底表未收录,12000,civilizing_mission,开化使命,R common/technology/technologies/ztr_mr_society.txt:193
+era_4,society,feminism,女权主义,REPLACE,12000,human_rights,人权,R common/technology/technologies/ztr_modified_vanilla_society.txt:28
+era_4,society,film,电影,REPLACE,12000,camera,相机,R common/technology/technologies/ztr_modified_mr_society.txt:52
+era_4,society,international_exchange_standards,国际汇率标准,原版,12000,mutual_funds,共同基金,H ledgers.json#technologies
+era_4,society,malaria_prevention,疟疾预防,REPLACE_OR_CREATE,12000,civilizing_mission; theiler_microbiology_tech,开化使命、微生物学,R common/technology/technologies/ztr_mr_society.txt:156
+era_4,society,multilateral_alliances,多边联盟,原版,12000,pan-nationalism,泛民族主义,H ledgers.json#technologies
+era_4,society,organized_sports,组织运动,REPLACE,12000,pan-nationalism,泛民族主义,R common/technology/technologies/ztr_modified_mr_society.txt:69
+era_4,society,panum_antitoxins_tech,抗毒素,REPLACE_OR_CREATE · 底表未收录,12000,malaria_prevention,疟疾预防,R common/technology/technologies/ztr_modified_mr_society.txt:138
+era_4,society,political_agitation,政治煽动,原版,12000,anarchism; socialism; corporatism,无政府主义、社会主义、法团主义,H ledgers.json#technologies
+era_4,society,psychoanalysis,精神分析,原版,12000,philosophical_pragmatism,哲学实用主义,H ledgers.json#technologies
+era_4,society,silent_cinema,无声电影,模组定义,12000,film,电影,R common/technology/technologies/ztr_new_society.txt:3
+era_5,military,agassiz_sounding_tech,回声测深,REPLACE_OR_CREATE · 底表未收录,14500,submarine,潜艇,R common/technology/technologies/ztr_mr_military.txt:80
+era_5,military,battlefleet_tactics,现代舰队战术,原版,14500,battleship_tech; sea_lane_strategies,超级无畏舰、海中航线战略,H ledgers.json#technologies
+era_5,military,battleship_tech,超级无畏舰,原版,14500,dreadnought_tech,无畏舰,H ledgers.json#technologies
+era_5,military,carrier_tech,航空母舰,INJECT,14500,dreadnought_tech; curtiss_seaplanes_tech,无畏舰、水上飞机,R common/technology/technologies/ztr_modified_vanilla_military.txt:113
+era_5,military,chemical_warfare,化学战,原版,14500,automatic_machine_guns,自动机枪,H ledgers.json#technologies
+era_5,military,concrete_fortifications,混凝土工事,原版,14500,defense_in_depth,纵深防御,H ledgers.json#technologies
+era_5,military,curtiss_seaplanes_tech,水上飞机,REPLACE_OR_CREATE · 底表未收录,14500,military_aviation,军用航空,R common/technology/technologies/ztr_mr_military.txt:107
+era_5,military,destroyer,驱逐舰,原版,14500,monitor_tech,现代铁甲舰,H ledgers.json#technologies
+era_5,military,flamethrowers,火焰喷射器,原版,14500,trench_works; automatic_machine_guns,堑壕工事、自动机枪,H ledgers.json#technologies
+era_5,military,mobile_armor,机动装甲,原版,14500,concrete_fortifications; nco_training,混凝土工事、士官训练,H ledgers.json#technologies
+era_5,military,modern_warplanes,现代战机,模组定义,14500,military_aviation; curtiss_seaplanes_tech,军用航空、水上飞机,R common/technology/technologies/ztr_new_military.txt:11
+era_5,military,nco_training,士官训练,原版,14500,wargaming; trench_works,兵棋推演、堑壕工事,H ledgers.json#technologies
+era_5,military,stormtroopers,突击队,原版,14500,wargaming; trench_works,兵棋推演、堑壕工事,H ledgers.json#technologies
+era_5,production,arc_welding,电弧焊,原版,14500,electric_arc_process; pneumatic_tools,电弧炉炼钢法、气动工具,H ledgers.json#technologies
+era_5,production,bayer_process,拜耳法,模组定义,14500,bauxite_processing,维勒－德维尔炼铝法,R common/technology/technologies/ztr_new_production.txt:155
+era_5,production,compression_ignition,压缩点火,原版,14500,combustion_engine,内燃机,H ledgers.json#technologies
+era_5,production,dough_rollers,压面机,原版,14500,conveyors,传送带,H ledgers.json#technologies
+era_5,production,flash_freezing,速冻,原版,14500,pasteurization,巴氏灭菌法,H ledgers.json#technologies
+era_5,production,geothermal_energy,地热能,模组定义,14500,steam_turbine,蒸汽轮机,R common/technology/technologies/ztr_new_production.txt:211
+era_5,production,mendelejew_synthetic_rubber_tech,合成橡胶,REPLACE_OR_CREATE · 底表未收录,14500,oil_distillation,原油蒸馏,R common/technology/technologies/ztr_modified_mr_production.txt:129
+era_5,production,natural_gas_extraction,天然气开采,模组定义,14500,compression_ignition; geothermal_energy,压缩点火、地热能,R common/technology/technologies/ztr_new_production.txt:239
+era_5,production,offset_printing,胶印,模组定义,14500,manzoni_linotype_tech; art_silk,莱诺整行铸排机、人造丝绸,R common/technology/technologies/ztr_new_production.txt:107
+era_5,production,oil_turbine,油轮机,原版,14500,steam_turbine,蒸汽轮机,H ledgers.json#technologies
+era_5,production,polyethylene,乙烯,模组定义,14500,oil_distillation; plastics,原油蒸馏、塑料,R common/technology/technologies/ztr_new_production.txt:190
+era_5,production,selective_mineral_extraction,现代矿物提纯,模组定义,14500,quartz_glass; arc_welding,石英玻璃、电弧焊,R common/technology/technologies/ztr_new_production.txt:175
+era_5,production,synthetic_cosmetics,合成化妆品,模组定义,14500,automatic_bottle_blowers,自动吹瓶机,R common/technology/technologies/ztr_new_production.txt:122
+era_5,production,synthetic_pesticides,合成农药,模组定义,14500,nitrogen_fixation,固氮,R common/technology/technologies/ztr_new_production.txt:269
+era_5,production,vacuum_distillation,减压蒸馏,模组定义,14500,oil_turbine,油轮机,R common/technology/technologies/ztr_new_production.txt:225
+era_5,production,verrier_nuclear_physics_tech,核物理学,REPLACE_OR_CREATE · 底表未收录,14500,verrier_modern_physics_tech,近代物理学,R common/technology/technologies/ztr_modified_mr_production.txt:78
+era_5,society,analytical_philosophy,分析哲学,原版,14500,psychoanalysis,精神分析,H ledgers.json#technologies
+era_5,society,behaviorism,行为主义,原版,14500,psychoanalysis,精神分析,H ledgers.json#technologies
+era_5,society,elgar_mass_culture_tech,大众文化,REPLACE_OR_CREATE · 底表未收录,14500,elgar_modern_art_tech; silent_cinema,现代艺术、无声电影,R common/technology/technologies/ztr_mr_society.txt:211
+era_5,society,international_organizations,国际组织,模组定义,14500,feminism; international_exchange_standards,女权主义、国际汇率标准,R common/technology/technologies/ztr_new_society.txt:20
+era_5,society,jazz_blues,爵士乐与布鲁斯,模组定义,14500,elgar_mass_culture_tech,大众文化,R common/technology/technologies/ztr_new_society.txt:42
+era_5,society,keynesian_economics,凯恩斯主义经济学,模组定义,14500,behaviorism; macroeconomics,行为主义、宏观经济学,R common/technology/technologies/ztr_new_society.txt:55
+era_5,society,macroeconomics,宏观经济学,原版,14500,international_exchange_standards; corporate_management,国际汇率标准、企业治理,H ledgers.json#technologies
+era_5,society,mass_propaganda,大众宣传,REPLACE,14500,political_agitation; elgar_mass_culture_tech,政治煽动、大众文化,R common/technology/technologies/ztr_modified_mr_society.txt:160
+era_5,society,mass_surveillance,大众监控,原版,14500,central_planning,中央计划,H ledgers.json#technologies
+era_5,society,modern_financial_instruments,现代金融工具,原版,14500,international_exchange_standards,国际汇率标准,H ledgers.json#technologies
+era_5,society,modern_urban_planning,现代城市规划,模组定义,14500,paved_roads,平整道路,R common/technology/technologies/ztr_new_society.txt:83
+era_5,society,molecular_biology,分子生物学,模组定义,14500,dubois_genetics_tech,遗传学,R common/technology/technologies/ztr_new_society.txt:112
+era_5,society,paved_roads,平整道路,原版,14500,elevator,电梯,H ledgers.json#technologies
+era_5,society,penicillin,青霉素,模组定义,14500,panum_antitoxins_tech,抗毒素,R common/technology/technologies/ztr_new_society.txt:132
+era_5,society,vikelas_international_sports_tech,国际体育运动,模组定义,14500,organized_sports; international_organizations,组织运动、国际组织,R common/technology/technologies/ztr_new_society.txt:320
+era_6,military,air_support,空中支援,模组定义,18000,modern_warplanes,现代战机,R common/technology/technologies/ztr_new_military.txt:161
+era_6,military,amphibious_warfare,两栖作战,模组定义,18000,stormtroopers; carrier_tech,突击队、航空母舰,R common/technology/technologies/ztr_new_military.txt:138
+era_6,military,atomic_bomb,原子弹,模组定义,18000,bombing; chemical_warfare,轰炸、化学战,R common/technology/technologies/ztr_new_military.txt:303
+era_6,military,blitzkrieg,闪击战,模组定义,18000,stormtroopers; mechanized_infantry,突击队、现代机械化步兵,R common/technology/technologies/ztr_new_military.txt:94
+era_6,military,bombing,轰炸,模组定义,18000,modern_warplanes,现代战机,R common/technology/technologies/ztr_new_military.txt:235
+era_6,military,curtiss_modern_aviation_tech,精炼航空燃料,REPLACE_OR_CREATE · 底表未收录,18000,bombing,轰炸,R common/technology/technologies/ztr_modified_mr_military.txt:13
+era_6,military,mechanized_infantry,现代机械化步兵,模组定义,18000,mobile_armor,机动装甲,R common/technology/technologies/ztr_new_military.txt:69
+era_6,military,military_encryption,军用加密,模组定义,18000,agassiz_sounding_tech,回声测深,R common/technology/technologies/ztr_new_military.txt:42
+era_6,military,naval_oil_propulsion,舰艇燃油动力,模组定义,18000,concrete_dockyards; agassiz_sounding_tech,混凝土码头、回声测深,R common/technology/technologies/ztr_new_military.txt:282
+era_6,military,paratroopers,伞兵,模组定义,18000,stormtroopers; modern_warplanes,突击队、现代战机,R common/technology/technologies/ztr_new_military.txt:261
+era_6,military,radar,雷达,模组定义,18000,bombing,轰炸,R common/technology/technologies/ztr_new_military.txt:569
+era_6,military,rocket_artillery,火箭炮,模组定义,18000,rocketery; mechanized_infantry,火箭技术、现代机械化步兵,R common/technology/technologies/ztr_new_military.txt:353
+era_6,military,rocketery,火箭技术,模组定义,18000,flamethrowers,火焰喷射器,R common/technology/technologies/ztr_new_military.txt:187
+era_6,military,semi_automatic_rifle,半自动步枪,模组定义,18000,flamethrowers,火焰喷射器,R common/technology/technologies/ztr_new_military.txt:327
+era_6,military,space_rocketery,航天火箭,模组定义,18000,rocketery,火箭技术,R common/technology/technologies/ztr_new_military.txt:422
+era_6,production,advanced_wire,聚合物绝缘电线,模组定义,18000,alkaline_battery,碱性电池,R common/technology/technologies/ztr_new_production.txt:313
+era_6,production,alkaline_battery,碱性电池,模组定义,18000,selective_mineral_extraction,现代矿物提纯,R common/technology/technologies/ztr_new_production.txt:357
+era_6,production,cathode_tube,阴极射线管,模组定义,18000,rudimental_home_appliances,早期家用电器,R common/technology/technologies/ztr_new_production.txt:540
+era_6,production,direct_reduced_iron,海绵铁,模组定义,18000,natural_gas_extraction,天然气开采,R common/technology/technologies/ztr_new_production.txt:628
+era_6,production,elastomers,弹性体,模组定义,18000,synthetic_fibres,合成纤维,R common/technology/technologies/ztr_new_production.txt:597
+era_6,production,enhanced_cracking_distillation,强化裂化与蒸馏,模组定义,18000,thermal_cracking,热裂化,R common/technology/technologies/ztr_new_production.txt:614
+era_6,production,fast_food,加工食品,模组定义,18000,supermarket,消费品包装,R common/technology/technologies/ztr_new_production.txt:568
+era_6,production,gas_turbine,燃气轮机,模组定义,18000,natural_gas_extraction,天然气开采,R common/technology/technologies/ztr_new_production.txt:371
+era_6,production,green_revolution,绿色革命,模组定义,18000,synthetic_pesticides; compression_ignition,合成农药、压缩点火,R common/technology/technologies/ztr_new_production.txt:416
+era_6,production,kraft_recovery_process,硫酸盐制浆碱回收,模组定义,18000,mendelejew_synthetic_fuel_tech; offset_printing,合成燃料、胶印,R common/technology/technologies/ztr_new_production.txt:293
+era_6,production,mechanical_arms,机械臂,模组定义,18000,modern_tools; vacuum_distillation,现代工具、减压蒸馏,R common/technology/technologies/ztr_new_production.txt:642
+era_6,production,mendelejew_synthetic_fuel_tech,合成燃料,REPLACE_OR_CREATE · 底表未收录,18000,selective_mineral_extraction,现代矿物提纯,R common/technology/technologies/ztr_modified_mr_production.txt:109
+era_6,production,modern_tools,现代工具,模组定义,18000,polyethylene,乙烯,R common/technology/technologies/ztr_new_production.txt:434
+era_6,production,national_power_grid,全国电网,模组定义,18000,cabled_wire,电缆,R common/technology/technologies/ztr_new_production.txt:390
+era_6,production,nuclear_reactor,核反应堆,模组定义,18000,verrier_nuclear_physics_tech; national_power_grid,核物理学、全国电网,R common/technology/technologies/ztr_new_production.txt:508
+era_6,production,rudimental_home_appliances,早期家用电器,模组定义,18000,bayer_process; flash_freezing,拜耳法、速冻,R common/technology/technologies/ztr_new_production.txt:464
+era_6,production,semiconductor,半导体电子技术,模组定义,18000,silicon,硅,R common/technology/technologies/ztr_new_production.txt:488
+era_6,production,silicon,硅,模组定义,18000,selective_mineral_extraction,现代矿物提纯,R common/technology/technologies/ztr_new_production.txt:334
+era_6,production,supermarket,消费品包装,模组定义,18000,flash_freezing; dough_rollers,速冻、压面机,R common/technology/technologies/ztr_new_production.txt:554
+era_6,production,synthetic_fibres,合成纤维,模组定义,18000,polyethylene; synthetic_cosmetics,乙烯、合成化妆品,R common/technology/technologies/ztr_new_production.txt:582
+era_6,production,thermal_cracking,热裂化,模组定义,18000,compression_ignition,压缩点火,R common/technology/technologies/ztr_new_production.txt:526
+era_6,production,verrier_astro_physics_tech,天体物理学,REPLACE_OR_CREATE · 底表未收录,18000,verrier_nuclear_physics_tech,核物理学,R common/technology/technologies/ztr_modified_mr_production.txt:180
+era_6,production,vikelas_streamliners_tech,流线型列车,REPLACE_OR_CREATE · 底表未收录,18000,thermal_cracking,热裂化,R common/technology/technologies/ztr_modified_mr_production.txt:160
+era_6,society,antibiotics,抗生素,REPLACE,18000,molecular_biology; penicillin,分子生物学、青霉素,R common/technology/technologies/ztr_modified_vanilla_society.txt:100
+era_6,society,computability_theory,可计算性理论,模组定义,18000,cryptographic_communication,加密通信,R common/technology/technologies/ztr_new_society.txt:304
+era_6,society,cryptographic_communication,加密通信,模组定义,18000,mass_surveillance,大众监控,R common/technology/technologies/ztr_new_society.txt:270
+era_6,society,decolonization,非殖民化,模组定义,18000,international_organizations; antibiotics,国际组织、抗生素,R common/technology/technologies/ztr_new_society.txt:232
+era_6,society,funded_research_projects,科研项目资助,模组定义,18000,analytical_philosophy; socialdemocracy,分析哲学、社会民主主义,R common/technology/technologies/ztr_new_society.txt:383
+era_6,society,government_broadcasting,国家电视广播,模组定义,18000,vikelas_international_sports_tech; socialdemocracy,国际体育运动、社会民主主义,R common/technology/technologies/ztr_new_society.txt:401
+era_6,society,highway_systems,高速公路网,模组定义,18000,modern_urban_planning,现代城市规划,R common/technology/technologies/ztr_new_society.txt:182
+era_6,society,international_travel,国际旅行,模组定义,18000,highway_systems; elgar_mass_culture_tech,高速公路网、大众文化,R common/technology/technologies/ztr_new_society.txt:211
+era_6,society,market_studies,市场研究,模组定义,18000,mass_surveillance; modern_financial_instruments; keynesian_economics; mass_propaganda,大众监控、现代金融工具、凯恩斯主义经济学、大众宣传,R common/technology/technologies/ztr_new_society.txt:251
+era_6,society,neoimperialism,新帝国主义,模组定义,18000,socialdemocracy,社会民主主义,R common/technology/technologies/ztr_new_society.txt:421
+era_6,society,secure_market_transactions,安全市场交易,模组定义,18000,cryptographic_communication; market_studies,加密通信、市场研究,R common/technology/technologies/ztr_new_society.txt:286
+era_6,society,socialdemocracy,社会民主主义,模组定义,18000,international_organizations; keynesian_economics,国际组织、凯恩斯主义经济学,R common/technology/technologies/ztr_new_society.txt:153
+era_6,society,vaccination_campaigns,疫苗接种运动,模组定义,18000,antibiotics; central_planning,抗生素、中央计划,R common/technology/technologies/ztr_new_society.txt:359
+era_7,military,advanced_harbor_facilities,先进港口设施,模组定义,23000,naval_oil_propulsion,舰艇燃油动力,R common/technology/technologies/ztr_new_military.txt:450
+era_7,military,assault_rifles,突击步枪,模组定义,23000,semi_automatic_rifle; blitzkrieg,半自动步枪、闪击战,R common/technology/technologies/ztr_new_military.txt:471
+era_7,military,astronautics,航天学,模组定义,23000,satellites; guided_missiles,人造卫星、制导导弹,R common/technology/technologies/ztr_new_military.txt:989
+era_7,military,electronic_countermeasures,电子对抗,模组定义,23000,radar,雷达,R common/technology/technologies/ztr_new_military.txt:601
+era_7,military,guided_missiles,制导导弹,模组定义,23000,rocket_artillery,火箭炮,R common/technology/technologies/ztr_new_military.txt:676
+era_7,military,helicopters,直升机,模组定义,23000,air_support; paratroopers,空中支援、伞兵,R common/technology/technologies/ztr_new_military.txt:542
+era_7,military,hydrogen_bomb,氢弹,模组定义,23000,atomic_bomb,原子弹,R common/technology/technologies/ztr_new_military.txt:384
+era_7,military,jet_aviation,喷气式发动机,模组定义,23000,curtiss_modern_aviation_tech,精炼航空燃料,R common/technology/technologies/ztr_new_military.txt:400
+era_7,military,main_battle_tank,主战坦克,模组定义,23000,assault_rifles,突击步枪,R common/technology/technologies/ztr_new_military.txt:514
+era_7,military,modern_battleships,现代战列舰,模组定义,23000,modern_naval_doctrine,现代驱逐舰,R common/technology/technologies/ztr_new_military.txt:760
+era_7,military,modern_naval_doctrine,现代驱逐舰,模组定义,23000,carrier_tech; battlefleet_tactics; military_encryption,航空母舰、现代舰队战术、军用加密,R common/technology/technologies/ztr_new_military.txt:730
+era_7,military,modular_shipbuilding,模块化造船,模组定义,23000,advanced_harbor_facilities,先进港口设施,R common/technology/technologies/ztr_new_military.txt:494
+era_7,military,nuclear_submarine,核潜艇,模组定义,23000,guided_missiles; radar,制导导弹、雷达,R common/technology/technologies/ztr_new_military.txt:620
+era_7,military,precision_ammunition,现代弹药,模组定义,23000,assault_rifles,突击步枪,R common/technology/technologies/ztr_new_military.txt:647
+era_7,military,satellites,人造卫星,模组定义,23000,radar; space_rocketery,雷达、航天火箭,R common/technology/technologies/ztr_new_military.txt:703
+era_7,production,basic_home_appliances,基础家用电器,模组定义,23000,advanced_wire; mechanical_arms,聚合物绝缘电线、机械臂,R common/technology/technologies/ztr_new_production.txt:937
+era_7,production,bullet_train_tech,高速列车,模组定义,23000,vikelas_streamliners_tech; modern_transport,流线型列车、现代车辆,R common/technology/technologies/ztr_new_production.txt:919
+era_7,production,computer,计算机,模组定义,23000,integrated_circuits,集成电路,R common/technology/technologies/ztr_new_production.txt:1032
+era_7,production,fast_modular_furniture,快装模块化家具,模组定义,23000,supermarket,消费品包装,R common/technology/technologies/ztr_new_production.txt:699
+era_7,production,fuel_cell_tech,燃料电池,模组定义,23000,photovoltaic_effect,硅太阳能电池,R common/technology/technologies/ztr_new_production.txt:1003
+era_7,production,gas_liquefaction,气体液化,模组定义,23000,gas_turbine,燃气轮机,R common/technology/technologies/ztr_new_production.txt:972
+era_7,production,hdpe,高密度聚乙烯,模组定义,23000,elastomers,弹性体,R common/technology/technologies/ztr_new_production.txt:767
+era_7,production,heavy_machinery,重型机械,模组定义,23000,modern_transport,现代车辆,R common/technology/technologies/ztr_new_production.txt:1089
+era_7,production,high_voltage_transmission,高压输电,模组定义,23000,national_power_grid,全国电网,R common/technology/technologies/ztr_new_production.txt:680
+era_7,production,horizontal_drilling,水平钻井,模组定义,23000,hdpe,高密度聚乙烯,R common/technology/technologies/ztr_new_production.txt:713
+era_7,production,hydroponic_farming,水培农业,模组定义,23000,green_revolution; modern_tools,绿色革命、现代工具,R common/technology/technologies/ztr_new_production.txt:449
+era_7,production,integrated_circuits,集成电路,模组定义,23000,semiconductor,半导体电子技术,R common/technology/technologies/ztr_new_production.txt:952
+era_7,production,laser,激光,模组定义,23000,cathode_tube,阴极射线管,R common/technology/technologies/ztr_new_production.txt:1019
+era_7,production,mechatronics,工业机电一体化,模组定义,23000,integrated_circuits; laser,集成电路、激光,R common/technology/technologies/ztr_new_production.txt:1051
+era_7,production,modern_cosmetics,现代化妆品,模组定义,23000,supermarket; elastomers,消费品包装、弹性体,R common/technology/technologies/ztr_new_production.txt:752
+era_7,production,modern_transport,现代车辆,模组定义,23000,enhanced_cracking_distillation; mechanical_arms,强化裂化与蒸馏、机械臂,R common/technology/technologies/ztr_new_production.txt:892
+era_7,production,offshore_drilling,海上钻探,模组定义,23000,gas_liquefaction,气体液化,R common/technology/technologies/ztr_new_production.txt:989
+era_7,production,oxygen_steelmaking_process,氧气炼钢,模组定义,23000,direct_reduced_iron,海绵铁,R common/technology/technologies/ztr_new_production.txt:858
+era_7,production,photovoltaic_effect,硅太阳能电池,模组定义,23000,verrier_astro_physics_tech,天体物理学,R common/technology/technologies/ztr_new_production.txt:831
+era_7,production,polyester_synthesis,聚酯合成,模组定义,23000,hdpe; fast_food,高密度聚乙烯、加工食品,R common/technology/technologies/ztr_new_production.txt:791
+era_7,production,proto_digital_devices,早期数字设备,模组定义,23000,semiconductor; basic_home_appliances,半导体电子技术、基础家用电器,R common/technology/technologies/ztr_new_production.txt:810
+era_7,production,rare_earths,稀土,模组定义,23000,oxygen_steelmaking_process,氧气炼钢,R common/technology/technologies/ztr_new_production.txt:733
+era_7,production,second_nuclear_reactor,第二代核反应堆,模组定义,23000,integrated_circuits,集成电路,R common/technology/technologies/ztr_new_production.txt:878
+era_7,production,tv_color,彩色电视,模组定义,23000,cathode_tube,阴极射线管,R common/technology/technologies/ztr_new_production.txt:1075
+era_7,society,cognitive_sciences,认知科学,模组定义,23000,computability_theory; behaviorism,可计算性理论、行为主义,R common/technology/technologies/ztr_new_society.txt:482
+era_7,society,counterculture,反主流文化,模组定义,23000,decolonization; mass_propaganda,非殖民化、大众宣传,R common/technology/technologies/ztr_new_society.txt:658
+era_7,society,genetic_disease_screening,遗传病筛查,模组定义,23000,vaccination_campaigns; funded_research_projects,疫苗接种运动、科研项目资助,R common/technology/technologies/ztr_new_society.txt:684
+era_7,society,genetic_engineering,基因工程,模组定义,23000,genetic_disease_screening,遗传病筛查,R common/technology/technologies/ztr_new_society.txt:777
+era_7,society,mass_entertainment,大众娱乐,模组定义,23000,telecommunications; counterculture,电信、反主流文化,R common/technology/technologies/ztr_new_society.txt:797
+era_7,society,math_finance,金融数学,模组定义,23000,computability_theory; secure_market_transactions,可计算性理论、安全市场交易,R common/technology/technologies/ztr_new_society.txt:580
+era_7,society,modern_city_transport,现代城市交通,模组定义,23000,prefabricated_concrete_buildings,预制混凝土建筑,R common/technology/technologies/ztr_new_society.txt:819
+era_7,society,modern_statistics,现代统计学,模组定义,23000,software_tech; math_finance,软件、金融数学,R common/technology/technologies/ztr_new_society.txt:562
+era_7,society,multinational_corporations,跨国公司,模组定义,23000,neoimperialism; telecommunications,新帝国主义、电信,R common/technology/technologies/ztr_new_society.txt:542
+era_7,society,neo_feminism,新女权主义,模组定义,23000,counterculture,反主流文化,R common/technology/technologies/ztr_new_society.txt:759
+era_7,society,neoliberism,新自由主义,模组定义,23000,math_finance,金融数学,R common/technology/technologies/ztr_new_society.txt:599
+era_7,society,networking_protocols,网络协议,模组定义,23000,computability_theory; software_tech,可计算性理论、软件,R common/technology/technologies/ztr_new_society.txt:621
+era_7,society,neuroscience,神经科学,模组定义,23000,cognitive_sciences,认知科学,R common/technology/technologies/ztr_new_society.txt:500
+era_7,society,pop_art,波普艺术,模组定义,23000,telecommunications; counterculture,电信、反主流文化,R common/technology/technologies/ztr_new_society.txt:738
+era_7,society,prefabricated_concrete_buildings,预制混凝土建筑,模组定义,23000,highway_systems,高速公路网,R common/technology/technologies/ztr_new_society.txt:441
+era_7,society,rock_and_roll,摇滚乐,模组定义,23000,jazz_blues; counterculture,爵士乐与布鲁斯、反主流文化,R common/technology/technologies/ztr_new_society.txt:705
+era_7,society,software_tech,软件,模组定义,23000,computability_theory; market_studies,可计算性理论、市场研究,R common/technology/technologies/ztr_new_society.txt:523
+era_7,society,telecommunications,电信,模组定义,23000,government_broadcasting; international_travel,国家电视广播、国际旅行,R common/technology/technologies/ztr_new_society.txt:639
+era_8,military,anti_satellite_weapons,反卫星武器,模组定义,26000,satellites; electronic_countermeasures,人造卫星、电子对抗,R common/technology/technologies/ztr_new_military.txt:808
+era_8,military,awacs,空中预警与控制系统,模组定义,26000,electronic_countermeasures; jet_aviation,电子对抗、喷气式发动机,R common/technology/technologies/ztr_new_military.txt:1016
+era_8,military,composite_armor,复合装甲,模组定义,26000,main_battle_tank,主战坦克,R common/technology/technologies/ztr_new_military.txt:888
+era_8,military,electronic_warfare,电子战,模组定义,26000,anti_satellite_weapons,反卫星武器,R common/technology/technologies/ztr_new_military.txt:836
+era_8,military,high_performance_apparel,高性能作战服,模组定义,26000,composite_armor; assault_rifles,复合装甲、突击步枪,R common/technology/technologies/ztr_new_military.txt:972
+era_8,military,icbms,洲际弹道导弹,模组定义,26000,guided_missiles; hydrogen_bomb,制导导弹、氢弹,R common/technology/technologies/ztr_new_military.txt:1032
+era_8,military,integrated_naval_air_tactics,海空协同战术,模组定义,26000,naval_logistic_automation; supersonic_aviation,海军后勤自动化、超声速航空,R common/technology/technologies/ztr_new_military.txt:948
+era_8,military,laser_guided_weapons,激光制导武器,模组定义,26000,precision_ammunition; guided_missiles,现代弹药、制导导弹,R common/technology/technologies/ztr_new_military.txt:919
+era_8,military,naval_logistic_automation,海军后勤自动化,模组定义,26000,modular_shipbuilding; modern_battleships,模块化造船、现代战列舰,R common/technology/technologies/ztr_new_military.txt:790
+era_8,military,stealth_technology,隐身技术,模组定义,26000,awacs; nuclear_submarine,空中预警与控制系统、核潜艇,R common/technology/technologies/ztr_new_military.txt:1058
+era_8,military,supersonic_aviation,超声速航空,模组定义,26000,jet_aviation,喷气式发动机,R common/technology/technologies/ztr_new_military.txt:855
+era_8,military,wide_body_airliners,宽体客机,模组定义,26000,supersonic_aviation,超声速航空,R common/technology/technologies/ztr_new_military.txt:871
+era_8,production,acquafarm_systems,自动化水培系统,模组定义,26000,hydroponic_farming,水培农业,R common/technology/technologies/ztr_new_production.txt:1193
+era_8,production,advanced_electric_arc_processes,先进电弧工艺,模组定义,26000,oxygen_steelmaking_process; gas_liquefaction,氧气炼钢、气体液化,R common/technology/technologies/ztr_new_production.txt:1110
+era_8,production,automated_industrial_robots,自动化工业机器人,模组定义,26000,cnc_control; micro_processors,计算机数控、微处理器,R common/technology/technologies/ztr_new_production.txt:1356
+era_8,production,cnc_control,计算机数控,模组定义,26000,mechatronics; computer,工业机电一体化、计算机,R common/technology/technologies/ztr_new_production.txt:1254
+era_8,production,continuous_casting,连续铸造,模组定义,26000,advanced_electric_arc_processes,先进电弧工艺,R common/technology/technologies/ztr_new_production.txt:1131
+era_8,production,controlled_environment_agriculture,设施农业,模组定义,26000,micro_processors; acquafarm_systems,微处理器、自动化水培系统,R common/technology/technologies/ztr_new_production.txt:1394
+era_8,production,embedded_control_systems,嵌入式控制系统,模组定义,26000,micro_processors,微处理器,R common/technology/technologies/ztr_new_production.txt:1341
+era_8,production,food_biotechnology,食品生物技术,模组定义,26000,fast_food,加工食品,R common/technology/technologies/ztr_new_production.txt:1412
+era_8,production,high_pressure_grinding_rolls,高压辊磨机,模组定义,26000,heavy_machinery; rare_earths,重型机械、稀土,R common/technology/technologies/ztr_new_production.txt:1442
+era_8,production,home_delivery_networks,送货上门网络,模组定义,26000,fast_food; modern_transport,加工食品、现代车辆,R common/technology/technologies/ztr_new_production.txt:1150
+era_8,production,hybrid_vehicles,混合动力汽车,模组定义,26000,bullet_train_tech,高速列车,R common/technology/technologies/ztr_new_production.txt:1324
+era_8,production,hydraulic_fracturing,水力压裂,模组定义,26000,horizontal_drilling,水平钻井,R common/technology/technologies/ztr_new_production.txt:1165
+era_8,production,micro_processors,微处理器,模组定义,26000,mechatronics,工业机电一体化,R common/technology/technologies/ztr_new_production.txt:1231
+era_8,production,mine_precision_blasting,精准爆破,模组定义,26000,high_pressure_grinding_rolls; optic_fibers,高压辊磨机、光纤,R common/technology/technologies/ztr_new_production.txt:1428
+era_8,production,optic_fibers,光纤,模组定义,26000,laser,激光,R common/technology/technologies/ztr_new_production.txt:1179
+era_8,production,paper_recycling,废纸回收,模组定义,26000,home_delivery_networks; sea_water_desalination,送货上门网络、海水淡化,R common/technology/technologies/ztr_new_production.txt:1380
+era_8,production,personal_computer,个人计算机,模组定义,26000,user_interface; micro_processors,用户界面、微处理器,R common/technology/technologies/ztr_new_production.txt:1291
+era_8,production,sea_water_desalination,海水淡化,模组定义,26000,hdpe,高密度聚乙烯,R common/technology/technologies/ztr_new_production.txt:844
+era_8,production,user_interface,用户界面,模组定义,26000,computer; tv_color,计算机、彩色电视,R common/technology/technologies/ztr_new_production.txt:1274
+era_8,production,wind_turbines,风力发电机组,模组定义,26000,fuel_cell_tech,燃料电池,R common/technology/technologies/ztr_new_production.txt:1311
+era_8,society,advanced_medical_imaging,先进医学成像,模组定义,26000,genetic_disease_screening; cognitive_sciences,遗传病筛查、认知科学,R common/technology/technologies/ztr_new_society.txt:841
+era_8,society,ambientalism,环境保护主义,模组定义,26000,transnational_activism,跨国社会运动,R common/technology/technologies/ztr_new_society.txt:1095
+era_8,society,data_processing,原始数据处理,模组定义,26000,modern_statistics; networking_protocols,现代统计学、网络协议,R common/technology/technologies/ztr_new_society.txt:885
+era_8,society,digital_infrastructure,数字基础设施,模组定义,26000,data_processing,原始数据处理,R common/technology/technologies/ztr_new_society.txt:943
+era_8,society,electronic_payment_systems,电子支付系统,模组定义,26000,global_stock_market,全球股票市场,R common/technology/technologies/ztr_new_society.txt:958
+era_8,society,freight_village,物流园区,模组定义,26000,modern_city_transport,现代城市交通,R common/technology/technologies/ztr_new_society.txt:1110
+era_8,society,global_music,全球音乐,模组定义,26000,rock_and_roll; mass_entertainment,摇滚乐、大众娱乐,R common/technology/technologies/ztr_new_society.txt:997
+era_8,society,global_stock_market,全球股票市场,模组定义,26000,neoliberism; networking_protocols,新自由主义、网络协议,R common/technology/technologies/ztr_new_society.txt:1011
+era_8,society,globalization,全球化,模组定义,26000,global_music; global_stock_market; multinational_corporations,全球音乐、全球股票市场、跨国公司,R common/technology/technologies/ztr_new_society.txt:1055
+era_8,society,mri_development,磁共振成像,模组定义,26000,advanced_medical_imaging; genetic_engineering,先进医学成像、基因工程,R common/technology/technologies/ztr_new_society.txt:1033
+era_8,society,operating_systems,操作系统,模组定义,26000,software_development_paradigms,软件开发范式,R common/technology/technologies/ztr_new_society.txt:921
+era_8,society,software_development_paradigms,软件开发范式,模组定义,26000,software_tech,软件,R common/technology/technologies/ztr_new_society.txt:903
+era_8,society,transnational_activism,跨国社会运动,模组定义,26000,pop_art; neo_feminism,波普艺术、新女权主义,R common/technology/technologies/ztr_new_society.txt:978
+era_8,society,videogames,电子游戏,模组定义,26000,mass_entertainment; software_tech,大众娱乐、软件,R common/technology/technologies/ztr_new_society.txt:1077
+era_9,military,cannon_launched_guided_projectiles,炮射制导弹药,模组定义,29000,composite_armor; high_performance_apparel,复合装甲、高性能作战服,R common/technology/technologies/ztr_new_military.txt:1199
+era_9,military,cyber_warfare,网络战,模组定义,29000,network_centric_warfare; electronic_warfare,网络中心战、电子战,R common/technology/technologies/ztr_new_military.txt:1087
+era_9,military,directed_energy_weapons,定向能武器,模组定义,29000,precision_strike_doctrine; electronic_warfare,精确打击学说、电子战,R common/technology/technologies/ztr_new_military.txt:1222
+era_9,military,military_uav,军用无人机,模组定义,29000,laser_guided_weapons; composite_armor,激光制导武器、复合装甲,R common/technology/technologies/ztr_new_military.txt:1139
+era_9,military,military_ugv,军用无人地面车辆,模组定义,29000,military_uav,军用无人机,R common/technology/technologies/ztr_new_military.txt:1159
+era_9,military,network_centric_warfare,网络中心战,模组定义,29000,stealth_technology; integrated_naval_air_tactics,隐身技术、海空协同战术,R common/technology/technologies/ztr_new_military.txt:1179
+era_9,military,precision_strike_doctrine,精确打击学说,模组定义,29000,icbms; stealth_technology,洲际弹道导弹、隐身技术,R common/technology/technologies/ztr_new_military.txt:1117
+era_9,production,advanced_alloys,先进合金,模组定义,29000,rare_earths_advanced_purification; continuous_casting,稀土提纯、连续铸造,R common/technology/technologies/ztr_new_production.txt:1510
+era_9,production,advanced_nuclear_fuel_cycle,先进核燃料循环,模组定义,29000,third_nuclear_reactor; rare_earths_advanced_purification,第三代核反应堆、稀土提纯,R common/technology/technologies/ztr_new_production.txt:1648
+era_9,production,advanced_water_filtration,深度净水,模组定义,29000,embedded_control_systems; sea_water_desalination,嵌入式控制系统、海水淡化,R common/technology/technologies/ztr_new_production.txt:1535
+era_9,production,autonomous_and_remote_ops_mining,自动化与远程采矿,模组定义,29000,mine_precision_blasting; rare_earths_advanced_purification,精准爆破、稀土提纯,R common/technology/technologies/ztr_new_production.txt:1476
+era_9,production,cobots,协作机器人,模组定义,29000,automated_industrial_robots; wireless_broadband_networks,自动化工业机器人、宽带与无线网络,R common/technology/technologies/ztr_new_production.txt:1613
+era_9,production,high_definition_television,液晶显示器,模组定义,29000,user_interface,用户界面,R common/technology/technologies/ztr_new_production.txt:1717
+era_9,production,lithium_battery,锂离子电池,模组定义,29000,rare_earths_advanced_purification,稀土提纯,R common/technology/technologies/ztr_new_production.txt:1704
+era_9,production,mobile_devices,移动设备,模组定义,29000,personal_computer; wireless_broadband_networks; mobile_phone,个人计算机、宽带与无线网络、移动电话,R common/technology/technologies/ztr_new_production.txt:1663
+era_9,production,mobile_phone,移动电话,模组定义,29000,proto_digital_devices; user_interface,早期数字设备、用户界面,R common/technology/technologies/ztr_new_production.txt:1564
+era_9,production,parallel_computing_architecture,并行计算架构,模组定义,29000,micro_processors,微处理器,R common/technology/technologies/ztr_new_production.txt:1731
+era_9,production,plastic_recovery,塑料回收,模组定义,29000,paper_recycling,废纸回收,R common/technology/technologies/ztr_new_production.txt:1597
+era_9,production,rare_earths_advanced_purification,稀土提纯,模组定义,29000,high_pressure_grinding_rolls,高压辊磨机,R common/technology/technologies/ztr_new_production.txt:1494
+era_9,production,smart_vehicles,智能汽车,模组定义,29000,hybrid_vehicles; embedded_control_systems,混合动力汽车、嵌入式控制系统,R common/technology/technologies/ztr_new_production.txt:1687
+era_9,production,third_nuclear_reactor,第三代核反应堆,模组定义,29000,embedded_control_systems,嵌入式控制系统,R common/technology/technologies/ztr_new_production.txt:1634
+era_9,production,vertical_farming,垂直农业,模组定义,29000,controlled_environment_agriculture,设施农业,R common/technology/technologies/ztr_new_production.txt:1549
+era_9,production,wireless_broadband_networks,宽带与无线网络,模组定义,29000,optic_fibers,光纤,R common/technology/technologies/ztr_new_production.txt:1584
+era_9,society,circular_economy,循环经济,模组定义,29000,ambientalism; globalization,环境保护主义、全球化,R common/technology/technologies/ztr_new_society.txt:1172
+era_9,society,cloud_computing,云计算,模组定义,29000,data_processing; internet,原始数据处理、互联网,R common/technology/technologies/ztr_new_society.txt:1230
+era_9,society,e_commerce,电子商务,模组定义,29000,internet; on_demand_delivery,互联网、即时配送,R common/technology/technologies/ztr_new_society.txt:1347
+era_9,society,e_government,电子政务,模组定义,29000,internet,互联网,R common/technology/technologies/ztr_new_society.txt:1153
+era_9,society,genomic_sequencing,基因组测序,模组定义,29000,mri_development,磁共振成像,R common/technology/technologies/ztr_new_society.txt:1133
+era_9,society,interactive_media,互动媒体,模组定义,29000,global_music; operating_systems; videogames,全球音乐、操作系统、电子游戏,R common/technology/technologies/ztr_new_society.txt:1190
+era_9,society,internet,互联网,模组定义,29000,electronic_payment_systems; globalization; operating_systems,电子支付系统、全球化、操作系统,R common/technology/technologies/ztr_new_society.txt:1207
+era_9,society,machine_learning,机器学习,模组定义,29000,neuroscience; digital_infrastructure; software_development_paradigms,神经科学、数字基础设施、软件开发范式,R common/technology/technologies/ztr_new_society.txt:863
+era_9,society,on_demand_delivery,即时配送,模组定义,29000,freight_village,物流园区,R common/technology/technologies/ztr_new_society.txt:1330
+era_9,society,social_media,社交媒体,模组定义,29000,internet,互联网,R common/technology/technologies/ztr_new_society.txt:1448
+era_10,military,ai_warfare,人工智能作战,模组定义,33000,military_ugv; network_centric_warfare,军用无人地面车辆、网络中心战,R common/technology/technologies/ztr_new_military.txt:1286
+era_10,military,exoskeleton_warfare,外骨骼,模组定义,33000,cyber_warfare,网络战,R common/technology/technologies/ztr_new_military.txt:1265
+era_10,production,advanced_personal_computer,先进个人计算机,模组定义,33000,parallel_computing_architecture; high_definition_television,并行计算架构、液晶显示器,R common/technology/technologies/ztr_new_production.txt:1841
+era_10,production,advanced_solar_panels,先进太阳能电池板,模组定义,33000,lithium_battery,锂离子电池,R common/technology/technologies/ztr_new_production.txt:1905
+era_10,production,biorefining,生物炼制,模组定义,33000,plastic_recovery,塑料回收,R common/technology/technologies/ztr_new_production.txt:1753
+era_10,production,carbon_capture_storage,碳捕集与封存,模组定义,33000,hydraulic_fracturing; advanced_water_filtration,水力压裂、深度净水,R common/technology/technologies/ztr_new_production.txt:1959
+era_10,production,civil_drones,民用无人机,模组定义,33000,cobots; mobile_devices,协作机器人、移动设备,R common/technology/technologies/ztr_new_production.txt:1805
+era_10,production,electric_vehicles,电动汽车,模组定义,33000,lithium_battery; smart_vehicles,锂离子电池、智能汽车,R common/technology/technologies/ztr_new_production.txt:1936
+era_10,production,euv_photolithography,极紫外光刻,模组定义,33000,advanced_personal_computer,先进个人计算机,R common/technology/technologies/ztr_new_production.txt:1863
+era_10,production,fourth_nuclear_reactor,第四代核反应堆,模组定义,33000,advanced_nuclear_fuel_cycle,先进核燃料循环,R common/technology/technologies/ztr_new_production.txt:2048
+era_10,production,green_hydrogen_steelmaking,绿氢炼钢,模组定义,33000,advanced_alloys,先进合金,R common/technology/technologies/ztr_new_production.txt:1974
+era_10,production,iot_driven_manufacturing,物联网驱动制造,模组定义,33000,advanced_personal_computer; cobots; smartphones,先进个人计算机、协作机器人、智能手机,R common/technology/technologies/ztr_new_production.txt:1781
+era_10,production,precision_agriculture,精准农业,模组定义,33000,autonomous_and_remote_ops_mining,自动化与远程采矿,R common/technology/technologies/ztr_new_production.txt:1988
+era_10,production,smart_appliances,智能家电,模组定义,33000,high_definition_television,液晶显示器,R common/technology/technologies/ztr_new_production.txt:1885
+era_10,production,smart_energy_grid,智能电网,模组定义,33000,advanced_solar_panels,先进太阳能电池板,R common/technology/technologies/ztr_new_production.txt:1918
+era_10,production,smartphones,智能手机,模组定义,33000,mobile_devices; lithium_battery,移动设备、锂离子电池,R common/technology/technologies/ztr_new_production.txt:1819
+era_10,society,algorithmic_dispatch,算法调度,模组定义,33000,social_media; e_commerce; big_data_analytics,社交媒体、电子商务、大数据分析,R common/technology/technologies/ztr_new_society.txt:1367
+era_10,society,app_economy,应用经济,模组定义,33000,social_media; interactive_media,社交媒体、互动媒体,R common/technology/technologies/ztr_new_society.txt:1429
+era_10,society,artificial_intelligence,生成式人工智能,模组定义,33000,digital_infrastructure; machine_learning; big_data_analytics,数字基础设施、机器学习、大数据分析,R common/technology/technologies/ztr_new_society.txt:1307
+era_10,society,big_data_analytics,大数据分析,模组定义,33000,cloud_computing,云计算,R common/technology/technologies/ztr_new_society.txt:1389
+era_10,society,cellular_agriculture,细胞农业,模组定义,33000,targeted_immunotherapy,靶向免疫疗法,R common/technology/technologies/ztr_new_society.txt:1291
+era_10,society,crispr_gene_editing,CRISPR基因编辑,模组定义,33000,targeted_immunotherapy,靶向免疫疗法,R common/technology/technologies/ztr_new_society.txt:1271
+era_10,society,digital_governance,数字治理,模组定义,33000,e_government,电子政务,R common/technology/technologies/ztr_new_society.txt:1410
+era_10,society,right_wing_populism,右翼民粹主义,模组定义,33000,social_media,社交媒体,R common/technology/technologies/ztr_new_society.txt:1569
+era_10,society,targeted_immunotherapy,靶向免疫疗法,模组定义,33000,genomic_sequencing; machine_learning,基因组测序、机器学习,R common/technology/technologies/ztr_new_society.txt:1251
+era_10,society,urban_sustainability,城市可持续发展,模组定义,33000,circular_economy,循环经济,R common/technology/technologies/ztr_new_society.txt:1467
+era_11,military,mecha_engineering,机甲工程,模组定义,40000,ai_warfare,人工智能作战,R common/technology/technologies/ztr_new_military.txt:1332
+era_11,military,orbital_kinetic_weapons,轨道动能武器,模组定义,40000,directed_energy_weapons,定向能武器,R common/technology/technologies/ztr_new_military.txt:1310
+era_11,production,additive_manufacturing,增材制造,模组定义,40000,iot_driven_manufacturing,物联网驱动制造,R common/technology/technologies/ztr_new_production.txt:2001
+era_11,production,autonomous_road_vehicles,自动驾驶汽车,模组定义,40000,electric_vehicles; iot_driven_manufacturing,电动汽车、物联网驱动制造,R common/technology/technologies/ztr_new_production.txt:2025
+era_11,production,nuclear_fusion_reactor,核聚变反应堆,模组定义,40000,fourth_nuclear_reactor; smart_energy_grid,第四代核反应堆、智能电网,R common/technology/technologies/ztr_new_production.txt:2062
+era_11,society,agentic_ai,智能体技术,模组定义,40000,artificial_intelligence; algorithmic_dispatch,生成式人工智能、算法调度,R common/technology/technologies/ztr_new_society.txt:1509
+era_11,society,artificial_general_intelligence,通用人工智能,模组定义,40000,agentic_ai,智能体技术,R common/technology/technologies/ztr_new_society.txt:1533
+era_11,society,virtual_reality,虚拟现实,模组定义,40000,app_economy; algorithmic_dispatch,应用经济、算法调度,R common/technology/technologies/ztr_new_society.txt:1489

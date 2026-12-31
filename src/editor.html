@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>科技树编辑器 · 从世界工厂到轨道工厂</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<header id="bar">
+  <div id="brand">
+    <svg viewBox="0 0 40 40" aria-hidden="true" stroke="#ecd199" stroke-width="1.45" fill="none">
+      <path d="M20 12Q13 7 7 10v18q6-2 13 2 7-4 13-2V10q-7-3-13 2v18M4 12v19q9-2 16 2 7-4 16-2V12"/>
+      <path d="m10 14 7 1.5M10 18l7 1.5M10 22l7 1.5M30 14l-7 1.5M30 18l-7 1.5M30 22l-7 1.5"/>
+      <path fill="#edcf90" d="m20 2 2 3-2 3-2-3z"/>
+    </svg>
+  </div>
+  <h1>科技树</h1>
+  <span class="barline namepart"></span>
+  <button id="project" class="subtle namepart" title="重命名科技树"></button>
+  <div class="flex"></div>
+  <span id="status" role="status"></span>
+  <div class="group">
+    <button data-i="undo" id="undo" title="撤销 Ctrl+Z" aria-label="撤销"></button>
+    <button data-i="redo" id="redo" title="重做 Ctrl+Shift+Z" aria-label="重做"></button>
+  </div>
+  <span class="barline"></span>
+  <button class="control" id="import" title="导入 JSON" data-i="upload"><span>导入</span></button>
+  <div class="anchor">
+    <button class="control" id="export" title="导出" data-i="download" aria-haspopup="true"><span>导出</span><i data-i="down"></i></button>
+    <div class="menu" id="exportMenu" hidden>
+      <button id="json" data-i="code">导出 JSON 数据</button>
+      <button id="snapshot" data-i="image">导出完整长图 PNG</button>
+      <button id="share" data-i="file">另存为独立网页</button>
+    </div>
+  </div>
+  <button id="add" class="control primary" data-i="plus"><span>新增科技</span></button>
+  <input id="file" type="file" accept=".json,application/json" hidden>
+</header>
+<main>
+ <section id="work">
+  <div id="toolbar">
+   <label id="yearJump"><i data-i="calendar"></i><select aria-label="跳转年份" id="jump"></select><i data-i="down"></i></label>
+   <nav id="filters" aria-label="科技分支"></nav>
+   <div class="flex"></div>
+   <div class="anchor" id="findbox">
+    <i data-i="search"></i><input id="search" type="search" placeholder="搜索科技" autocomplete="off" aria-label="搜索科技"><kbd>/</kbd>
+    <div class="menu" id="matches" hidden></div>
+   </div>
+   <button class="square" id="panelToggle" title="展开编辑栏" aria-label="展开编辑栏" data-i="panel" hidden></button>
+  </div>
+  
+  <div id="viewport" tabindex="0" aria-label="科技树画布，可拖动空白处平移，按住 Ctrl 滚轮缩放">
+    <div id="sizer">
+      <div id="world"><div id="grid"></div><svg id="links" aria-hidden="true"></svg><div id="nodes"></div></div>
+    </div>
+  </div>
+  
+  <div id="noNodes" hidden>还没有这个分支的科技<button class="control" id="emptyAdd" data-i="plus">新增科技</button></div>
+  <div id="dock">
+  <div id="tools">
+   <button data-i="minus" id="out" aria-label="缩小" title="缩小"></button><button id="scale" title="恢复默认大小">100%</button><button data-i="plus" id="in" aria-label="放大" title="放大"></button>
+   <span></span><button data-i="fit" id="fit" title="适应画布" aria-label="适应画布"></button>
+   <span></span><button data-i="layout" id="layout" title="按年份自动排列并恢复默认列位" aria-label="自动排列"></button>
+  </div>
+  <div id="hint">拖动空白平移<span>·</span>拖动节点下方 + 添加前置<span>·</span>Ctrl + 滚轮缩放</div>
+  <button class="control" id="top" title="回到顶部">↑ 回到顶部</button>
+  </div>
+ </section>
+ <aside id="editor">
+  <div id="paneltitle"><i data-i="edit"></i><h2>编辑科技</h2><div class="flex"></div>
+    <button id="close" data-i="close" title="收起编辑栏" aria-label="收起编辑栏"></button></div>
+  <div id="fields">
+    <div id="art"><img alt="" id="scene" draggable="false"><button id="chooseIcon" title="更换图标" aria-label="更换图标"></button></div>
+    <div class="form">
+      <div id="basic">
+        <label class="field wide"><span>科技名称</span><input id="techName" maxlength="48" autocomplete="off" required></label>
+        <label class="field wide"><span>科技分支</span><div id="branchWrap" class="selectBox"><i id="branchIcon"></i><select id="branch"><option value="industry">工业与能源</option><option value="society">社会与治理</option><option value="space">航天与殖民</option></select><i data-i="down"></i></div></label>
+        <label class="field"><span>研发年份</span><div class="numeric"><i data-i="calendar"></i><input type="number" min="2000" max="2199" id="year" required></div></label>
+        <label class="field"><span>研究成本</span><div class="numeric"><i data-i="flask"></i><input type="number" min="0" max="9999999" id="cost" required></div></label>
+        <label class="field wide"><span>科技描述</span><textarea rows="3" id="description" placeholder="描述这项科技的作用…" maxlength="2400"></textarea></label>
+      </div>
+      <div class="set"><div class="label">前置科技 <span class="flex"></span><button id="reqAdd" data-i="plus">添加</button></div>
+      <div id="requirements" class="tags"></div></div>
+      <div class="set"><div class="label">解锁内容 <span class="flex"></span><button id="unlockAdd" data-i="plus">添加</button></div>
+      <div id="unlocks" class="tags"></div></div>
+      <div id="nextGroup" class="set"><div class="label">后续科技</div><div class="tags" id="next"></div></div>
+    </div>
+  </div>
+  <div id="panelbottom">
+   <button id="copy" data-i="copy" class="control">复制科技</button><button id="del" data-i="trash" class="control">删除科技</button>
+  </div>
+ </aside>
+</main>
+<dialog id="dialog" aria-labelledby="dlgTitle">
+ <form id="dlgForm">
+  <div class="dlgTop"><h2 id="dlgTitle"></h2><div class="flex"></div><button data-i="close" aria-label="取消" id="cancel" type="button"></button></div>
+  <div id="dlgBody"></div>
+  <div id="dlgFoot"><button type="button" id="back" class="control">取消</button><button class="control primary" id="confirm">确定</button></div>
+ </form>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script id="seed">/*__SEED__*/</script>
+<script>/*__ICONS__*/</script>
+<script>/*__APP__*/</script>
+</body>
+</html>

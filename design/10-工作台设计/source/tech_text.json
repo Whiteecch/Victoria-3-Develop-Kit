@@ -1,0 +1,2068 @@
+{
+  "academia": {
+    "text": "高等教育机构不仅能提高个人的思维能力，而且能把国家最优秀和最聪明的人聚集在一起，创造非凡。",
+    "kind": "原版简介"
+  },
+  "acquafarm_systems": {
+    "text": "20世纪70年代，电子控制、自动供给营养液和环境监测让无土栽培能在少人照管下全年进行，从商业农场到家庭菜园都能使用。",
+    "kind": "模组简介简译",
+    "original": "Building upon earlier hydroponic innovations, automated aquafarm systems emerged in the 1970s as a sophisticated solution for both commercial agriculture and home gardening. These systems integrated electronic controls, automated nutrient delivery, and environmental monitoring to maintain optimal growing conditions with minimal human intervention. By removing soil from the equation entirely, aquaponics and advanced hydroponics allowed for year-round crop production in controlled environments."
+  },
+  "additive_manufacturing": {
+    "text": "增材制造又称3D打印，依据数字模型逐层堆积材料。塑料、金属和陶瓷都能用来快速制造形状复杂的零件、原型和定制产品。",
+    "kind": "模组简介简译",
+    "original": "Additive manufacturing, commonly known as '3D printing', is a process of creating three-dimensional objects by adding material layer by layer based on a digital model. This technology allows for a cheaper and faster production of complex geometries and customized designs that would be difficult or impossible to achieve with traditional manufacturing methods. these 3D printers use materials such as plastics, metals, ceramics, and even biological materials to create a wide range of products, from prototypes and spare parts to medical implants and architectural models."
+  },
+  "admiralty": {
+    "text": "海军部是一套复杂的军衔系统，由严格的指挥链连为一体，以确保海军高效运行。",
+    "kind": "原版简介"
+  },
+  "advanced_alloys": {
+    "text": "这些合金暂时还造不出探索太阳系的科研船。钛合金、铝锂合金和镍合金兼具轻量、坚韧和耐腐蚀等优点，已经改变了航空、汽车与医疗器械工业。",
+    "kind": "模组简介简译",
+    "original": "No, these Stellaris-inspired alloys won't let you whip up a Corvette or a Science Ship to chart the Sun System... at least not yet. What they will do is something almost as impressive: titanium alloys, lithium-aluminium alloys, nickel alloys, and their advanced cousins are lightweight, tough, and have transformed entire industries. From aerospace to automotive to medical devices, these materials shine thanks to their high strength-to-weight ratios, resistance to corrosion, and even biocompatibility, making them indispensable wherever durability and low weight matter most."
+  },
+  "advanced_electric_arc_processes": {
+    "text": "1900年，保罗·埃鲁展示了用电弧熔化废钢的炼钢炉。新一代电弧炉改进了电极材料、功率调节和温度控制。",
+    "kind": "模组简介简译",
+    "original": "Paul Héroult's electric arc furnace, first demonstrated in 1900, promised steelmakers a radical alternative to the blast furnace: instead of mountains of coke, they needed only scrap metal and a terrifying bolt of electricity arcing between carbon electrodes at over 3,000°C. Advanced arc processes refine this principle with better electrode materials, improved power regulation, and precise temperature control."
+  },
+  "advanced_harbor_facilities": {
+    "text": "大型起重机与数字管理系统提高了港口的容量和装卸效率，同时降低了船队维护费用。",
+    "kind": "模组简介简译",
+    "original": "Unlocks modern port infrastructure with advanced cranes and digital management systems, increasing port level capacity, throughput efficiency, and reducing convoy maintenance costs."
+  },
+  "advanced_medical_imaging": {
+    "text": "20世纪70年代初，豪斯菲尔德和科马克各自的研究催生了计算机断层扫描。借助X射线和计算机，医生无需手术便能看到人体内部的断面图像。",
+    "kind": "模组简介简译",
+    "original": "The advent of Computed Tomography (CT) scanning in the early 1970s revolutionized medical diagnostics by allowing physicians to see inside the human body without surgery. Developed independently by Godfrey Hounsfield and Allan Cormack, CT scanners use X-rays and computer processing to create detailed cross-sectional images of organs, bones, and tissues.\\n\\n'Seeing the invisible'."
+  },
+  "advanced_nuclear_fuel_cycle": {
+    "text": "普通反应堆只能利用开采所得铀的一小部分。快中子增殖堆和钍燃料循环提供了更充分利用核资源的两条途径，不过成本和运行可靠性仍是难题。",
+    "kind": "模组简介简译",
+    "original": "An ordinary reactor burns less than one percent of the [GetGoods('good_uranium').GetName] dug out of the ground. Fast breeder reactors, cooled by liquid sodium so that their neutrons stay fast, turn the rest into new plutonium fuel: America's EBR-I lit its first light bulbs in 1951, and the Soviet BN-600 and France's Superphénix scaled the idea up, though sodium leaks and fires kept them costly and temperamental. Thorium offers a second path. Plentiful in the monazite sands mined for [GetGoods('rare_earths').GetName], it breeds uranium-233 once a fissile charge starts the reaction, as the breeder core of Shippingport showed in 1977 and as India's three-stage programme still pursues."
+  },
+  "advanced_personal_computer": {
+    "text": "更强的处理器、更好的图形性能和更大的存储空间，让个人计算机能承担游戏、内容创作和专业工作。",
+    "kind": "模组简介简译",
+    "original": "Advanced personal computers are high-performance computing devices designed for individual use, offering enhanced processing power, graphics capabilities, and storage options for various applications, including gaming, content creation, and professional tasks."
+  },
+  "advanced_solar_panels": {
+    "text": "新材料与光伏工艺让太阳能电池板把更多阳光转化为电能，并减少发电对环境的影响。",
+    "kind": "模组简介简译",
+    "original": "Advanced solar panels are high-efficiency photovoltaic systems that convert sunlight into electricity, utilizing cutting-edge materials and technologies to maximize energy output and minimize environmental impact. They play a crucial role in the transition to renewable energy sources and sustainable power generation."
+  },
+  "advanced_water_filtration": {
+    "text": "反渗透、活性炭过滤和紫外线消毒等多道净化工序能去除水中的污染物，保障饮用水安全。",
+    "kind": "模组简介简译",
+    "original": "Advanced water depuration technologies utilize innovative methods to purify and treat water, ensuring access to clean and safe drinking water. These systems often incorporate multi-stage filtration processes, including reverse osmosis, activated carbon, and UV disinfection, to remove contaminants and improve water quality."
+  },
+  "advanced_wire": {
+    "text": "聚氯乙烯绝缘层柔韧耐用，能抵御潮湿、热量和化学侵蚀。它和聚乙烯一起成为住宅、工业和汽车布线的经济选择。",
+    "kind": "模组简介简译",
+    "original": "The adoption of PVC (polyvinyl chloride) as a wire insulator represented a major breakthrough in electrical engineering. PVC wires are prized for their durability, flexibility, and resistance to heat, moisture, and chemicals. By providing reliable insulation and protection, PVC enables safer and longer-lasting electrical connections. Alongside Polyethylene (PE) insulation, PVC remains one of the most efficient and economical solutions for residential, industrial, and automotive wiring."
+  },
+  "agassiz_geology_tech": {
+    "text": "1815年，威廉·史密斯用岩性和化石绘制了英格兰与威尔士的地质图。地层中特有的化石序列使科学家得以判定岩层的相对年代。",
+    "kind": "模组简介简译",
+    "original": "In 1815, canal builder William Smith published his map of the geology of England and Wales, which took into account both fossil content and lithology. Smith recognized that certain rock sequences are also characterized by a very specific, unmistakable faunal sequence. In 1827, Leopold von Buch coined the term index fossil for fossils that allow relative dating. From now on, clarifying the question of the actual age of the Earth was a scientific matter."
+  },
+  "agassiz_sounding_tech": {
+    "text": "测深仪最初用于应对潜艇作战，后来也被广泛用于探测鱼群和深海研究。",
+    "kind": "模组简介简译",
+    "original": "The depth sounder was first invented as a response to submarine warfare. Later, however, it would also be used in many civilian areas: for example, in locating schools of fish and in deep-sea research."
+  },
+  "agentic_ai": {
+    "text": "智能体能拆解复杂目标、调用工具、检查阶段成果，并在少量监督下协调多步工作。物流、软件开发和工业控制等领域由此出现了半自主的数字劳动力。",
+    "kind": "模组简介简译",
+    "original": "Agentic AI describes systems that can break complex goals into sub-tasks, call digital tools, evaluate intermediate results, and coordinate multi-step workflows with limited human supervision. Compared to generative AI, which mostly produces a single response or artifact, agentic systems are better suited for logistics, software engineering, administrative automation, and high-reliability industrial control. They are not yet equivalent to human general intelligence, but they represent the transition from content generation to semi-autonomous digital labor."
+  },
+  "ai_warfare": {
+    "text": "人工智能和机器学习让多架无人机能够协同执行侦察和作战任务，并随战场变化自主调整行动。",
+    "kind": "模组简介简译",
+    "original": "AI Warfare represents a significant advancement in military technology, allowing for coordinated attacks and surveillance missions using multiple drones operating together without direct human control. With advancements in artificial intelligence and machine learning, these systems can adapt to changing battlefield conditions and execute complex coordinated strategies autonomously."
+  },
+  "air_support": {
+    "text": "将对地火力与地面部队的行动协调起来，能让空中支援更有效地影响战局。",
+    "kind": "模组简介简译",
+    "original": "Enhance battlefield effectiveness by developing sophisticated air support strategies, combining air-to-ground firepower and strategic coordination."
+  },
+  "algorithmic_dispatch": {
+    "text": "从社交平台到制造和物流，算法通过分析海量数据实时分配资源、调度任务并提高效率。",
+    "kind": "模组简介简译",
+    "original": "Social Media, Manufacturing, Logistics, algorithms play everywhere an increasingly important role in optimizing operations and improving efficiency. By analyzing vast amounts of data, these algorithms can make real-time decisions, allocate resources, and streamline processes across various industries."
+  },
+  "alkaline_battery": {
+    "text": "碱性电池采用碱性电解质，能量密度和储存寿命都优于传统锌碳电池，适用于家用设备和便携电子产品。",
+    "kind": "模组简介简译",
+    "original": "Alkaline batteries are a type of primary battery that uses an alkaline electrolyte, providing higher energy density and longer shelf life compared to traditional zinc-carbon batteries. They are commonly used in household devices and portable electronics."
+  },
+  "alloysworking": {
+    "text": "早期熔炉的耐热材料限制了冶炼温度。炉材和冶炼技术的进步使人们能制备从青铜、黄铜到因瓦合金等性能各异的材料。",
+    "kind": "模组简介简译",
+    "original": "In ancient times, the limit was the temperature, as the furnace were made of materials not capable of withstanding high temperatures. With new technologies, we can now create alloys with superior properties such as Bronze, Invar, Cast Iron, Brass and many more."
+  },
+  "ambientalism": {
+    "text": "环境保护主义通过自然保育、政策改革和公众倡议，应对污染、气候变化及生物多样性减少，强调人类活动与生态环境的相互影响。",
+    "kind": "模组简介简译",
+    "original": "Environmentalism is a social and political movement that advocates for the protection of the natural environment and the promotion of sustainable practices. It seeks to address issues such as pollution, climate change, and biodiversity loss through conservation efforts, policy changes, and public awareness campaigns. Environmentalism emphasizes the interconnectedness of human activities and the environment, promoting a holistic approach to ecological stewardship and sustainability."
+  },
+  "amphibious_warfare": {
+    "text": "两栖作战依靠陆海军协同，利用专用舰船和登陆战术在敌方控制的海岸建立滩头阵地。诺曼底登陆是其典型案例。",
+    "kind": "模组简介简译",
+    "original": "Amphibious warfare is a military operation that involves the coordinated assault of land and naval forces on enemy-held territory, utilizing specialized ships and tactics to establish a beachhead, as the D-Day landings in Normandy."
+  },
+  "analytical_philosophy": {
+    "text": "作为一种严谨的、论证性的哲学方法，分析哲学的形式逻辑和近乎数学的态度为接近社会运动提供了一个坚实的框架。",
+    "kind": "原版简介"
+  },
+  "anarchism": {
+    "text": "无政府主义是提倡自治和反对权威的政治运动，寻求废除国家等违背人民意愿的统治机关，并以自愿的结社取而代之。",
+    "kind": "原版简介"
+  },
+  "aniline": {
+    "text": "苯胺使得某些颜色的染料的生产变得轻而易举。",
+    "kind": "原版简介"
+  },
+  "anti_satellite_weapons": {
+    "text": "反卫星武器旨在使卫星失去功能或遭到摧毁。此类武器的发展也引发了对太空军事化的担忧。",
+    "kind": "模组简介简译",
+    "original": "Anti-satellite weapons (ASAT) are designed to incapacitate or destroy satellites for strategic military purposes. These weapons can be ground-based, air-launched, or space-based, and their development has raised concerns about the militarization of space."
+  },
+  "antibiotics": {
+    "text": "抗生素是一种先进的抗感染药物，显著提升了医院中病人的成活率。",
+    "kind": "原版简介"
+  },
+  "app_economy": {
+    "text": "智能手机和平板电脑的普及催生了围绕应用开发、分发和使用的新经济。应用销售、内购和广告为许多行业开辟了收入来源。",
+    "kind": "模组简介简译",
+    "original": "The app economy refers to the economic ecosystem surrounding the development, distribution, and consumption of mobile applications, driven by the proliferation of smartphones and tablets. It has transformed industries, created new business models, and generated significant revenue through app sales, in-app purchases, and advertising."
+  },
+  "arc_welding": {
+    "text": "通过大量放电，人们可以产生足够的热量，使得两片金属熔为一体。",
+    "kind": "原版简介"
+  },
+  "army_reserves": {
+    "text": "陆军预备役的含义是，由公民组成半职业士兵，作为常备军的后备力量而存在。",
+    "kind": "原版简介"
+  },
+  "art_silk": {
+    "text": "通过使用植物原料，可以用更低的成本制造出与丝绸高度近似的替代品。",
+    "kind": "原版简介"
+  },
+  "artificial_general_intelligence": {
+    "text": "通用人工智能追求接近人类的跨领域学习、推理能力，能够自主解决问题并适应新环境。从维多利亚时代的煤与钢一路走到这里，恭喜你登上了科技之巅！",
+    "kind": "模组简介简译",
+    "original": "Artificial General Intelligence (AGI) refers to a type of AI that possesses the ability to understand, learn, and apply knowledge across a wide range of tasks at a level comparable to human intelligence. Unlike narrow AI, which is designed for specific tasks, AGI aims to exhibit general cognitive abilities, enabling it to reason, solve problems, and adapt to new situations autonomously. Starting from Victorian Coal & Steel, you have reached the pinnacle of technological advancement: congratulations!"
+  },
+  "artificial_intelligence": {
+    "text": "深度学习、大规模并行计算和新型神经网络让机器能够生成文字、图像、声音和视频，也带来了真实性、知识产权与就业方面的争议。",
+    "kind": "模组简介简译",
+    "original": "Generative AI refers to systems capable of creating new content that mimics or extends human creativity. Its rise has been fueled by advances in deep learning, large-scale parallel computing with GPUs and TPUs, and the development of powerful neural architectures such as variational autoencoders, generative adversarial networks, and Transformers. These models can not only recognize and analyze complex patterns in data but also generate high-quality text, lifelike images, synthetic audio, and even dynamic video. Generative AI is transforming many domains but, at the same time, is raising critical questions around authenticity, intellectual property, employment, and the broader societal impact of machines capable of producing convincingly human-like artifacts."
+  },
+  "artillery": {
+    "text": "远距离炮击发射的重型炮弹可以吓阻并驱散敌军，而不会对自己的部队造成风险。尽管精度不足、移速慢且昂贵，但它确实是任何现代军队中不可或缺的组成部分。",
+    "kind": "原版简介"
+  },
+  "assault_rifles": {
+    "text": "突击步枪使用中间威力枪弹和可拆卸弹匣，能适应多种作战情境。从StG 44到AK-47和M16，这类武器逐渐成为现代军队的制式装备。",
+    "kind": "模组简介简译",
+    "original": "Assault rifles are full-length, select fire rifles that are chambered for an intermediate-power rifle cartridge that use a detachable magazine. Assault rifles are currently the standard service rifles in modern warfare and are designed for rapid fire and versatility in various combat scenarios. First example was the Sturmgewehr 44, followed by the famous AK-47 and the M16."
+  },
+  "astronautics": {
+    "text": "航天器和轨道技术的进步使人类能够探索太空，加深对星际空间的认识。",
+    "kind": "模组简介简译",
+    "original": "Embark on the exploration of space with advancements in astronautics, including the development of spacecraft, orbital technologies, and the pursuit of interstellar knowledge."
+  },
+  "atmospheric_engine": {
+    "text": "大气式蒸汽机是第一种投入实际应用的蒸汽机。",
+    "kind": "原版简介"
+  },
+  "atomic_bomb": {
+    "text": "原子弹通过核裂变在短时间内释放巨大能量。它诞生于第二次世界大战期间，此后深刻改变了军事战略和国际关系。",
+    "kind": "模组简介简译",
+    "original": "The #i Atomic Bomb#! is a powerful explosive weapon that derives its destructive force from nuclear reactions, specifically fission, releasing an immense amount of energy in a short time. It was first developed during WW2 and has since had a profound impact on military strategy and international relations."
+  },
+  "automated_industrial_robots": {
+    "text": "20世纪70年代，可编程工业机器人开始承担装配、焊接、喷涂和搬运等重复工序。生产线由此提高了效率和精度，也更容易调整。",
+    "kind": "模组简介简译",
+    "original": "During 70s, the development of automated industrial robots revolutionized manufacturing processes by introducing programmable machines capable of performing repetitive tasks with precision and efficiency. These robots are designed to enhance productivity, reduce labor costs, and improve product quality in various industries, including automotive, electronics, and consumer goods. They can be programmed to perform tasks such as assembly, welding, painting, and material handling, allowing for greater flexibility and adaptability in production lines."
+  },
+  "automatic_bottle_blowers": {
+    "text": "通过将玻璃液吹制成瓶的过程自动化，每天可以生产更多的瓶子。",
+    "kind": "原版简介"
+  },
+  "automatic_machine_guns": {
+    "text": "机枪提取了手动转柄机枪的概念并大胆地更进一步，将人力转动替换为自动系统，可以更快发射更多子弹。",
+    "kind": "原版简介"
+  },
+  "autonomous_and_remote_ops_mining": {
+    "text": "自动运输车、机器人和远程控制系统使操作人员能远离危险矿区，降低事故风险并提高采矿效率。",
+    "kind": "模组简介简译",
+    "original": "Autonomous and remote operations in mining involve the use of advanced technologies, such as robotics, autonomous haulage trucks, AI and remote control systems, to perform mining tasks without direct human intervention. This approach enhances safety, efficiency, and productivity by allowing operators to control equipment from a distance, reducing the risk of accidents and improving operational precision."
+  },
+  "autonomous_road_vehicles": {
+    "text": "公路交通复杂，还要与人类驾驶员互动，自动驾驶因此比矿区自动运输更难实现。传感器、机器学习和实时决策有望减少事故并改善出行。",
+    "kind": "模组简介简译",
+    "original": "Compared to balance than mining, air and agricultural vehicles, civil road vehicles are much harder to automate, due to the complexity of road traffic and the need to interact with human drivers. They require advanced sensors, machine learning algorithms, an IoT infrastructure and real-time decision-making capabilities to navigate safely and efficiently. Beyond these challenges, autonomous road vehicles have the potential to revolutionize transportation by reducing accidents, improving traffic flow, and increasing accessibility for individuals who are unable to drive."
+  },
+  "awacs": {
+    "text": "空中预警与控制系统将雷达、监视和指挥设备装上飞机，为空中行动提供实时态势与协调能力。",
+    "kind": "模组简介简译",
+    "original": "Airborne Warning and Control System (AWACS) is a military aircraft equipped with advanced radar and surveillance systems, providing real-time situational awareness and command and control capabilities for air operations."
+  },
+  "baking_powder": {
+    "text": "自文明诞生以来烘焙食品就已经存在，但直到发酵粉的出现，工业化大批量的烘焙才成为可能。",
+    "kind": "原版简介"
+  },
+  "banking": {
+    "text": "作为一个庞大的金融机构，银行为公共和私人利益提供担保，并可以成为由投资、贷款和机遇组成的庞大货币网络的核心。",
+    "kind": "原版简介"
+  },
+  "basic_home_appliances": {
+    "text": "冰箱也能装下这项科技！随着电网覆盖扩大和家电效率提高，电器走入千家万户，替人们省下了大量家务时间。",
+    "kind": "模组简介简译",
+    "original": "You can put in the fridge this tech!\\n\\nThe electrification of households brought an unprecedented revolution in daily life, freeing up countless hours previously spent on domestic chores. Compared to first rudimental appliances, these ones, thanks to their efficiency and electrical coverage, flooded the market and became a staple in every home."
+  },
+  "battlefleet_tactics": {
+    "text": "操纵一只庞大的舰队可是一项艰巨的任务。通过学习并训练特定的舰队战术，可以让一支舰队取得更好的表现。",
+    "kind": "原版简介"
+  },
+  "battleship_tech": {
+    "text": "通过采用无畏舰设计，使所有主炮为相同口径的巨炮，以及其它相应的改进，可使得战舰更具毁灭性。",
+    "kind": "原版简介"
+  },
+  "bauxite_processing": {
+    "text": "铝土矿加工始于19世纪，直到20世纪才发展为大规模工业。拜耳法普及以前，维勒和德维尔开创的早期工艺是炼铝工业的重要起点。",
+    "kind": "模组简介简译",
+    "original": "First Bauxite processing started in the 19th century, but it was not until the 20th century that it became a major industrial process. Before Bayer Process, bauxite was primarily processed using the Wöhler-Deville process, which involved the reduction of bauxite with carbon in a high-temperature furnace, from which alumina is obtained."
+  },
+  "bayer_process": {
+    "text": "拜耳法从铝土矿中提取高纯度氧化铝，为霍尔－埃鲁电解炼铝奠定基础。轻巧、坚固而耐腐蚀的铝也逐渐进入日常用品。",
+    "kind": "模组简介简译",
+    "original": "Enable a better aluminum production through the Bayer Process. Extract high-purity alumina from bauxite, providing a crucial foundation for the Hall-Héroult process and the creation of lightweight, corrosion-resistant aluminum. Also, Aluminum Houseware introduces a paradigm shift with its cutting-edge use of lightweight yet robust aluminum, reshaping the way we experience everyday household items."
+  },
+  "behaviorism": {
+    "text": "效果律的提出，使得建立一种可适用于大众行为预测的模型成为了可能。",
+    "kind": "原版简介"
+  },
+  "bessemer_process": {
+    "text": "贝塞麦法（转炉法）是一种以生铁为原料批量炼钢的技术。",
+    "kind": "原版简介"
+  },
+  "big_data_analytics": {
+    "text": "互联网和云计算让企业能收集海量数据。算法与机器学习从中识别规律，帮助企业调整经营并寻找增长机会。",
+    "kind": "模组简介简译",
+    "original": "After invention of the Internet and the Cloud, the ability to collect and analyze vast amounts of data has become a cornerstone of modern business and technology. Big data analytics involves the use of advanced algorithms and machine learning techniques to extract valuable insights from large and complex datasets, enabling organizations to make data-driven decisions, optimize operations, and identify new opportunities for growth."
+  },
+  "biorefining": {
+    "text": "综合生物炼制厂将作物糖分、纤维素和分类有机废物转化为燃料、塑料原料和肥料，使农业、回收业与化工生产更紧密地结合。",
+    "kind": "模组简介简译",
+    "original": "Integrated biorefineries convert crop sugars, cellulose pulp, and sorted organic waste into industrial feedstocks that can stand in for part of the fossil chain. Hydrotreated biofuels reduce the oil burden on refineries, advanced biopolymers give the plastics sector renewable inputs, and enzyme-based upcycling helps cities turn waste back into usable paper, plastics, and fertilizer. In practice, this technology ties together modern agriculture, recycling, and petrochemistry into a more circular industrial model."
+  },
+  "blitzkrieg": {
+    "text": "闪击战强调步兵、装甲部队和空中支援的快速协同，力求在短时间内取得胜利。",
+    "kind": "模组简介简译",
+    "original": "Blitzkrieg, or 'lightning war,' is a military strategy that emphasizes rapid and coordinated attacks using combined arms forces, including infantry, armor, and air support, to achieve swift victories."
+  },
+  "bolt_action_rifles": {
+    "text": "栓动式步枪的工作原理是通过手动操作枪栓将子弹放入或取出步枪，是一种更为强力和可靠的武器。",
+    "kind": "原版简介"
+  },
+  "bombing": {
+    "text": "轰炸通过空袭破坏工业和民用基础设施，试图削弱对手持续作战的能力及士气。",
+    "kind": "模组简介简译",
+    "original": "Bombing is a military strategy that involves targeting an enemy's industrial and civilian infrastructure to weaken their war-making capacity and morale, often through aerial bombardment."
+  },
+  "breech_loading_artillery": {
+    "text": "通过改变装弹的方式，将炮弹从火炮中一个专门的端口装入，而非从炮口滑入，或可使其更为高效。",
+    "kind": "原版简介"
+  },
+  "bullet_train_tech": {
+    "text": "流线型设计、轻质材料和电力牵引使列车速度大幅提高。日本新干线在1964年东京奥运会前夕开通，高铁从此在许多中程线路上与航空竞争。",
+    "kind": "模组简介简译",
+    "original": "During the second half of the 20th century, the quest for faster rail travel led to the development of the bullet train, a unique high-speed rail system that uses aerodynamics, lightweight materials, and powerful electric propulsion to achieve unprecedented speeds. The Japanese Shinkansen, inaugurated in 1964 just in time for the Tokyo Olympics, was the first true bullet train. While in larger countries like the US it has been mostly used for regional connections, in high density countries like Japan or European ones, these trains made the railway a competitive alternative to air travel for medium-distance routes."
+  },
+  "cabled_wire": {
+    "text": "电缆使住宅和工厂能够更安全、高效地配电，推动电力在照明、取暖和家用电器中的普及。",
+    "kind": "模组简介简译",
+    "original": "Cabled wire technology revolutionized electrical wiring in homes and industries, allowing for safer and more efficient power distribution. This innovation enabled the widespread use of electricity for lighting, heating, and powering appliances, significantly improving the quality of life and productivity."
+  },
+  "camera": {
+    "text": "借助一系列复杂的化学反应，捕获现实中的一瞬将成为可能，由此获得一份即时的画作。",
+    "kind": "原版简介"
+  },
+  "canneries": {
+    "text": "罐装机是专门用来将食物封入气密容器中的机器，籍此延长食物的保质期。",
+    "kind": "原版简介"
+  },
+  "cannon_launched_guided_projectiles": {
+    "text": "炮射制导弹药让传统火炮能够发射具备制导能力的炮弹，提高远距离射击的精确度。",
+    "kind": "模组简介简译",
+    "original": "Cannon-launched guided projectiles are advanced munitions that utilize guidance systems to improve accuracy and effectiveness when fired from artillery cannons. These projectiles are designed to be launched from conventional artillery systems while incorporating guidance technologies such as GPS, inertial navigation, or laser guidance to enhance their precision and lethality on the battlefield. Examples of such projectiles include the Excalibur GPS-guided artillery shell and the M982 Excalibur, which can hit targets with high accuracy at extended ranges."
+  },
+  "carbon_capture_storage": {
+    "text": "工业废气中的二氧化碳经分离、压缩和管道运输后，可封存在枯竭油气藏、深层盐水层等地质构造中，减少重工业和发电排放。",
+    "kind": "模组简介简译",
+    "original": "Carbon Capture & Storage separates carbon dioxide from industrial gas streams, compresses it, and injects it into suitable underground formations. The technology relies on chemical solvents, membranes, or solid sorbents to isolate CO2 before transport through dedicated pipelines to depleted oil and gas reservoirs, deep saline aquifers, or unmineable coal seams, where it is permanently sequestered to mitigate atmospheric emissions from heavy industry and power generation."
+  },
+  "carrier_tech": {
+    "text": "通过设计带有大型平甲板的大型船舶，并同时设计合适的配套设备，可使海上机场成为可能。",
+    "kind": "原版简介"
+  },
+  "cathode_tube": {
+    "text": "阴极射线管把电子枪、偏转系统和荧光屏置于真空管内，在电视和计算机显示器上呈现图像。",
+    "kind": "模组简介简译",
+    "original": "The Cathode Tube Ray consists of a vacuum tube that contains an electron gun, a deflection system, and a fluorescent screen. It is used to display images on a screen, such as in televisions and computer monitors."
+  },
+  "cellular_agriculture": {
+    "text": "细胞农业直接利用动物细胞生产肉类。首个培育牛肉汉堡于2013年在伦敦试吃，新加坡则在2020年率先批准培育鸡肉上市。成本和规模化仍是难题。",
+    "kind": "模组简介简译",
+    "original": "Cellular agriculture grows animal products from cells instead of animals. A few muscle cells taken from a living animal multiply in bioreactors, fed with nutrients and growth factors and shaped on edible scaffolds, until they form tissue that can be cooked and eaten. The first cultured beef burger, made by Mark Post's laboratory in Maastricht, was tasted in London in 2013; in 2020 Singapore became the first country to approve cultivated chicken for sale. Costly and hard to scale, cultured [GetGoods('meat').GetName] promises meat without slaughter and with far less land and water."
+  },
+  "central_archives": {
+    "text": "现代国家需要良好的记录，良好的记录则需要细致的文书工作。如果您希望了解更多信息，请填写ML‑4.11866表格，一式三份，您将在2-5个工作日内收到回复。",
+    "kind": "原版简介"
+  },
+  "central_banking": {
+    "text": "银行的集中管控为政府带来了极大的权力。",
+    "kind": "原版简介"
+  },
+  "central_planning": {
+    "text": "通过充分利用管理科学及电子通信中的发明创新，统一的行政管理机构可以在翻天覆地的社会变迁中协调制定长期的发展规划。",
+    "kind": "原版简介"
+  },
+  "centralization": {
+    "text": "把行政工作集中到一个按逻辑规划的等级制实体中，政府运转的各项标准得以发展，从而达成之前被认为难以企及的成就。",
+    "kind": "原版简介"
+  },
+  "chemical_bleaching": {
+    "text": "通过在原材料中添加特定的盐、矿物或人造化学品，可以大大提高制成品的观感。",
+    "kind": "原版简介"
+  },
+  "chemical_warfare": {
+    "text": "人类暴露于某些特定的化学合成物中时，将会受到不利乃至致命性的影响。把这些东西武器化，将会把战争的发展引向一个恐怖的方向。",
+    "kind": "原版简介"
+  },
+  "circular_economy": {
+    "text": "循环经济从设计阶段就考虑产品的寿命、维修和回收。反复利用材料可以节约资源，减少采矿和冶炼等环节带来的污染。",
+    "kind": "模组简介简译",
+    "original": "Circular economy is an economic model that aims to minimize waste and make the most of resources by promoting the reuse, recycling, and regeneration of materials. It contrasts with the traditional linear economy, which follows a 'take-make-dispose' pattern. In a circular economy, products are designed for longevity, repairability, and recyclability, creating a closed-loop system that reduces environmental impact and conserves resources, making possible to remove polluting activities from the production chain such as mining and refining."
+  },
+  "civil_drones": {
+    "text": "民用无人机可用于航拍、农业、巡查和快递。技术进步和生产成本下降，推动了它们在2010年代的迅速普及。",
+    "kind": "模组简介简译",
+    "original": "Civil drones, also known as unmanned aerial vehicles (UAVs), are aircraft that operate without a human pilot on board. They are used for various applications, including aerial photography, agriculture, surveillance, and delivery services. The use of civil drones has grown rapidly in 2010s, driven by advancements in technology and decreasing costs of production."
+  },
+  "civilizing_mission": {
+    "text": "我们伟大的国家有责任将现代化的光芒照射到世界上每一个未开化的角落，教育欠发达国家的人民，并向他们灌输基于我们光荣的文化而来的神圣价值观。",
+    "kind": "原版简介"
+  },
+  "cloud_computing": {
+    "text": "用户通过互联网在远程服务器上存储数据、使用应用程序，并能按需增减计算资源，降低维护信息设施的成本。",
+    "kind": "模组简介简译",
+    "original": "Cloud computing is a technology that allows users to access and store data and applications on remote servers via the internet, providing flexibility, scalability, and cost-effectiveness in IT infrastructure."
+  },
+  "cnc_control": {
+    "text": "早期数控加工源于制造复杂直升机叶片的需求。计算机将设计图转换为精确坐标，让铣床、车床能够反复加工出规格一致的精密零件。",
+    "kind": "模组简介简译",
+    "original": "Before computers, milling and lathing required highly skilled machinists manually guiding tools. CNC changes the paradigm by translating digital designs into exact numerical coordinates that control the machinery's motors. Originating in the 1940s to manufacture complex helicopter blades, CNC allows for the mass production of intricate, zero-tolerance parts with perfect repeatability."
+  },
+  "coal_gasification": {
+    "text": "煤气化把煤转化为合成气，供发电、化工生产和燃料使用。",
+    "kind": "模组简介简译",
+    "original": "Coal gasification is a process that converts coal into synthetic gas (syngas) by reacting it with oxygen and steam at high temperatures. This syngas can be used for electricity generation, chemical production, and as a cleaner alternative to traditional fossil fuels."
+  },
+  "cobots": {
+    "text": "协作机器人与工人共用工作空间，承担重复性任务，让人们专注于更复杂、更有创造性的工作。",
+    "kind": "模组简介简译",
+    "original": "Co-bots, or collaborative robots, are designed to work alongside humans in shared workspaces, squeezing the best functionalities of IoT and robotics. They enhance productivity and safety by automating repetitive tasks while allowing human operators to focus on more complex and creative activities."
+  },
+  "cognitive_sciences": {
+    "text": "认知科学结合心理学、神经科学、语言学、哲学和计算机科学，研究知觉、记忆、推理和语言，并尝试建立心智模型。",
+    "kind": "模组简介简译",
+    "original": "Cognitive sciences is an interdisciplinary field that studies the mind and its processes, including perception, memory, reasoning, and language. It combines insights from psychology, neuroscience, linguistics, philosophy, and computer science to understand how the mind works and how it can be modeled or simulated."
+  },
+  "colonization": {
+    "text": "随着人口的增长，人们开始尝试去其他地方寻找大体上无人认领的新土地。",
+    "kind": "原版简介"
+  },
+  "combustion_engine": {
+    "text": "内燃机通过在自身内部不断发生的燃烧，将燃料直接转化为动力。",
+    "kind": "原版简介"
+  },
+  "composite_armor": {
+    "text": "复合装甲将不同材料组合起来，在重量、结构强度和防护能力之间取得平衡，用于军用车辆等装备。",
+    "kind": "模组简介简译",
+    "original": "Composite armor is a type of protective material used in military vehicles and equipment, combining different materials to enhance strength, weight, and resistance to penetration."
+  },
+  "compression_ignition": {
+    "text": "压燃式发动机通过压缩空气点燃燃料，具有所有类型的发动机中最高的热效率。",
+    "kind": "原版简介"
+  },
+  "computability_theory": {
+    "text": "在电子计算机出现以前，数学家已开始追问机器究竟能算什么。20世纪30年代，图灵和丘奇的研究揭示了计算的能力与边界。",
+    "kind": "模组简介简译",
+    "original": "Before physical computers existed, mathematicians grappled with what could theoretically be calculated. Pioneers like Alan Turing and Alonzo Church laid the groundwork in the 1930s, proving that while machines can solve a vast array of problems, certain mathematical limits remain fundamentally unsolvable.\\n\\nIt is unworthy of excellent men to waste hours like slaves in the toil of calculation, which could easily be delegated to anyone else if machines were used. - Leibniz"
+  },
+  "computer": {
+    "text": "第二次世界大战期间的计算需求推动了电子计算机的发展。1945年制成的埃尼阿克重约30吨，占据整间房屋，每秒能完成约五千次加法。",
+    "kind": "模组简介简译",
+    "original": "The modern electronic computer emerged from the crucible of World War II, when the need to crack codes and calculate artillery trajectories pushed engineers beyond the limits of mechanical calculation. ENIAC, completed in 1945 at the University of Pennsylvania, weighed 30 tons, filled an entire room, and consumed enough electricity to dim the lights of an entire city block, yet it could perform just 5,000 additions per second: a staggering feat for its time."
+  },
+  "concrete_dockyards": {
+    "text": "坚实且廉价的混凝土使得建造更大型号的突堤成为可能，从而使码头能够支持重得多的货物的装卸。",
+    "kind": "原版简介"
+  },
+  "concrete_fortifications": {
+    "text": "通过在防御工事中引入混凝土，使得坚固的堑壕工事能够快速修建完成。",
+    "kind": "原版简介"
+  },
+  "continuous_casting": {
+    "text": "连续铸造使钢水在铸模中连续凝固，直接形成板坯、方坯等半成品，比传统铸造更高效、损耗更少。",
+    "kind": "模组简介简译",
+    "original": "Continuous casting is a process used in the steel industry to produce steel slabs, blooms, or billets by solidifying molten steel in a continuous mold. This method improves efficiency and reduces waste compared to traditional casting techniques."
+  },
+  "controlled_environment_agriculture": {
+    "text": "设施农业通过调节作物生长环境，利用室内种植、水培等方法，减少资源消耗并实现全年生产。",
+    "kind": "模组简介简译",
+    "original": "Controlled environment agriculture (CEA) refers to the use of technology to optimize plant growth conditions in a controlled environment. This can include indoor farming and hydroponics, allowing for year-round crop production with minimal resource use."
+  },
+  "conveyors": {
+    "text": "通过在皮带中安装电机，可以制造出一个无需人力便可带动货物沿皮带移动的平台。",
+    "kind": "原版简介"
+  },
+  "corporate_charters": {
+    "text": "公司的资产和收入与所有者和投资者的资产和收入分开，从而在鼓励创业的同时降低个人风险。",
+    "kind": "原版简介"
+  },
+  "corporate_management": {
+    "text": "通过在我们现有的企业文化中协同引入更高程度的精简化、专业化和科学化，我们可以期望充分利用最大化收益，并通过高效举措的严密周到的直观手段，来协作发展行业。",
+    "kind": "原版简介"
+  },
+  "corporatism": {
+    "text": "一种基于社会内不同企业群体合作的处理社会关系的方法，最终目标是解决阶级冲突。",
+    "kind": "原版简介"
+  },
+  "cotton_gin": {
+    "text": "轧棉机是一种可以快速分离棉花和棉籽的机器，相较于手工轧棉，轧棉机使得轧棉工作耗时更短。",
+    "kind": "原版简介"
+  },
+  "counterculture": {
+    "text": "世界各地的殖民地纷纷争取独立，民族自决的诉求逐渐取代帝国的支配。",
+    "kind": "模组简介简译",
+    "original": "The widespread movement of independence across colonies worldwide, marking a shift toward #v Self-Determination#! and the end of imperial dominance."
+  },
+  "crispr_gene_editing": {
+    "text": "CRISPR技术使科学家能更精确地修改遗传信息，在遗传病治疗、作物抗逆性与基础研究方面带来新可能，也引发了对人体非医疗用途和意外后果的伦理争论。",
+    "kind": "模组简介简译",
+    "original": "CRISPR (Clustered Regularly Interspaced Short Palindromic Repeats) gene editing is a revolutionary technology that allows scientists to precisely modify DNA sequences in living organisms. This technique utilizes a specialized enzyme called Cas9, which can be programmed to target specific DNA sequences, enabling the addition, deletion, or alteration of genetic material. CRISPR has the potential to treat genetic diseases, improve crop resilience, and advance our understanding of genetics, but it also raises ethical concerns regarding its non-clinical use in humans and the potential for unintended consequences. This is different from what is used to GMOs, which is a more traditional method of genetic modification that involves introducing foreign DNA into an organism's genome, often resulting in less precise and more unpredictable outcomes compared to CRISPR's targeted approach."
+  },
+  "cryptographic_communication": {
+    "text": "第二次世界大战中广泛使用的加密通信技术经过持续发展，也开始在民用领域保护敏感信息和通信隐私。",
+    "kind": "模组简介简译",
+    "original": "After a fair use during the Second World War, cryptographic communication techniques have evolved significantly and are now widely used in various civil applications to better secure sensitive information and facilitate confidential communications."
+  },
+  "crystal_glass": {
+    "text": "添加铅到玻璃中，可以创造出水晶般的玻璃，价值高昂受人追捧。",
+    "kind": "原版简介"
+  },
+  "currency_standards": {
+    "text": "通过设立标准化的货币，就能以统一形式对人口征税，通过货币而非劳役或实物收取赋税。",
+    "kind": "原版简介"
+  },
+  "curtiss_early_aviation_tech": {
+    "text": "德国航空先驱李林塔尔多次完成有记录的滑翔飞行，其机翼研究启发了后人。1903年，莱特兄弟实现了持续、可控的重于空气的动力飞行。",
+    "kind": "模组简介简译",
+    "original": "Between 1867 and 1896, the German pioneer of human aviation Otto Lilienthal developed heavier-than-air flight. He was the first person to make well-documented, repeated, successful gliding flights. Lilienthal's work led to him developing the concept of the modern wing, which heavily inspired further development. The American Wright brothers flights in 1903 are recognized as 'the first sustained and controlled heavier-than-air powered flight'."
+  },
+  "curtiss_messenger_pidgeons_tech": {
+    "text": "早期电报线路尚未连通时，路透用信鸽在布鲁塞尔与亚琛之间传递新闻和股价。普法战争期间，信鸽又为被围的巴黎传送邮件。",
+    "kind": "模组简介简译",
+    "original": "The pigeon post was rare until the 1820s. In 1860, Paul Reuter used a fleet of over 45 pigeons to deliver news and stock prices between Brussels and Aachen, the terminus of early telegraph lines. During the Franco-Prussian War pigeons were used to carry mail between defeated Paris and the French unoccupied territory. In December 1870, it took ten hours for a pigeon carrying microfilms to fly from Perpignan to Brussels."
+  },
+  "curtiss_modern_aviation_tech": {
+    "text": "高辛烷值航空汽油提高了活塞式航空发动机的性能，使飞机飞得更快、更高、更远。炼油技术的进步也为喷气动力铺平了道路。",
+    "kind": "模组简介简译",
+    "original": "Refined aviation fuel marked a leap in petroleum chemistry tailored to the demands of high-performance aircraft. Advanced refining methods such as catalytic cracking and alkylation, combined with tetraethyl lead anti-knock additives, yielded high-octane aviation gasoline that let piston aero-engines run at far higher compression and supercharged boost. The resulting power gains transformed fighters and long-range bombers, extending their speed, altitude, and range. These same refining breakthroughs laid the groundwork for the jet propulsion."
+  },
+  "curtiss_montgolfier_balloon_tech": {
+    "text": "蒙哥菲耶兄弟发明的热气球很快轰动欧洲。1794年弗勒吕斯战役中，法军使用系留氢气球观察奥军动向。",
+    "kind": "模组简介简译",
+    "original": "Montgolfière is the name of the first hot air balloon, named after French inventors Joseph Michel and Jacques Etienne Montgolfier. Word of the 'aerostatic machines' quickly spread throughout Europe. The first military use of aircraft took place during the French Revolutionary Wars, when the French used a tethered hydrogen balloon to observe the movements of the Austrian army during the Battle of Fleurus (1794)."
+  },
+  "curtiss_reconnaissance_balloon_tech": {
+    "text": "美国南北战争和普法战争期间，观察员乘系留气球升空，俯瞰敌军阵线并向地面部队报告情况。",
+    "kind": "模组简介简译",
+    "original": "A reconnaissance balloon is a balloon filled with a gas mixture that is equipped with military reconnaissance technology. The balloon was used as an observation post during the American Civil War and the Franco-German War. The manned captive balloons were let into the air on a rope in order to observe the enemy lines and pass the situation on to the own teams below."
+  },
+  "curtiss_seaplanes_tech": {
+    "text": "1910年，法国人亨利·法布尔驾驶浮筒式动力水上飞机成功起降。两年后，摩纳哥举办水上飞机竞赛，法国海军也订购了首架浮筒飞机。",
+    "kind": "模组简介简译",
+    "original": "On 28 March 1910, Frenchman Henri Fabre flew the first successful powered seaplane, the Gnome Omega-powered hydravion, a trimaran floatplane. Fabre's first successful take off and landing by a powered seaplane inspired other aviators. The first hydro-aeroplane competition was held in Monaco in March 1912, featuring aircraft using floats from Fabre, Curtiss, Tellier and Farman. The French Navy ordered its first floatplane in the same year."
+  },
+  "cyber_warfare": {
+    "text": "网络战通过数字手段干扰国家或组织的活动，使信息系统的保密性、完整性或可用性受到威胁。",
+    "kind": "模组简介简译",
+    "original": "Cyber warfare involves the use of digital attacks to disrupt the activities of a state or organization. This can include hacking, data breaches, and other forms of cyber attacks aimed at compromising the integrity, confidentiality, or availability of information systems."
+  },
+  "data_processing": {
+    "text": "霍列瑞斯的穿孔卡制表机大幅缩短了美国1890年人口普查的资料处理时间。从穿孔卡到磁带和固态存储，数据处理逐渐成为订票和金融交易等行业的基础。",
+    "kind": "模组简介简译",
+    "original": "Herman Hollerith's punch-card tabulating machine saved the 1890 U.S. Census from drowning in data: what had taken eight years to process by hand now took just one. His company would eventually become IBM, and the principle endured: organize, sort, and transform vast quantities of information faster than any human clerk. The transition from punch cards to magnetic tape to solid-state databases accelerated processing speeds by orders of magnitude, enabling everything from airline reservation systems to real-time financial trading. In the information age, the ability to process data quickly became as strategically vital as the ability to produce steel."
+  },
+  "decolonization": {
+    "text": "殖民地摆脱宗主国的统治，建立拥有主权的独立国家，帝国的殖民统治由此走向终结。",
+    "kind": "模组简介简译",
+    "original": "The process of decolonization refers to the historical and political movement in which colonies gained independence from colonial powers, leading to the establishment of sovereign nations and the end of imperial rule."
+  },
+  "defense_in_depth": {
+    "text": "通过沿纵深设置多道防线，将有机会迟滞并分散敌人的兵力，甚至反包围入侵的敌军。",
+    "kind": "原版简介"
+  },
+  "democracy": {
+    "text": "民主的核心思想是，一个国家的人民可以通过投票或其他方式选择如何管理国家。",
+    "kind": "原版简介"
+  },
+  "destroyer": {
+    "text": "在现代海军中，配备鱼雷和小型火炮的轻型舰艇与主力舰同样重要。",
+    "kind": "原版简介"
+  },
+  "dialectics": {
+    "text": "将哲学概念应用于物质生活可能会产生新的观念，甚至可能产生新的政治思想。",
+    "kind": "原版简介"
+  },
+  "digital_governance": {
+    "text": "数字治理以数据分析和网络平台改进决策、公共服务与公民参与，使政府更透明，也更能及时回应民众的需求。",
+    "kind": "模组简介简译",
+    "original": "Digital governance refers to the use of digital technologies and data-driven approaches to enhance the efficiency, transparency, and accountability of government operations. It encompasses the implementation of e-government initiatives, data analytics, and digital platforms to improve public service delivery, citizen engagement, and policymaking processes. Digital governance aims to create a more responsive and inclusive government that leverages technology to address societal challenges and improve the quality of life for citizens."
+  },
+  "digital_infrastructure": {
+    "text": "20世纪末，数据在各行各业愈发重要。负责采集、存储、处理和传播数据的实体设备与数字系统逐渐成为经济基础设施。",
+    "kind": "模组简介简译",
+    "original": "Digital Infrastructure became a relevant part of modern economies during the late 20th century, with the rise of digital technologies and the increasing importance of data in various sectors. They encompass the physical and virtual systems that support the collection, storage, processing, and dissemination of data, enabling efficient and secure data management and analysis."
+  },
+  "direct_reduced_iron": {
+    "text": "海绵铁也称直接还原铁，利用天然气或煤从铁矿石中取得适合炼钢的高纯度铁，有助于提高效率和减少污染。",
+    "kind": "模组简介简译",
+    "original": "Sponge Iron, or formally Direct Reduced Iron (DRI), is a method of extracting iron from iron ore using natural gas or coal, resulting in high-purity iron suitable for steelmaking with more productivity and less pollution."
+  },
+  "directed_energy_weapons": {
+    "text": "定向能武器利用激光或微波等集中的能量作用于目标，受到重视的原因之一是其潜在的精确性。",
+    "kind": "模组简介简译",
+    "original": "Directed energy weapons (DEWs) use focused energy, such as lasers or microwaves, to damage or destroy targets. These weapons offer the potential for precise targeting and minimal collateral damage, making them an attractive option for modern military operations."
+  },
+  "distillation": {
+    "text": "蒸馏是一种利用沸点不同来分离液体成分的技艺，其进一步的应用也都基于这一原理。",
+    "kind": "原版简介"
+  },
+  "dough_rollers": {
+    "text": "为了生产快速增长的人口所需要的食物，传统的面包师已经不够了。",
+    "kind": "原版简介"
+  },
+  "dreadnought_tech": {
+    "text": "通过给战舰配备单一类型的大口径火炮以及蒸汽引擎，可在舰船的对抗中压倒所有其他类型的船只。",
+    "kind": "原版简介"
+  },
+  "drydocks": {
+    "text": "创设围堰地区，让船能够停靠在干燥土地上，可以更轻易更彻底地维护货船和战舰。",
+    "kind": "原版简介"
+  },
+  "dubois_genetics_tech": {
+    "text": "1900年，孟德尔的研究被重新发现，遗传学随即迅速发展。果蝇等生物的实验和群体遗传学的统计理论，把遗传机制带入了进化研究。",
+    "kind": "模组简介简译",
+    "original": "Modern genetics began with the work of the Augustinian friar Gregor Johann Mendel. The 1900 rediscovery of Mendel's work led to rapid advances in genetics. By 1915 the basic principles of Mendelian genetics had been studied in a wide variety of organisms , most notably the fruit fly Drosophila melanogaster. Alongside experimental work, mathematicians developed the statistical framework of population genetics, bringing genetic explanations into the study of evolution."
+  },
+  "dubois_nature_protection_tech": {
+    "text": "自然保护最初着眼于森林，后来扩展到濒危物种和整片自然区域。瑞士阿尔卑斯山重新引入北山羊就是其中一例。",
+    "kind": "模组简介简译",
+    "original": "Nature Protection started with the need to protect forests. Later, endangered animal species and entire areas of land were also protected. In the 19th and 20th centuries, there were various successful nature conservation projects, such as the reintroduction of the Alpine ibex in the Swiss Alps."
+  },
+  "dubois_theory_of_evolution_tech": {
+    "text": "达尔文提出，在生存竞争中，有利的变异更可能保留下来。自然选择由此解释了不同物种如何从共同祖先演化而来，也动摇了人类独居特殊地位的观念。",
+    "kind": "模组简介简译",
+    "original": "The crucial break from the concept of constant typological types in biology came with the theory of evolution through natural selection. Darwin noted that population growth would lead to a 'struggle for existence' in which favourable variations prevailed as others perished. This could explain the diversity of plants and animals from a common ancestry. Some were disturbed by this since it implied that humans did not have a special place in the universe."
+  },
+  "dynamite": {
+    "text": "通过向硝化甘油中添加稳定剂，可获得一种稳定且安全的炸药。",
+    "kind": "原版简介"
+  },
+  "e_commerce": {
+    "text": "电子商务借助数字支付和物流网络，让企业与消费者在线买卖商品和服务。商家得以面向世界，顾客足不出户就能购物。",
+    "kind": "模组简介简译",
+    "original": "E-commerce refers to the buying and selling of goods and services over the internet. It has transformed the retail landscape, enabling businesses to reach a global audience and consumers to shop from the comfort of their homes. E-commerce encompasses various models, including B2C, B2B, and C2C transactions, and relies on digital payment systems and logistics networks to facilitate seamless transactions."
+  },
+  "e_government": {
+    "text": "电子政务把公共服务和行政手续搬到线上，方便政府部门与民众沟通，也让办事过程更加透明。",
+    "kind": "模组简介简译",
+    "original": "E-government refers to the use of digital technologies and online platforms to enhance the delivery of government services, improve citizen engagement, and streamline administrative processes. It enables efficient communication between government agencies and citizens, promoting transparency, accessibility, and convenience in public administration."
+  },
+  "egalitarianism": {
+    "text": "平等主义是关于人与人平等的学说，其追求政治、经济、以及社会地位上的平等。",
+    "kind": "原版简介"
+  },
+  "elastomers": {
+    "text": "从氯丁橡胶到硅橡胶，合成弹性体能被拉长后恢复原形。发动机密封件、鞋底和轮胎都离不开这些材料，工业对天然橡胶的依赖也随之降低。",
+    "kind": "模组简介简译",
+    "original": "The development of synthetic elastomers during the early 20th century freed industry from dependence on natural rubber. These remarkable polymers,ranging from neoprene to silicone,can be stretched to many times their original length and still snap back to shape. By the mid-century, elastomers had become indispensable in countless applications: sealing components in engines, cushioning impacts in footwear, and providing the grip that keeps vehicles safely on the road. Modern elastomer chemistry continues to produce ever more specialized materials for extreme temperatures, chemical resistance, and durability."
+  },
+  "electric_arc_process": {
+    "text": "通过使电弧穿过金属，可高效且快速地完成金属熔炼。",
+    "kind": "原版简介"
+  },
+  "electric_railway": {
+    "text": "通过使用电力而非蒸汽作为火车的动力源，将可获得一种更为稳定可靠的铁路系统。",
+    "kind": "原版简介"
+  },
+  "electric_telegraph": {
+    "text": "通过编码将信息转化为简单的电脉冲，使其在遥远的距离上快速传输。军官们可以坐在闷热的办公室中，瞬间向远在地球另一端的军队发出命令。简直就是神迹啊！",
+    "kind": "原版简介"
+  },
+  "electric_vehicles": {
+    "text": "电动汽车使用电池和电动机提供动力，有助于减少对化石燃料的依赖和温室气体排放。",
+    "kind": "模组简介简译",
+    "original": "Electric vehicles (EVs) are automobiles powered by electric motors and batteries, offering a cleaner and more sustainable alternative to traditional internal combustion engine vehicles. They contribute to reduced greenhouse gas emissions and lower dependence on fossil fuels."
+  },
+  "electrical_capacitors": {
+    "text": "电容器可以提高电力的利用能力而无需直连发电机。",
+    "kind": "原版简介"
+  },
+  "electrical_generation": {
+    "text": "雷电之力的本质并非不可掌握，这股力量可用来驱动各种不同类型的机器。",
+    "kind": "原版简介"
+  },
+  "electronic_countermeasures": {
+    "text": "电子对抗旨在降低敌方雷达和其他探测系统的效能，使己方装备更难被发现。",
+    "kind": "模组简介简译",
+    "original": "Electronic countermeasures (ECM) are techniques used to prevent or reduce the effectiveness of enemy radar and other detection systems. This can include jamming signals, deceiving radar systems, and using stealth technology to avoid detection."
+  },
+  "electronic_payment_systems": {
+    "text": "磁条卡、电子授权终端、自动取款机和计算机清算网络使无现金支付成为日常。统一的技术标准把各国商家与金融机构连在一起。",
+    "kind": "模组简介简译",
+    "original": "Magnetic-stripe cards, electronic authorization terminals, automated teller machines, and computerized clearing networks transformed everyday payments. Consumers and businesses could access bank credit and transfer funds without cash, while international card networks connected millions of merchants and financial institutions through common technical standards."
+  },
+  "electronic_warfare": {
+    "text": "电子支援、电子对抗和反对抗等措施交织在一起，形成现代电子战。雷达、通信和导航系统的可靠性由此关系到战场态势感知与部队安全。",
+    "kind": "模组简介简译",
+    "original": "Electronic warfare actually becomes complicated when multiple countermeasures are employed simultaneously, defining new military systems for Electronic countermeasures (ECM), Electronic support measures (ESM), and Electronic attack (EA), and even Electronic counter-countermeasures (ECCM). These techniques are used to disrupt, deceive, or neutralize enemy electronic systems, including radar, communications, and navigation systems. Electronic warfare plays a crucial role in modern military operations by enhancing situational awareness, protecting friendly forces, and degrading the enemy's capabilities."
+  },
+  "elevator": {
+    "text": "借助一套由配重物和滑轮组成的复杂系统，可以随意将人和物体提升到所需的高度。",
+    "kind": "原版简介"
+  },
+  "elgar_classicism_tech": {
+    "text": "古典主义以古希腊和古罗马的艺术与文学为典范，讲求简洁的形式、匀称的比例、清晰的结构、克制的情感和理性的表达。",
+    "kind": "模组简介简译",
+    "original": "Classicism, in the arts, refers generally to a high regard for a classical period, classical antiquity in the Western tradition, as setting standards for taste which the classicists seek to emulate. In its purest form, classicism is an aesthetic attitude dependent on principles based in the culture, art and literature of ancient Greece and Rome, with the emphasis on form, simplicity, proportion, clarity of structure, perfection, restrained emotion, as well as explicit appeal to the intellect."
+  },
+  "elgar_irrationalism_tech": {
+    "text": "非理性主义重视无意识、情感、直觉和本能，认为仅凭理性难以充分理解人的经验。",
+    "kind": "模组简介简译",
+    "original": "Irrationalism is a philosophical movement that emphasizes the role of the irrational, the unconscious, and the emotional in human experience. It challenges the dominance of reason and rationality in understanding reality, advocating for a more holistic approach that includes intuition, instinct, and subjective experience."
+  },
+  "elgar_mass_culture_tech": {
+    "text": "斯宾格勒在《西方的没落》中将大众对旧传统的敌意、工资争端和挤满观众的体育场，视为旧文化落幕和人类生活步入新阶段的征兆。",
+    "kind": "模组简介简译",
+    "original": "The mass' uncomprehending hostility to all the traditions representative of the Culture, the keen and cold intelligence that confounds the wisdom of the peasant, the new found naturalism that in relation to all matters of sex and society goes back far to quite primitive instincts and conditions, the reappearance of the panem et circenses in the form of wage disputes and sports stadia - all these things betoken the definite closing down of the Culture and the opening of quite a new phase of human existence.' - Oswald Spengler, Decline of the West"
+  },
+  "elgar_modern_art_tech": {
+    "text": "19世纪末到20世纪中叶，现代艺术家不断尝试新的材料、抽象形式和表现手法，挑战传统规范，探索观看世界的新方式。",
+    "kind": "模组简介简译",
+    "original": "Modern art is a broad term that encompasses various artistic movements and styles that emerged from the late 19th century to the mid-20th century. It is characterized by a departure from traditional forms and conventions, embracing experimentation, abstraction, and new materials. Modern artists sought to challenge established norms and explore new ways of seeing and representing the world."
+  },
+  "embedded_control_systems": {
+    "text": "嵌入式控制系统装在更大的机械或电气系统中，实时执行特定任务，广泛应用于汽车、航空航天、消费电子和工业自动化。",
+    "kind": "模组简介简译",
+    "original": "Embedded control systems are specialized computing systems designed to perform dedicated functions within larger mechanical or electrical systems, often with real-time constraints. They are widely used in various applications, including automotive, aerospace, consumer electronics, and industrial automation."
+  },
+  "empiricism": {
+    "text": "一种认识论哲学，知识要从经验观察的证据中获取，信息要从经验中收集，而不来自文化规范或宗教信仰。",
+    "kind": "原版简介"
+  },
+  "enclosure": {
+    "text": "将自给自足的土地合并为封闭的私人田地，造就更有组织的农业，并使可耕地能用于种植经济作物而非食物。",
+    "kind": "原版简介"
+  },
+  "enhanced_cracking_distillation": {
+    "text": "催化裂化与精细分馏相结合，使炼油厂能以更低温度分解重质成分，生产高辛烷值燃料和塑料工业所需的化工原料。",
+    "kind": "模组简介简译",
+    "original": "Pushing petrochemical engineering to its limits, this process combines chemical catalysts, such as zeolites, with advanced fractional distillation to squeeze every drop of utility from crude oil. By employing catalytic cracking, refineries can break down heavy molecules at lower temperatures and higher efficiencies than older thermal methods, resulting in high-octane fuels and essential chemical feedstocks for the plastics industry."
+  },
+  "enlistment_offices": {
+    "text": "为招收新兵而建造的办公室对增强国家军事力量有很大帮助。",
+    "kind": "原版简介"
+  },
+  "euv_photolithography": {
+    "text": "极紫外光刻利用波长约13.5纳米的光在硅片上刻出更精细的图案，推动了芯片小型化和复杂度的提高。",
+    "kind": "模组简介简译",
+    "original": "EUV (Extreme Ultraviolet) photolithography is a cutting-edge technology used in semiconductor manufacturing to create smaller and more complex microchips. By utilizing extremely short wavelengths of light (around 13.5 nanometers), EUV photolithography enables the production of intricate patterns on silicon wafers with higher precision and resolution compared to traditional photolithography methods. This advancement has been instrumental in driving the miniaturization of electronic devices based on Moore's Law."
+  },
+  "exoskeleton_warfare": {
+    "text": "外骨骼是一种可穿戴的机械辅助装置，能帮助士兵负重、保持行动能力，并减轻长时间作业造成的疲劳和伤害。",
+    "kind": "模组简介简译",
+    "original": "Exoskeletons are wearable robotic systems that enhance the physical capabilities of soldiers, providing increased strength, endurance, and protection. These systems can be powered or unpowered and are designed to assist with tasks such as carrying heavy loads, improving mobility, and reducing fatigue during extended operations. Exoskeletons have the potential to revolutionize infantry combat by augmenting human performance and reducing the risk of injury."
+  },
+  "fast_food": {
+    "text": "香料、甜味剂、乳化剂和防腐剂让食品厂能把谷物、糖和油脂制成口味统一、耐储存的饮料、零食和即食餐。电视晚餐与连锁快餐让这类饮食风靡世界。",
+    "kind": "模组简介简译",
+    "original": "Food factories moved from preserving food to engineering it. Flavourings, sweeteners, emulsifiers and preservatives let manufacturers turn cheap grain, sugar and fat into soft drinks, snacks and ready meals with a long shelf life and the same taste in every package. Swanson's TV dinner of 1953 and the standardised menus of the fast food chains made this industrial diet a global habit."
+  },
+  "fast_modular_furniture": {
+    "text": "合成树脂把木屑和刨花黏合成轻便廉价的板材。宜家推广的平板包装与自行组装设计，让普通家庭也能负担款式多样的现代家具。",
+    "kind": "模组简介简译",
+    "original": "Particleboard and fibreboard, bonded with synthetic resin from wood chips and sawdust, make furniture cheap, light and quick to assemble. Flat-pack designs sold for home assembly, pioneered by IKEA, bring modern and customizable furniture within reach of ordinary households."
+  },
+  "feminism": {
+    "text": "女权主义是一种关于推进妇女社会、经济和政治平等的意识形态。女权主义者认为，女性应该在拥有财产、工作和参与政治上拥有与男性相同的法定权利。",
+    "kind": "原版简介"
+  },
+  "field_works": {
+    "text": "野战工事改变了战场的地形，从而为士兵提供更好的保护。",
+    "kind": "原版简介"
+  },
+  "film": {
+    "text": "通过快速连续拍摄大量的照片，便可将实时的运动捕集下来。之后便可进行处理和播放。",
+    "kind": "原版简介"
+  },
+  "flamethrowers": {
+    "text": "把堑壕中的士兵赶出防御阵地的一个好办法就是在他们身下点火。",
+    "kind": "原版简介"
+  },
+  "flash_freezing": {
+    "text": "通过将食物置于超低温下，使其快速被冷冻起来，食物可以保存更长的时间。",
+    "kind": "原版简介"
+  },
+  "floating_harbor": {
+    "text": "通过让码头跟随潮汐水位而上下浮动，船舶得以更快地停泊并装卸货物，而不用考虑码头与航道水位之间的相对高度变化。",
+    "kind": "原版简介"
+  },
+  "food_biotechnology": {
+    "text": "20世纪70年代起，单细胞蛋白、真菌蛋白、酶法糖浆和新型甜味剂陆续进入食品工业，部分传统畜牧和制糖产品开始有了工业替代品。",
+    "kind": "模组简介简译",
+    "original": "In the 1970s food scientists turned to the fermenter. Microbes grown on starch, sugar or even methanol could yield protein far faster than any herd: Britain's ICI built its Pruteen plant for single-cell protein, and Rank Hovis McDougall grew a filamentous fungus into mycoprotein, sold as Quorn from 1985. Industrial enzymes turned maize starch into cheap high-fructose syrup, and aspartame, approved in the early 1980s, sweetened soft drinks without [GetGoods('sugar').GetName]. Such foods never displaced fields and pastures, but they turned a small share of the world's [GetGoods('meat').GetName] and sugar into products of the chemical industry."
+  },
+  "fourth_nuclear_reactor": {
+    "text": "2001年，多国成立第四代核能系统国际论坛，选出六类先进反应堆方案，追求更高的工作温度、更充分的燃料利用和更可靠的安全性。俄罗斯和中国率先将其中部分技术用于发电。",
+    "kind": "模组简介简译",
+    "original": "In 2001 a group of nations founded the Generation IV International Forum to choose the reactors that would follow the light water fleet. Its six designs, cooled by sodium, lead, helium, molten salt or supercritical water, run hotter than any earlier plant, burn much of their own waste in closed fuel cycles and shut down safely without operators or outside power. Russia's BN-800 and China's pebble-bed reactor at Shidao Bay were among the first of their kind to feed a grid, opening the last chapter of fission before fusion."
+  },
+  "fractional_distillation": {
+    "text": "多次进行蒸发和冷凝可以将液体分离为纯净的组分。这一工艺的应用前景极为广阔。",
+    "kind": "原版简介"
+  },
+  "freight_village": {
+    "text": "物流园区也称内陆港，负责公路、铁路等不同运输方式之间的货物转运，将内陆地区与海港和机场连接起来。",
+    "kind": "模组简介简译",
+    "original": "A Freight Villages, also known as a dry port or interport, are specialized logistics hub that streamlines the transfer of goods between different modes of transport, such as rail and road. By connecting inland areas with seaports or airports, freight villages play a vital role in optimizing supply chains and boosting the efficiency of freight transport."
+  },
+  "fuel_cell_tech": {
+    "text": "只要持续供应燃料和氧化剂，燃料电池就能持续发电。格罗夫于1839年发明了这项技术，太空竞赛期间它又为双子座和阿波罗飞船提供电力。",
+    "kind": "模组简介简译",
+    "original": "Unlike batteries that store energy, fuel cells generate electricity continuously as long as they are supplied with fuel, typically hydrogen, and an oxidizer. Originally invented by William Grove in 1839, the technology was largely ignored until the Space Race, when NASA used it to power the Gemini and Apollo capsules. Today, fuel cells are used in clean energy applications."
+  },
+  "funded_research_projects": {
+    "text": "获得经费支持的研究项目把高校、政府机构和私营组织联系起来，使它们能共同开展较大规模的科学、技术和社会研究。",
+    "kind": "模组简介简译",
+    "original": "Funded research projects are initiatives supported by financial resources to conduct scientific investigations, technological advancements, or social studies. These projects often involve collaboration between academic institutions, government agencies, and private organizations to address complex challenges and drive innovation in a greater scale of efficiency."
+  },
+  "gantry_cranes": {
+    "text": "龙门吊大到跨度超过船只的宽度，在建筑工程和交通运输中很实用。这赋予了龙门吊结实耐用的特性，能举起船只所能运载的最重的货物。",
+    "kind": "原版简介"
+  },
+  "gas_liquefaction": {
+    "text": "天然气液化后，体积缩小至原来的约六百分之一，可装入专用船舶远洋运输。没有本地气源和跨境管道的国家也能从世界各地进口天然气。",
+    "kind": "模组简介简译",
+    "original": "Natural gas is inconveniently diffuse: it occupies roughly 600 times the volume of its liquid form, making ocean transport by pipeline impractical. The solution is to chill it to -162°C, condensing it into Liquefied Natural Gas that can be loaded onto specialized tankers. The first commercial LNG shipment sailed from Algeria to Britain aboard the converted carrier 'Methane Pioneer' in 1959. LNG technology effectively decoupled gas markets from pipeline geography, allowing countries without domestic reserves to import energy from the other side of the world."
+  },
+  "gas_turbine": {
+    "text": "燃气轮机用高温燃气驱动涡轮。在电厂里，它与蒸汽轮机组成联合循环，继续利用排气余热；在航空领域，它推动了喷气发动机的发展。",
+    "kind": "模组简介简译",
+    "original": "The gas turbine compresses air, mixes it with fuel, ignites the mixture, and uses the resulting blast of hot gas to spin a turbine at tremendous speed with remarkable efficiency. On the ground, gas turbines are used for power generation, where combined-cycle plants pair them with steam turbines to extract energy twice from the same fuel. On air, gas turbines had been used by Hans von Ohain to built the first flight-worthy jet engine."
+  },
+  "general_staff": {
+    "text": "让一批军官作为高级司令部和部队间的渠道，就能造就更大的通讯能力和效率。",
+    "kind": "原版简介"
+  },
+  "genetic_disease_screening": {
+    "text": "20世纪60年代，格思里试验使人们能在新生儿出现症状前筛查苯丙酮尿症。早期发现和干预改善了患者的生活质量，也减少了后续治疗开支。",
+    "kind": "模组简介简译",
+    "original": "Presymptomatic neonatal diagnosis. Introduced in the 1960s with the revolutionary Guthrie test for phenylketonuria (PKU), it shifted the medical focus from treatment to early prevention, which greatly improved the quality of life for countless individuals and reduced the cost of healthcare by avoiding expensive treatments."
+  },
+  "genetic_engineering": {
+    "text": "1973年，博耶与科恩的重组DNA研究开启了基因工程时代。从医用胰岛素到抗病作物，这项技术展现出广泛用途，也引发了人类是否应改变生命的伦理讨论。",
+    "kind": "模组简介简译",
+    "original": "In 1973, biochemists Herbert Boyer and Stanley Cohen achieved what was once thought impossible: splicing genes from one organism into another to create recombinant DNA. This breakthrough launched the era of genetic engineering, enabling scientists to modify living organisms at the molecular level. From insulin-producing bacteria to disease-resistant crops, genetic engineering promised revolutionary applications in medicine, agriculture, and industry, though it also sparked profound ethical debates about humanity's power to reshape life itself."
+  },
+  "genomic_sequencing": {
+    "text": "DNA测序技术诞生于20世纪70年代，人类基因组计划在2003年宣布完成。基因组序列帮助人们研究遗传、演化和疾病，也为个体化医疗提供依据。",
+    "kind": "模组简介简译",
+    "original": "Despite the fact that the first DNA sequencing methods were developed in the 1970s, a full human genome sequencing was not completed until 2003, thanks to the Human Genome Project. Genomic sequencing is the process of determining the complete DNA sequence of an organism's genome, providing valuable insights into genetics, evolution, and disease. Today genomic sequencing is widely used in research, medicine, and personalized healthcare."
+  },
+  "geothermal_energy": {
+    "text": "1904年，意大利拉尔代雷洛的地热蒸汽点亮了五盏灯。地热发电可全天候提供稳定电力，难点在于找到合适的地质条件并钻到足够深处。",
+    "kind": "模组简介简译",
+    "original": "'The Earth's interior is a furnace.'\\n\\n just a few kilometers down, rock temperatures can exceed 200°C, heated by the slow decay of radioactive elements and residual primordial heat. In 1904, Prince Piero Ginori Conti lit five light bulbs in Larderello, Italy, using steam drawn from volcanic vents, marking the birth of geothermal power. Unlike solar or wind, geothermal energy runs around the clock regardless of weather, offering a tantalizingly steady baseload. The challenge lies in drilling deep enough and finding the right geology."
+  },
+  "global_music": {
+    "text": "留声机、广播和音乐电视让各种音乐跨越国界。巴西波萨诺瓦和美国爵士乐相互交融，西非节奏进入电子舞曲，嘻哈也成为各地青年的共同语言。",
+    "kind": "模组简介简译",
+    "original": "Music has always traveled, but the twentieth century gave it wings. The phonograph, radio, and eventually MTV carried every genre to the entire planet. The result is not homogeneity but a restless creative fusion of sounds. Brazilian bossa nova blending with American jazz, West African rhythms pulsing through electronic dance music, and hip-hop becoming the lingua franca of youth culture worldwide."
+  },
+  "global_stock_market": {
+    "text": "阿姆斯特丹证券交易所于1602年为荷兰东印度公司股票交易开创了先例。电报、电话与电子交易系统最终把各时区的市场连接起来，全球资金昼夜流动。",
+    "kind": "模组简介简译",
+    "original": "The Amsterdam Stock Exchange, founded in 1602 to trade shares of the Dutch East India Company, established the template but it took centuries of technological innovation to create a truly global market. Telegraph cables, telephone networks, and finally electronic trading systems progressively linked the bourses of London, Paris, New York, Tokyo, and Hong Kong into a single, interconnected financial ecosystem. The 24-hour global market never sleeps, routing trillions of dollars across time zones at the speed of light and making capital allocation, for better or worse, a planetary affair.\\n\\n'When Wall Street sneezes, Shanghai catches a cold.'"
+  },
+  "globalization": {
+    "text": "集装箱运输、喷气客机、电信和贸易自由化加深了全球分工。一部手机可能汇集多国的设计、原料、软件与组装劳动。全球化既促进减贫和交流，也带来了产业外移、文化趋同和环境压力。",
+    "kind": "模组简介简译",
+    "original": "Globalization is not new: the Pax Romana connected the entire Mediterranean Sea, the Silk Road connected Eurasia for more than one millennia, but its modern incarnation, driven by container shipping, jet aircraft, telecommunications, and trade liberalization, has compressed the world to an extent that would stagger any nineteenth-century merchant.\\n\\nA smartphone assembled in China contains chips designed in US, rare earths mined in Congo, and software written in India. The benefits are immense: billions lifted from poverty, unprecedented cultural exchange, and a global division of labor that maximizes efficiency. The costs, like deindustrialization, cultural homogenization, and ecological strain, ensure that globalization remained the most consequential and contested force of 90s and 2000s."
+  },
+  "government_broadcasting": {
+    "text": "20世纪五六十年代，电视逐渐取代广播成为主要信息来源。许多政府开设电视台播放新闻和娱乐节目，传播本国文化，也借此影响公众。",
+    "kind": "模组简介简译",
+    "original": "As the Television replace the Radio as main source of information, many governments during the 1950s and 1960s began to build their own television stations to broadcast news and entertainment to the public. Their aims were to spread a national culture and values, but often also to keep the population under control. First example of national TV is the BBC, founded in 1922."
+  },
+  "green_hydrogen_steelmaking": {
+    "text": "用可再生电力制得的氢还原铁矿石，再用电炉熔炼海绵铁。只要电网能提供充足的清洁电力，这条路线就能大幅削减钢铁工业的碳排放。",
+    "kind": "模组简介简译",
+    "original": "Hydrogen produced by electrolysis with renewable power replaces coal and natural gas as the reducing agent for iron ore. The resulting sponge iron is melted in electric furnaces, cutting most of the carbon emissions of steelmaking, as long as the grid can supply abundant clean electricity."
+  },
+  "green_revolution": {
+    "text": "面对粮荒威胁，博洛格等科学家推动高产谷物、大规模灌溉以及化肥和农药的普及。20世纪五六十年代，墨西哥和印度等国的农业由此发生巨变。",
+    "kind": "模组简介简译",
+    "original": "Facing the threat of global famine in the mid-20th century, scientists like Norman Borlaug spearheaded a radical transformation of agriculture. The Green Revolution relies on high-yielding varieties of cereal grains, massive irrigation infrastructure, and the heavy use of synthetic fertilizers and pesticides. The Green Revolution took place during the 1950s and 1960s in undeveloped countries such as India and Mexico."
+  },
+  "guided_missiles": {
+    "text": "制导导弹结合推进和制导系统，提高了打击特定目标的准确性。",
+    "kind": "模组简介简译",
+    "original": "Guided missiles are precision-guided weapons designed to strike specific targets with high accuracy, utilizing advanced guidance systems and propulsion technologies."
+  },
+  "gunsmithing": {
+    "text": "枪械制造业可以创造爆炸力驱动的武器，使体格力量的差异变得较不重要。",
+    "kind": "原版简介"
+  },
+  "handcranked_machine_gun": {
+    "text": "通过用一根机械转柄转动枪管，可以比通常火器快得多的速度发射子弹。",
+    "kind": "原版简介"
+  },
+  "hdpe": {
+    "text": "1953年，齐格勒团队找到使乙烯在低压下形成紧密长链的方法。高密度聚乙烯坚硬、耐冲击又耐化学腐蚀，从牛奶壶到工业管道都能使用。",
+    "kind": "模组简介简译",
+    "original": "In 1953, Karl Ziegler and his team at the Max Planck Institute discovered that certain metal catalysts could coax ethylene molecules into forming long, tightly packed polymer chains at low pressures , a feat previously thought impossible. The result was High-Density Polyethylene, a plastic far stronger and more rigid than its soft, branchy cousin. HDPE's remarkable resistance to chemicals and impact made it ideal for everything from milk jugs to industrial piping. Ziegler shared the 1963 Nobel Prize in Chemistry for this work."
+  },
+  "heavy_machinery": {
+    "text": "重型机械承担开挖、吊装和搬运等需要巨大力量与精确控制的工作，改变了建筑、采矿和农业的生产效率与劳动安全。",
+    "kind": "模组简介简译",
+    "original": "Heavy machinery refers to large, powerful machines used in various industries, including construction, mining, and agriculture. These machines are designed to perform tasks that require significant strength and precision, such as digging, lifting, and transporting heavy materials. The use of heavy machinery has revolutionized many industries by increasing efficiency, reducing labor costs, and improving safety."
+  },
+  "helicopters": {
+    "text": "直升机能垂直起降，在空间有限的场地活动，承担运输、侦察和战斗支援等任务。",
+    "kind": "模组简介简译",
+    "original": "Helicopters are versatile aircraft capable of vertical takeoff and landing, enabling them to operate in confined spaces and perform a wide range of missions, including transport, reconnaissance, and combat support."
+  },
+  "high_definition_television": {
+    "text": "液晶显示器用薄薄的液晶面板调节背光，轻巧、节能且能提供高清图像。进入21世纪后，电视和电脑显示器逐渐淘汰了笨重的显像管。",
+    "kind": "模组简介简译",
+    "original": "Liquid Crystal Displays replace the bulky cathode tube with a thin panel of liquid crystals that filter a backlight. Flat, light and power-efficient, they made high definition affordable and, during the 2000s, pushed the cathode tube out of televisions and computer monitors."
+  },
+  "high_performance_apparel": {
+    "text": "高性能作战服采用先进材料和工艺，兼顾耐久性、舒适度和防护能力，帮助士兵适应不同环境。",
+    "kind": "模组简介简译",
+    "original": "High-performance war apparel is specialized clothing designed to enhance the capabilities and safety of military personnel in various environments. It incorporates advanced materials and technologies for durability, comfort, and protection."
+  },
+  "high_pressure_grinding_rolls": {
+    "text": "高压辊磨机通过挤压矿石完成破碎和研磨，比传统粉碎工艺更高效。",
+    "kind": "模组简介简译",
+    "original": "High Pressure Grinding Rolls (HPGR) are a type of equipment used in the mining and mineral processing industries to crush and grind ore. They operate by applying high pressure to the material, resulting in a more efficient comminution process compared to traditional methods."
+  },
+  "high_voltage_transmission": {
+    "text": "发电厂将电压升高，减少远距离输电的能量损失，接近用电地区后再由变电站降压。这让遥远的电源也能稳定供应城市和工业中心。",
+    "kind": "模组简介简译",
+    "original": "High voltage transmission systems use elevated voltages (typically 110 kV or higher) to transport electrical power over long distances with minimal energy loss. By stepping up voltage at power plants and stepping down at substations near consumption points, these systems enable the efficient distribution of electricity from remote generation sites to urban and industrial centers.\\n\\nBlackouts have never been less likely."
+  },
+  "highway_systems": {
+    "text": "高速公路网为车辆提供连续的快速通道，缩短城乡间的运输时间并改善地区联系。",
+    "kind": "模组简介简译",
+    "original": "Highway systems are extensive networks of roads designed for high-speed vehicular traffic, facilitating efficient transportation and connectivity between urban and rural areas."
+  },
+  "home_delivery_networks": {
+    "text": "计算机库存管理和专用配送车队让商品绕过店面直达顾客。为迅速响应需求，整个网络依赖复杂的路线调度和大量配送人员。",
+    "kind": "模组简介简译",
+    "original": "Home delivery networks bypass the traditional storefront entirely and transform the logistics of consumption by integrating computerized inventory management and fleets of specialized vehicles. This system maximizes convenience but relies heavily on complex algorithmic routing and a vast labor force, since it requires almost a real-time response to consumer demand."
+  },
+  "horizontal_drilling": {
+    "text": "水平钻井让井眼沿油气储层延伸，提高开采量并减少地表占用，常与水力压裂配合使用。",
+    "kind": "模组简介简译",
+    "original": "Horizontal drilling is a technique that involves drilling wells at an angle to access oil and gas reserves more efficiently, allowing for increased production and reduced surface impact. This method, nowadays, is commonly used in conjunction with hydraulic fracturing to enhance resource extraction."
+  },
+  "human_rights": {
+    "text": "接受全民享有普遍、不可剥夺权利的理念，将新观念引入国家的社会和政治领域。",
+    "kind": "原版简介"
+  },
+  "hybrid_vehicles": {
+    "text": "混合动力汽车将内燃机和电动机结合起来，提高燃料利用率、减少排放，也为全面电动化提供了过渡方案。",
+    "kind": "模组简介简译",
+    "original": "Hybrid vehicles combine an internal combustion engine with an electric motor, optimizing fuel efficiency and reducing emissions. They represent a transitional technology towards fully electric vehicles, offering drivers the benefits of both power sources."
+  },
+  "hydraulic_cranes": {
+    "text": "以水压驱动的起重机比早期的固定起重机强大许多。他们的力量和效率可以极大加快货物进出商港的流动。",
+    "kind": "原版简介"
+  },
+  "hydraulic_fracturing": {
+    "text": "水力压裂通过高压流体在地下岩层中形成裂隙，使更多油气得以采出。这项技术改变了能源产业，也引发了环境争议。",
+    "kind": "模组简介简译",
+    "original": "Hydraulic fracturing, or fracking, is a technique used to extract natural gas and oil from underground rock formations by injecting high-pressure fluid to create fractures, allowing for increased resource recovery. This method has revolutionized the energy industry but has raised environmental concerns."
+  },
+  "hydrogen_bomb": {
+    "text": "氢弹利用热核反应释放巨大的能量，其出现改变了战略威慑和国际关系。研究只会获得设计蓝图，仍须由国家研究中心完成相应项目才能投入使用。",
+    "kind": "模组简介简译",
+    "original": "Thermonuclear weapons, also known as hydrogen bombs, represent the pinnacle of nuclear weapon technology. Unlike atomic bombs that rely solely on nuclear fission, thermonuclear weapons utilize a two-stage process that combines both fission and fusion reactions. The initial fission explosion generates the extreme temperatures and pressures necessary to ignite the fusion of hydrogen isotopes, resulting in an immensely powerful blast far exceeding that of traditional atomic bombs. The development of thermonuclear weapons has significantly altered the strategic landscape of global military power, introducing new considerations for deterrence, defense, and international relations.\\n\\nResearching it gives only the design: the thermonuclear weapons programme of our #v National Research Center#! must turn it into a working weapon."
+  },
+  "hydroponic_farming": {
+    "text": "水培让作物直接从营养液获取养分，减少对耕地和土壤质量的依赖。它适合高密度立体种植，甚至能在城市中心和空间站中使用。",
+    "kind": "模组简介简译",
+    "original": "Traditional agriculture is heavily constrained by arable land and soil quality. Hydroponics bypasses these limits by growing plants entirely without soil, using highly controlled water-based nutrient solutions instead. Originally studied by botanists in the 19th century, this method allows for dense, vertical farming and is vital in environments where traditional agriculture is impossible, such as urban centers or even space stations!"
+  },
+  "icbms": {
+    "text": "洲际弹道导弹能够跨越大陆运载核弹头，是现代战略威慑的重要组成部分。",
+    "kind": "模组简介简译",
+    "original": "Intercontinental ballistic missiles (ICBMs) are long-range missiles designed to deliver nuclear warheads to targets across continents. They are a key component of modern strategic deterrence, capable of striking targets with high precision and speed."
+  },
+  "identification_documents": {
+    "text": "为国家公民创建标识证件，更易了解他们的动态。",
+    "kind": "原版简介"
+  },
+  "improved_fertilizer": {
+    "text": "实验不同的化合物，有可能制造出更有效的肥料。",
+    "kind": "原版简介"
+  },
+  "integrated_circuits": {
+    "text": "集成电路把晶体管、电阻和电容等元件放在同一块芯片上。互补金属氧化物半导体工艺使电子设备能以更小的体积和更低的功耗实现更多功能。",
+    "kind": "模组简介简译",
+    "original": "Thanks to CMOS (complementary metal-oxide-semiconductor) technology, integrated circuits (ICs) have become the foundation of modern electronics. ICs are miniaturized electronic circuits that combine multiple components, such as transistors, resistors, and capacitors, onto a single chip. This integration allows for increased functionality, reduced size, and lower power consumption in electronic devices."
+  },
+  "integrated_naval_air_tactics": {
+    "text": "海空协同战术统一协调舰队与海军航空兵的行动，使航空力量能够更有效地支援海上任务。",
+    "kind": "模组简介简译",
+    "original": "Integrated naval air tactics refers to the comprehensive strategy and principles governing the coordination and employment of naval aviation assets in support of maritime operations, enhancing combat effectiveness and mission success."
+  },
+  "intensive_agriculture": {
+    "text": "通过将食物生产整合进入工业供应链，有可能实现更高产量。",
+    "kind": "原版简介"
+  },
+  "interactive_media": {
+    "text": "从1972年的《乓》到20世纪80年代的超文本实验，互动媒体使受众可以选择路线、点击链接、操纵虚拟物体，亲自影响内容的展开。",
+    "kind": "模组简介简译",
+    "original": "Traditional media is a one-way street: the audience watches, reads, or listens. Interactive media shattered that model by giving users agency: choose your path, click a hyperlink, manipulate a virtual object. The concept crystallized with early video games like 'Pong' in 1972 and the hypertext experiments of the 1980s."
+  },
+  "international_exchange_standards": {
+    "text": "国际会计和汇兑体系的建立让国家间的贸易变得更简单、更廉价。",
+    "kind": "原版简介"
+  },
+  "international_organizations": {
+    "text": "各国通过国际组织开展外交与合作。这些机构的运作常受国际局势制约，国际规则也深受大国立场和利益影响。",
+    "kind": "模组简介简译",
+    "original": "Foster global cooperation through the establishment and management of international bodies promoting diplomacy and collaboration. Despite this, international organizations have always demonstrated limitations, such as functioning only in times of relative global peace. International law is nothing more than the rules dictated by the ideology of the major powers to the rest of the world."
+  },
+  "international_relations": {
+    "text": "正式化外交为与其他国家增进友好关系或敌对关系提供了坚实的框架。",
+    "kind": "原版简介"
+  },
+  "international_trade": {
+    "text": "贸易不再局限于你的国家内部，甚至不再局限于你所在的大洲。将贸易遍布全世界的能力已经完全革新了全球经济。",
+    "kind": "原版简介"
+  },
+  "international_travel": {
+    "text": "20世纪50年代以后，乘飞机远行变得更方便、更便宜，国际旅游和跨文化交流随之兴盛。",
+    "kind": "模组简介简译",
+    "original": "After the 50s, air travel became more accessible and affordable, leading to a boom in international tourism and cultural exchange."
+  },
+  "internet": {
+    "text": "互联网按照共同的通信协议将世界各地的计算机和服务器连接起来，改变了人们获取与分享信息的方式。",
+    "kind": "模组简介简译",
+    "original": "The Internet is a global network of interconnected computers and servers that enables the exchange of information and communication through various protocols, revolutionizing how people access and share data."
+  },
+  "investment_banks": {
+    "text": "投资银行主要协助私营企业筹集资金，是满足企业融资需求的卓越金融机构。",
+    "kind": "原版简介"
+  },
+  "iot_driven_manufacturing": {
+    "text": "工厂通过联网设备和传感器实时采集、分析生产数据，减少停机时间，提高产品质量，并根据需求变化调整生产。",
+    "kind": "模组简介简译",
+    "original": "IoT-driven manufacturing refers to the integration of Internet of Things (IoT) technologies into manufacturing processes, enabling real-time monitoring, data collection, and analysis to optimize production efficiency, reduce downtime, and enhance product quality. This approach leverages connected devices, sensors, and data analytics to create smart factories that can adapt to changing demands and improve overall operational performance."
+  },
+  "ironclad_tech": {
+    "text": "用镀铁包覆船只，可使其更坚固，能抵抗燃烧弹。",
+    "kind": "原版简介"
+  },
+  "jazz_blues": {
+    "text": "爵士乐和布鲁斯源于美国黑人的社会与文化经历。充满情感的旋律、即兴演奏与切分节奏，成为新文化和挑战旧规范的象征。",
+    "kind": "模组简介简译",
+    "original": "A musical genre born from the depths of African-American cultural and social experiences, characterized by emotional melodies, improvisation and syncopated rhythm. Symbol of a new cultural era and a growing rebellion against traditional norms."
+  },
+  "jet_aviation": {
+    "text": "喷气发动机向一个方向高速排出空气或燃烧产物，利用反作用力产生朝相反方向的推力。",
+    "kind": "模组简介简译",
+    "original": "Jet engines are a type of engine that uses the principle of action-reaction to generate thrust by expelling a fast-moving jet of fluid, such as air or combustion products, in one direction, causing the engine to move in the opposite direction."
+  },
+  "jeune_ecole": {
+    "text": "部署更多小船而非较少的大船，可以保持其他情况下难以做到的一定程度的机动能力。",
+    "kind": "原版简介"
+  },
+  "joint_stock_companies": {
+    "text": "股份公司是指所有权被划分为多股股份的公司，这些股份由许多投资者不平等地持有，并根据所持股份的大小从公司获得分红。这允许富裕和中产商人进行部分所有权交易和投资。",
+    "kind": "原版简介"
+  },
+  "keynesian_economics": {
+    "text": "大萧条期间，凯恩斯在《就业、利息和货币通论》中主张，私人支出骤降时，政府应当用公共支出填补缺口，即使为此承担赤字。这一思想深刻影响了战后西方的经济政策。",
+    "kind": "模组简介简译",
+    "original": "With the Great Depression grinding on and classical economists insisting the market would eventually correct itself, John Maynard Keynes published 'The General Theory of Employment, Interest, and Money' and upended a century of orthodoxy. His central argument was deceptively simple: when private spending collapses, government must step in to fill the gap, even if it means running deficits. 'In the long run, we are all dead,' Keynes quipped, rejecting the cold comfort of eventual equilibrium. Keynesian thinking shaped postwar economic policy across the Western world and remains fiercely debated to this day."
+  },
+  "kraft_recovery_process": {
+    "text": "硫酸盐法制浆在蒸煮木片、分离纸浆的同时，回收制浆药剂和能量，供生产循环使用。",
+    "kind": "模组简介简译",
+    "original": "The Kraft recovery process is a chemical process used in the pulp and paper industry to recover chemicals and energy from wood chips during the pulping process. It involves cooking wood chips with a mixture of sodium hydroxide and sodium sulfide, resulting in the production of pulp and the regeneration of cooking chemicals."
+  },
+  "labor_movement": {
+    "text": "伴随世界工业化进程的是工人的组织化，工人为了更高工资和更好的工作条件而运动。",
+    "kind": "原版简介"
+  },
+  "landing_craft": {
+    "text": "专门为保护水上部队而设计的舰艇大大提高了两栖攻击成功的概率。",
+    "kind": "原版简介"
+  },
+  "laser": {
+    "text": "1960年，梅曼用合成红宝石制成第一台激光器。受激辐射产生的强相干光束后来广泛用于通信、精密切割和外科手术。",
+    "kind": "模组简介简译",
+    "original": "Standing for 'Light Amplification by Stimulated Emission of Radiation', the laser focuses light into an intense, coherent beam. First built by Theodore Maiman in 1960 using a synthetic ruby crystal, lasers transitioned from a scientific curiosity to a ubiquitous technology. Today, they are indispensable in everything from telecommunications to precision industrial cutting and delicate surgery."
+  },
+  "laser_guided_weapons": {
+    "text": "激光制导能提高弹药命中指定目标的精度，并有助于减少附带损害。",
+    "kind": "模组简介简译",
+    "original": "Laser-guided weapons are precision munitions that use laser guidance systems to accurately strike targets, enhancing military effectiveness and reducing collateral damage."
+  },
+  "lathe": {
+    "text": "车床是一种用来旋转一块金属或木质材料并使其能被轻易加工为想要形状的机器。",
+    "kind": "原版简介"
+  },
+  "law_enforcement": {
+    "text": "一支按特定标准训练的职业武装力量，将增加国家在管理民众时的权威。",
+    "kind": "原版简介"
+  },
+  "line_infantry": {
+    "text": "配备标准装备并采用标准化方法训练的士兵使军队更加统一，从而提高了军队的可靠性。",
+    "kind": "原版简介"
+  },
+  "lithium_battery": {
+    "text": "锂离子在电池两极之间往返，使电池能够反复充放电。高能量密度、长循环寿命和轻便性让它广泛用于便携设备、电动汽车和可再生能源储能。",
+    "kind": "模组简介简译",
+    "original": "Lithium Ion batteries are rechargeable energy storage devices that utilize lithium ions to transfer energy between the anode and cathode, offering high energy density, long cycle life, and lightweight characteristics. They are widely used in portable electronics, electric vehicles, and renewable energy systems."
+  },
+  "logistics": {
+    "text": "如果士兵因精疲力竭、饥饿而无法瞄准，或者枪支本身没有弹药，那么即使是世界上最棒的枪支也变得无关紧要。",
+    "kind": "原版简介"
+  },
+  "machine_learning": {
+    "text": "从早期规则系统到能够从数据中学习的模型，人工智能逐渐具备了预测能力。1986年前后，反向传播算法的普及使多层神经网络的训练变得切实可行。",
+    "kind": "模组简介简译",
+    "original": "The field of AI emerged in the 1950s, evolving from simple rule-based \"if-then\" systems to sophisticated Machine Learning algorithms like linear regression, decision trees, and Bayesian models capable of self-training and prediction. A pivotal branch of this evolution is Neural Networks, a family of models inspired by biological neurons first theorized in the same era. While early neural architectures were initially limited by the technology of the time, the 1986 popularization of the backpropagation algorithm revolutionized the field, as it made it possible to adjust the internal parameters of multi-layer networks efficiently. This algorithm transformed neural networks from a theoretical curiosity into a practical tool for deep learning theories and convolutional neural networks."
+  },
+  "macroeconomics": {
+    "text": "金钱应该得到全面的考察。既然可以将全球所有市场都考虑在内，为何还只考虑一个单一市场在未来五年的表现如何？",
+    "kind": "原版简介"
+  },
+  "main_battle_tank": {
+    "text": "主战坦克将火力、防护与机动性结合在一辆重装甲车辆上，用于前线作战。",
+    "kind": "模组简介简译",
+    "original": "The main battle tank (MBT) is a heavily armored and mobile combat vehicle designed for frontline operations, combining firepower, protection, and mobility to engage enemy forces and secure battlefield dominance."
+  },
+  "malaria_prevention": {
+    "text": "通过结合医药和蚊帐等预防手段，有可能降低流行地区的疟疾影响。",
+    "kind": "原版简介"
+  },
+  "mandatory_service": {
+    "text": "志愿者和雇佣军可能无法满足现代军事力量的所有人力需求。有时，国家必须要求所有公民服役。",
+    "kind": "原版简介"
+  },
+  "manufacturies": {
+    "text": "行会控制了一个行业所能使用的工艺和雇佣惯例，限制劳动力进入，并要求只有高技能和受认证（自然是由行会认证）的匠人能执行某些任务。越来越多的实业家离开了城市并建立新的创新之地，逃离苛刻标准和行会师傅的高薪。",
+    "kind": "原版简介"
+  },
+  "manzoni_linotype_tech": {
+    "text": "排字工人只需敲击键盘便能完成整行铸排，省去逐字挑选和摆放铅字的工序，大大加快排版速度。",
+    "kind": "模组简介简译",
+    "original": "Instead of selecting and placing type one letter at a time, type is placed by tapping on a keyboard at hand, reducing dependence on skilled workers and speeding up typesetting operations."
+  },
+  "manzoni_rotary_press_tech": {
+    "text": "将弯曲的印版装在滚筒上，让纸张连续通过旋转的滚筒，印刷速度由此大幅提高。",
+    "kind": "模组简介简译",
+    "original": "By rotating a cylindrically distorted type plate and feeding paper through it, printing is possible at much higher speeds than previously possible."
+  },
+  "market_studies": {
+    "text": "企业既要生产商品，也要知道谁会购买。20世纪20年代，尼尔森等先驱把统计分析和心理学用于研究消费行为，帮助企业预测需求和调整策略。",
+    "kind": "模组简介简译",
+    "original": "Market Studies emerged as businesses realized that producing goods was only half the battle; knowing who would buy them was equally crucial. By applying statistical analysis and psychology to consumer behavior, companies can now anticipate demand and tailor their strategies. Early pioneers like Arthur Nielsen in the 1920s transformed market research into an essential science for any competitive economy."
+  },
+  "mass_communication": {
+    "text": "大众传播是指利用报纸等技术轻易传播信息。",
+    "kind": "原版简介"
+  },
+  "mass_entertainment": {
+    "text": "20世纪60年代，漫画、动画和大片让数百万观众拥有共同的娱乐体验。大众传媒日益影响社会价值观，戏剧和歌剧等传统娱乐的吸引力则逐渐减弱。",
+    "kind": "模组简介简译",
+    "original": "During 60s, a cultural shift in entertainment began to take shape in most advanced countries, with the rise of new means of mass communication such as comics, manga, cartoons and blockbuster films. The mass entertainment industry became a significant cultural force, shaping societal norms and values while providing a shared experience for millions of people worldwide. However, traditional entertainment forms, such as theater and opera, began to decline in popularity as broadcasting media took center stage."
+  },
+  "mass_propaganda": {
+    "text": "通过在短时间内印刷和分发大量信息，有可能使你的真相版本以前所未有的速度和效率传播。",
+    "kind": "原版简介"
+  },
+  "mass_surveillance": {
+    "text": "通过让某些人唯一的任务是去跟踪和举报别人，就有可能严密监控你国内的动态。",
+    "kind": "原版简介"
+  },
+  "math_finance": {
+    "text": "1973年，布莱克、斯科尔斯和默顿的期权定价研究推动了金融衍生品的发展。1998年和2008年的危机也暴露了理性市场与连续交易等假设的局限。",
+    "kind": "模组简介简译",
+    "original": "The marriage of advanced mathematics and financial markets was consummated in 1973, when Fischer Black, Myron Scholes, and Robert Merton published their options pricing formula: an equation that could, in theory, assign a fair price to any derivative contract.\\n The Black-Scholes model unleashed an explosion of financial innovation, from interest rate swaps to collateralized debt obligations. Its elegant assumptions of rational markets and continuous trading made fortunes in calm seas, but the model's blind spots were brutally exposed in crises like Long-Term Capital Management's collapse in 1998 and the global meltdown of 2008."
+  },
+  "mecha_engineering": {
+    "text": "机甲工程研究可自主行动或远程控制的大型人形机器人，让它们在军事、工业和救援中承担复杂而危险的工作，减少人员风险。",
+    "kind": "模组简介简译",
+    "original": "Faster, stronger, tougher and without any human inside, military robots have become a necessity in advanced warfare. Mecha engineering focuses on the design and development of large, humanoid robotic systems that can be used for various applications, including military, industrial, and rescue operations. These mechas are equipped with advanced technologies such as AI, sensors, and weaponry, allowing them to perform complex tasks autonomously or under remote control. The development of mecha engineering has the potential to revolutionize various industries by providing enhanced capabilities and reducing risks to human operators."
+  },
+  "mechanical_arms": {
+    "text": "液压系统与伺服电机驱动的可编程机械臂能够反复执行危险或精密的任务。1961年，通用汽车引入德沃尔的尤尼梅特机器人，拉开了自动化制造的序幕。",
+    "kind": "模组简介简译",
+    "original": "The dream of automating complex physical labor was realized with the invention of programmable mechanical arms. Inspired by human anatomy but built with hydraulics and servomotors, these machines can perform repetitive, dangerous, or highly precise tasks without fatigue. George Devol's Unimate, the first industrial robot deployed by General Motors in 1961, marked the beginning of automated manufacturing."
+  },
+  "mechanical_tools": {
+    "text": "手工制作的产品可以有卓越的品质，但为了生产的一致性和速率，就需要机械的辅助了。",
+    "kind": "原版简介"
+  },
+  "mechanized_farming": {
+    "text": "在农业生产的各个方面用机械替代体力劳动，就有可能大幅增加农业的效率。",
+    "kind": "原版简介"
+  },
+  "mechanized_infantry": {
+    "text": "现代机械化步兵配备装甲车辆，在战场上拥有更强的机动性和防护能力。",
+    "kind": "模组简介简译",
+    "original": "Modern Mechanized infantry refers to infantry units equipped with armored vehicles, enhancing mobility and protection on the battlefield."
+  },
+  "mechanized_workshops": {
+    "text": "机械化工坊用机械的解决方案替代了工坊中的各种体力活，更多工作可以更快的速度完成。",
+    "kind": "原版简介"
+  },
+  "mechatronics": {
+    "text": "机电一体化一词由日本工程师于1969年提出。机械、电子和计算机系统从设计之初就彼此配合，使设备能够实时感知、计算和行动。",
+    "kind": "模组简介简译",
+    "original": "Coined by a Japanese engineer in 1969, mechatronics collects mechanical engineering, electronics, and computer science into a single discipline focused on designing intelligent systems. Instead of adding a computer to a machine as an afterthought, mechatronic design integrates them from the ground up. This holistic approach permits the creation of highly efficient, adaptable, and autonomous machinery that can sense, compute, and act in real-time."
+  },
+  "medical_degrees": {
+    "text": "当负责公共卫生的人接受了各自领域的培训和认证后，公共卫生得到了极大改善。",
+    "kind": "原版简介"
+  },
+  "mendelejew_synthetic_fuel_tech": {
+    "text": "柏吉斯和皮尔等人推动了煤直接液化技术的工业化，将煤转化为用作燃料和润滑剂的气态与液态烃。",
+    "kind": "模组简介简译",
+    "original": "The Bergius-Pier process is a large-scale process for coal liquefaction by direct hydrogenation of coal. The macromolecules of the coal are broken down into smaller molecules by hydrogen at high pressures and temperatures. Gaseous and liquid hydrocarbons are created as products and are used as fuels and lubricants. Between 1910 and 1925, the German chemist Friedrich Bergius developed the basics of the process. Commercial process and catalyst development was carried out by BASF from 1925 under the project management of Matthias Pier."
+  },
+  "mendelejew_synthetic_rubber_tech": {
+    "text": "合成橡胶是由石油副产品合成的人工弹性体，在热稳定性和耐油性方面往往优于天然橡胶。",
+    "kind": "模组简介简译",
+    "original": "A synthetic rubber is an artificial elastomer. They are polymers synthesized from petroleum byproducts. Synthetic rubbers are superior to natural rubbers in two major respects: thermal stability, and resistance to oils and related compounds."
+  },
+  "micro_processors": {
+    "text": "越小越好！微处理器将中央处理器的功能集成在小小的芯片上，负责执行指令和运算，驱动计算机与其他电子设备。",
+    "kind": "模组简介简译",
+    "original": "The smaller the better! Microprocessors are compact integrated circuits that serve as the central processing unit (CPU) of a computer or electronic device. They execute instructions and perform calculations, enabling the operation of various applications and systems."
+  },
+  "military_aviation": {
+    "text": "通过将传统的飞机制造业和军事科技结合，有可能创造能满足多种军事需求的航空器。",
+    "kind": "原版简介"
+  },
+  "military_drill": {
+    "text": "俗话说：“熟能生巧”，对士兵和音乐家来说都是如此。一支能够立即对所有命令作出反应而不产生混乱的军队最为将军们所珍视。",
+    "kind": "原版简介"
+  },
+  "military_encryption": {
+    "text": "军用加密保护敏感通信和数据的机密性与完整性。第二次世界大战期间德国使用的恩尼格玛机便是一个例子。",
+    "kind": "模组简介简译",
+    "original": "Military encryption refers to the use of advanced cryptographic techniques to secure sensitive military communications and data, ensuring confidentiality and integrity in defense operations, as the german Enigma during WW2."
+  },
+  "military_statistics": {
+    "text": "一名优秀的将领不仅要知道子弹在哪里射出，还要知道子弹来自何方以及子弹还有多少剩余。",
+    "kind": "原版简介"
+  },
+  "military_uav": {
+    "text": "无人机最初用于侦察和监视，早期系统为后来用途更广泛的军用无人机奠定了基础。",
+    "kind": "模组简介简译",
+    "original": "Unmanned aerial vehicles (UAVs), also known as drones, were developed for reconnaissance and surveillance purposes. These pioneering systems laid the groundwork for the advanced UAV technology used in modern military operations."
+  },
+  "military_ugv": {
+    "text": "无人地面车辆能够自行行动或接受远程控制，用于侦察、后勤运输和战斗支援。",
+    "kind": "模组简介简译",
+    "original": "Unmanned ground vehicles (UGVs) are robotic systems designed for military applications, including reconnaissance, logistics, and combat support. These vehicles can operate autonomously or be remotely controlled, providing valuable capabilities on the battlefield."
+  },
+  "mine_precision_blasting": {
+    "text": "更精确的矿山爆破技术能提高开采效率，同时减轻对周围环境的影响。",
+    "kind": "模组简介简译",
+    "original": "Mine precision blasting techniques utilize advanced technologies and methodologies to optimize the blasting process in mining operations. By improving the accuracy and effectiveness of blasts, these techniques enhance resource extraction while minimizing environmental impact."
+  },
+  "mobile_armor": {
+    "text": "通过让摩托化载具装备金属装甲，有可能创造出先进的武器平台。",
+    "kind": "原版简介"
+  },
+  "mobile_devices": {
+    "text": "智能手机、平板电脑和笔记本电脑让人随时随地查阅信息、通信与娱乐。处理能力、续航时间和可用应用的数量都在增长。",
+    "kind": "模组简介简译",
+    "original": "Mobile devices encompass a wide range of portable computing devices, including smartphones, tablets, and laptops. These devices have become integral to modern life, providing users with access to information, communication, and entertainment on the go. The rapid advancement of mobile technology has led to increased processing power, improved battery life, and a growing ecosystem of applications."
+  },
+  "mobile_phone": {
+    "text": "20世纪80年代，摩托罗拉推出笨重的模拟移动电话，主要用于通话。到了90年代，数字网络兴起，诺基亚1011等机型变得更为紧凑。",
+    "kind": "模组简介简译",
+    "original": "First generation mobile phones were large, bulky devices primarily used for voice communication, often called 'brick phones'. During the 80s, Motorola was a pioneer in this field, introducing models like the DynaTAC 8000X. They operated on analog networks and had limited features compared to today's smartphones. During 90s, mobile phones evolved rapidly, with the introduction of digital networks and more 'compact' designs such as the Nokia 1011."
+  },
+  "modern_battleships": {
+    "text": "现代战列舰计划为重型水面舰艇配备制导武器和先进指挥系统，使其适应远洋舰队行动。",
+    "kind": "模组简介简译",
+    "original": "Modern battleship programs adapt heavy surface combatants for guided weapons, advanced command systems, and blue-water fleet operations."
+  },
+  "modern_city_transport": {
+    "text": "现代城市交通将公交车、有轨电车和地铁与步行、自行车设施结合起来，方便居民在城市中出行。",
+    "kind": "模组简介简译",
+    "original": "Modern city transport systems encompass a variety of modes designed to facilitate efficient movement within urban areas. This includes public transit options like buses, trams, and subways, as well as infrastructure for bicycles and pedestrians."
+  },
+  "modern_cosmetics": {
+    "text": "现代化妆品涵盖护肤、彩妆、美发和香氛等个人护理用品。新配方和新技术使人们在日常护理中也能表达自己的风格。",
+    "kind": "模组简介简译",
+    "original": "Modern cosmetics encompass a wide range of beauty and personal care products that enhance appearance, hygiene, and overall well-being. These products include cosmeceuticals, skincare, makeup, haircare, and fragrance items, often formulated with advanced ingredients and technologies to provide effective results while promoting self-expression and confidence."
+  },
+  "modern_financial_instruments": {
+    "text": "赚钱的方法在持续增长扩散。有些方法也许涉及了金钱在金字塔上游的流动，但几乎所有方法都是让越来越多的资金保持流动。",
+    "kind": "原版简介"
+  },
+  "modern_naval_doctrine": {
+    "text": "现代驱逐舰是高速导弹护航舰，依靠先进传感器执行反潜和舰队防空任务。",
+    "kind": "模组简介简译",
+    "original": "Modern destroyers are fast guided-missile escorts built around sensors, anti-submarine warfare, and fleet air defense."
+  },
+  "modern_nursing": {
+    "text": "护士采用洗手和临床护理等技术能可观地降低死亡率。",
+    "kind": "原版简介"
+  },
+  "modern_sewerage": {
+    "text": "现代排水系统在城市中创设专门隧道和管道来排出废弃物，带来更好的生活水平。",
+    "kind": "原版简介"
+  },
+  "modern_statistics": {
+    "text": "20世纪20年代，费舍尔在洛桑试验站发展了方差分析、最大似然估计和实验设计方法。电子计算机后来让这些方法能够处理规模空前的数据。",
+    "kind": "模组简介简译",
+    "original": "Ronald Fisher, working at a modest agricultural research station in Rothamsted during the 1920s, almost single-handedly invented the modern statistical toolkit: analysis of variance, maximum likelihood estimation, experimental design principles that are still taught in every statistics course today. His methods gave scientists a rigorous framework for extracting signal from noise. This, combined with the rise of electronic computing, statistical methods could be applied to datasets of previously unimaginable size, turning raw numbers into actionable knowledge on a scale Fisher himself could scarcely have dreamed."
+  },
+  "modern_tools": {
+    "text": "第二次世界大战后，从扳手到钻机，各种高精度工具提高了制造和建筑行业的效率、精度与安全性。",
+    "kind": "模组简介简译",
+    "original": "Modern tools refers to all the highly precise equipment produced after the Second World War, which have improved production efficiency across various industries. From the simple wrench to advanced drill, these tools are designed to enhance productivity, accuracy, and safety in manufacturing and construction processes."
+  },
+  "modern_transport": {
+    "text": "战后汽车工业愈发重视安全、能效与环境。燃油喷射、防抱死制动、电子稳定控制和安全气囊等技术逐渐进入现代车辆。",
+    "kind": "模组简介简译",
+    "original": "After the Second World War, the automotive industry underwent significant changes, leading to the development of modern vehicles that prioritize safety, efficiency, and environmental sustainability. Since the 60s, these vehicles have incorporated advanced technologies such as fuel injection, anti-lock braking systems (ABS), and electronic stability control (ESC). Modern vehicles are designed to meet stringent safety standards, featuring airbags to enhance occupant protection and prevent accidents."
+  },
+  "modern_urban_planning": {
+    "text": "城市规划统筹土地利用、交通和社区需要，力求使城市既能高效运转，又适合长期居住。",
+    "kind": "模组简介简译",
+    "original": "Modern urban planning is the process of designing and organizing urban spaces to create functional, sustainable, and livable environments, considering factors such as transportation, land use, and community needs."
+  },
+  "modern_warplanes": {
+    "text": "现代战机结合先进电子设备、隐身技术和精确武器，承担制空、对地攻击和侦察等多种任务。",
+    "kind": "模组简介简译",
+    "original": "Modern warplanes are advanced military aircraft designed for various combat roles, including air superiority, ground attack, and reconnaissance. They incorporate cutting-edge technology, stealth capabilities, and precision weaponry."
+  },
+  "modular_shipbuilding": {
+    "text": "电弧焊接技术成熟后，造船厂可以同时预制多个船体分段，再运往船台合拢。分段建造缩短了工期，也便于控制质量和调整设计。",
+    "kind": "模组简介简译",
+    "original": "After arc-welded construction techniques were developed, modular shipbuilding emerged as a revolutionary approach to naval construction. This method involves prefabricating sections of a ship in a controlled environment and then assembling them on-site. Modular shipbuilding offers several advantages, including reduced construction time, improved quality control, and increased flexibility in design. It allows for the simultaneous construction of multiple sections, streamlining the overall shipbuilding process and enabling faster delivery of naval vessels."
+  },
+  "molecular_biology": {
+    "text": "分子生物学研究蛋白质和核酸等大分子之间的相互作用。1938年，沃伦·韦弗受到X射线晶体学进展的启发，提出了这一学科名称。",
+    "kind": "模组简介简译",
+    "original": "Molecular biology is the branch of biology that studies living organisms at the molecular level, focusing in particular on the interactions between macromolecules, namely proteins and nucleic acids (DNA and RNA). The term molecular biology dates back to 1938, coined by Warren Weaver, director of the Rockefeller Foundation, who believed in the development of biology at the molecular level, thanks to significant advances in disciplines such as X-ray crystallography."
+  },
+  "monitor_tech": {
+    "text": "通过制造更适合浅水的小型战舰并把重炮堆上去，有可能造出高效的海军武器。",
+    "kind": "原版简介"
+  },
+  "mri_development": {
+    "text": "20世纪70年代末兴起的磁共振成像利用磁场与无线电波呈现软组织细节，无需电离辐射。大型磁体和较长的扫描时间仍是它的局限。",
+    "kind": "模组简介简译",
+    "original": "Magnetic Resonance Imaging (MRI) emerged in the late 1970s as a safer alternative to radiation-based imaging techniques. By using powerful magnetic fields and radio waves to excite hydrogen atoms in the body, MRI produces extraordinarily detailed images of soft tissues, making it invaluable for detecting tumors, brain abnormalities, and joint injuries. Unlike CT scans, MRI involves no ionizing radiation, though the massive magnets and lengthy scan times present their own challenges."
+  },
+  "multilateral_alliances": {
+    "text": "现代国家的工业潜力和全球影响力要求建立一个真正的国际联盟，以确保我们利益的安全。",
+    "kind": "原版简介"
+  },
+  "multinational_corporations": {
+    "text": "战后，贸易自由化、通信进步和集装箱运输帮助跨国公司在数十个国家组织生产与销售。它们带来资本、技术与就业，也积聚了足以媲美某些国家的经济力量。",
+    "kind": "模组简介简译",
+    "original": "The East India Companies of the 17th century were early experiments in global enterprise, but the modern multinational corporation is a creature of the post-1945 world. Enabled by trade liberalization, advances in communication, and the containerization of shipping, firms like Coca-Cola, IBM, and Unilever built supply chains and customer bases spanning dozens of countries. Multinationals brought capital, technology, and employment to developing nations, but also wielded economic power rivaling that of sovereign states. Is this just a new form of colonialism? A private one?"
+  },
+  "mutual_funds": {
+    "text": "共同基金是一种联合投资基金，有助于将投资者的个人财富合并成大资金池，这样就可以调动巨大的财务实力，以购得证券和其他昂贵的金融工具。",
+    "kind": "原版简介"
+  },
+  "napoleonic_warfare": {
+    "text": "拿破仑带来了战术革命，强调恰当利用火炮的重要性。",
+    "kind": "原版简介"
+  },
+  "national_power_grid": {
+    "text": "高压输电把各地电站连成全国网络，城市和工厂从此可以使用远方的电力。英国于1926年设立中央电力委员会，随后许多工业国纷纷效仿。",
+    "kind": "模组简介简译",
+    "original": "The interconnection of regional power stations into a unified national transmission network marks a turning point in industrial capacity. High-voltage transmission lines carry electricity over vast distances with acceptable losses, freeing factories and cities from dependence on locally-sited generators. The British Central Electricity Board pioneered this model in 1926, and within a decade most industrialized nations followed suit."
+  },
+  "nationalism": {
+    "text": "我是谁？这个关键问题直指个体身份的核心。过去，人们会说自己来自某个省份、某个城镇甚至某个家族来作为身份的表达。新的理念逐渐发展，超越了这些概念并将身份视为整个民族共享的东西。不仅如此，这个民族还应统合为单一国家。",
+    "kind": "原版简介"
+  },
+  "natural_gas_extraction": {
+    "text": "天然气曾是油田中被白白烧掉的副产品，也是煤矿里令人畏惧的瓦斯。20世纪初，长输管道把井口和城市连接起来，天然气才成为广受欢迎的燃料。",
+    "kind": "模组简介简译",
+    "original": "For most of history, natural gas was an unwanted byproduct of oil drilling. Or routinely flared off as a nuisance or feared as an explosion hazard in coal mines, where it was grimly known as 'firedamp.' The construction of long-distance pipelines in the early twentieth century finally made it practical to transport gas from wellhead to city, and its clean-burning properties quickly won converts."
+  },
+  "naval_logistic_automation": {
+    "text": "海军利用自动化系统协调物资运输和补给，提高供应链效率和舰队战备水平。",
+    "kind": "模组简介简译",
+    "original": "Naval logistic automation refers to the use of advanced technologies and systems to streamline and optimize logistics operations in naval forces, enhancing supply chain efficiency and operational readiness."
+  },
+  "naval_oil_propulsion": {
+    "text": "舰艇由燃煤转向燃油后，速度和航程得到提高，补给间隔也得以延长，舰队能够更灵活地长期部署。",
+    "kind": "模组简介简译",
+    "original": "Naval oil propulsion refers to the use of oil as a fuel source for naval vessels, replacing traditional coal-fired steam engines. This transition to oil-powered propulsion systems revolutionized naval warfare by providing greater speed, range, and operational flexibility. Oil-fired ships could operate more efficiently, requiring less frequent refueling and allowing for longer deployments."
+  },
+  "navigation": {
+    "text": "通过各种不同的方法如观星、地图和罗盘等，有可能正确绘制出跨越全世界的海图。",
+    "kind": "原版简介"
+  },
+  "nco_training": {
+    "text": "维持一支训练有素技艺娴熟的下级军官队伍和维持学院培训的将校一样重要。",
+    "kind": "原版简介"
+  },
+  "neo_feminism": {
+    "text": "新女权主义将种族、阶级和性取向等相互交织的处境纳入性别平等的讨论，并审视历史和现实中的权力结构。",
+    "kind": "模组简介简译",
+    "original": "A modern movement that expands the principles of classical feminism, integrating intersectional issues such as race, class, and sexual orientation. It promotes gender equality in complex and interconnected contexts, addressing historical and contemporary power structures."
+  },
+  "neoimperialism": {
+    "text": "新帝国主义通过经济、政治与文化影响扩展势力。20世纪后半叶，前宗主国借贸易、投资和外交延续影响，超级大国则借代理战争和跨洲联盟划分势力范围。",
+    "kind": "模组简介简译",
+    "original": "Neo-imperialism refers to the extension of power and influence through economic, political, and cultural dominance rather than direct territorial conquest. This form of imperialism became particularly prominent in the second half of the 20th century, exemplified by neo-colonialism, where former colonial powers preserved their authority over newly independent states through trade, investment, and diplomacy, as well as by superpower rivalry, marked by proxy wars, intercontinental alliances, and the establishment of spheres of influence."
+  },
+  "neoliberism": {
+    "text": "20世纪70年代以来，新自由主义主张自由市场、放松管制和限制政府对经济的干预，强调个人创业与市场竞争。",
+    "kind": "模组简介简译",
+    "original": "Neoliberalism is an economic and political ideology that emphasizes free markets, deregulation, and limited government intervention in the economy, promoting individual entrepreneurship and competition: the state of art of modern capitalism since the 1970s."
+  },
+  "network_centric_warfare": {
+    "text": "20世纪90年代，美国国防部率先发展网络中心战理论，主张用计算机网络连接分散的部队，使信息优势转化为协同行动的优势。",
+    "kind": "模组简介简译",
+    "original": "Network-centric warfare (NCW), also called network-centric operations or net-centric warfare, is a military doctrine or theory of war that aims to translate an information advantage, enabled partly by information technology, into a competitive advantage through the computer networking of dispersed forces. It was pioneered by the United States Department of Defense in the 1990s."
+  },
+  "networking_protocols": {
+    "text": "20世纪70年代，瑟夫和卡恩设计了TCP/IP协议，让消息分成数据包、各自传输并在终点重组。1983年，阿帕网采用这套标准，奠定了互联网的基础。",
+    "kind": "模组简介简译",
+    "original": "The internet was born not from a single invention, but from an agreement on how machines should talk to each other. In the 1970s, Vint Cerf and Bob Kahn designed TCP/IP: a set of protocols that broke messages into packets, routed them independently across any available path, and reassembled them at the destination. This 'network of networks' approach was radically resilient: no single point of failure could bring it down. Adopted as the standard for ARPANET in 1983, TCP/IP became the invisible grammar of the digital age."
+  },
+  "neuroscience": {
+    "text": "神经科学研究神经系统，尤其关注大脑和脊髓的结构、功能、发育与病理变化。",
+    "kind": "模组简介简译",
+    "original": "Neuroscience is the scientific study of the nervous system, encompassing the structure, function, development, and pathology of the brain and spinal cord."
+  },
+  "nitrogen_fixation": {
+    "text": "高温下混合多种化合物有可能大量制造氨。",
+    "kind": "原版简介"
+  },
+  "nitroglycerin": {
+    "text": "这种技术用硝酸盐来生产一种可靠的炸药。这意味着可以直接利用廉价的化肥生产炸药。",
+    "kind": "原版简介"
+  },
+  "nuclear_fusion_reactor": {
+    "text": "核聚变为太阳提供能量，也让人类看到了低碳发电和减少放射性废物的前景。研究只提供蓝图，建厂前还须由国家研究中心完成聚变项目，或购得相关工艺。",
+    "kind": "模组简介简译",
+    "original": "Nuclear fusion , the process that powers the sun , has long been the ultimate goal of energy research. By fusing hydrogen isotopes (deuterium and tritium) at extreme temperatures, a fusion reactor produces a staggering amount of energy with minimal radioactive waste and no carbon emissions. This technology represents the pinnacle of nuclear science, promising virtually limitless clean energy.\\n\\nResearching it gives only the design: we must complete the fusion programme of our #v National Research Center#!, or buy the process, before we can build fusion power plants."
+  },
+  "nuclear_reactor": {
+    "text": "费米团队在芝加哥大学建成芝加哥一号堆，首次实现自持核链式反应。这项成果证明原子核中的巨大能量可以受控释放，后来也催生了民用核电。",
+    "kind": "模组简介简译",
+    "original": "Beneath the bleachers of a squash court at the University of Chicago, Enrico Fermi and his team achieved the first self-sustaining nuclear chain reaction in a pile of uranium and graphite blocks, also known as Chicago Pile-1. The moment was reported with deliberate understatement. This proof of concept demonstrated that the immense energy locked inside the atomic nucleus could be released in a controlled manner, opening the door to both devastating weaponry and, eventually, civilian clean power generation."
+  },
+  "nuclear_submarine": {
+    "text": "核反应堆为潜艇提供动力，使其无需频繁补充燃料就能长期潜航，承担隐蔽行动与战略威慑任务。",
+    "kind": "模组简介简译",
+    "original": "A nuclear submarine is a type of military submarine powered by nuclear reactors, allowing for extended underwater operations without the need for frequent refueling. It is capable of carrying ballistic missiles and conducting stealthy missions."
+  },
+  "offset_printing": {
+    "text": "胶印先将印版上的油墨转移到橡皮布，再转印到承印物上，适合高质量、大批量印制书籍、杂志和包装。",
+    "kind": "模组简介简译",
+    "original": "Offset printing is a widely used printing technique that transfers ink from a plate to a rubber blanket and then onto the printing surface, allowing for high-quality and efficient mass production of printed materials such as books, magazines, and packaging."
+  },
+  "offshore_drilling": {
+    "text": "从岸边木栈桥到自升式钻井平台和固定式钢架平台，钻探逐渐进入浅海。1967年，英国北海西索尔气田投产，海上天然气开采成为独立产业。",
+    "kind": "模组简介简译",
+    "original": "The first wells beyond the shoreline were drilled from wooden piers; the gas fields under the open sea needed something sturdier. Mobile jack-up rigs, towed into place and raised on steel legs above the waves, and fixed steel jackets planted on the seabed turned shallow seas into drilling ground. When the West Sole field came on stream in the British North Sea in 1967, offshore gas became an industry of its own."
+  },
+  "oil_distillation": {
+    "text": "原油经过加热和分馏，可以分离出气体、石脑油、汽油、煤油、柴油、燃料油和沥青等产品。各馏分的产量取决于加工温度和原油的轻重。",
+    "kind": "模组简介简译",
+    "original": "When extracted, Oil is just a viscous black liquid, almost useless. Compared to Coal, Oil is much more difficult to refine, but it is also much more valuable after the refinement process. The Distillation process consists in heating the oil to a certain temperature and then cooling it down, in order to separate its chemical components such as, from the lightest to the heaviest: Gas, Naphtha, Gasoline, Kerosene, Diesel, Fuel Oil and Asphalt. Their output is strictly dependent on the temperature reached during the process and Oil 'Heaviness', measured by API Gravity. In average, the Heaviest Oil is the Venezuelan one, while the lightest is the American one, also called 'Sweet Crude'."
+  },
+  "oil_turbine": {
+    "text": "涡轮机的功率可以通过石油，这种比煤更富含能量的燃料来放大。",
+    "kind": "原版简介"
+  },
+  "on_demand_delivery": {
+    "text": "移动应用和实时追踪系统让顾客能够随时下单，在较短时间内收到商品或服务。即时配送在城市中尤其流行。",
+    "kind": "模组简介简译",
+    "original": "On-demand delivery refers to a logistics model that allows consumers to receive goods and services at their convenience, often within a short time frame. This model has been made possible by advancements in technology, such as mobile apps and real-time tracking systems, and has become increasingly popular in urban areas."
+  },
+  "open_hearth_process": {
+    "text": "这是烧去生铁中杂质的特殊工艺，因而能将其转化为钢铁。",
+    "kind": "原版简介"
+  },
+  "operating_systems": {
+    "text": "操作系统管理计算机的硬件和软件资源，提供操作界面并支持应用程序运行，是个人计算机、服务器和移动设备的基础。",
+    "kind": "模组简介简译",
+    "original": "Operating systems are software that manage computer hardware and software resources, providing a user interface and enabling the execution of applications. They serve as the foundation for all computing devices, from personal computers to servers and mobile devices."
+  },
+  "optic_fibers": {
+    "text": "纤细的玻璃或塑料光纤能将光信号传到很远的地方，支撑现代电信网络和高速互联网。",
+    "kind": "模组简介简译",
+    "original": "Optic fibers are thin strands of glass or plastic that transmit light signals over long distances, enabling high-speed data communication and internet connectivity. They are essential for modern telecommunications and networking infrastructure."
+  },
+  "orbital_kinetic_weapons": {
+    "text": "轨道动能武器是一种设想中的天基武器，依靠高速撞击的动能造成破坏。这一设想引发了有关太空军事化、冲突升级和国际法的争议。",
+    "kind": "模组简介简译",
+    "original": "Orbital kinetic weapons, also known as 'rods from God', are theoretical space-based weapons that utilize kinetic energy to strike targets on Earth. These weapons would be launched into orbit and then de-orbited to deliver a high-velocity impact on a target, causing significant damage without the use of explosives. While the concept has been explored in science fiction and military discussions, the development and deployment of orbital kinetic weapons raise significant ethical, legal, and strategic concerns, particularly regarding the militarization of space and the potential for escalation in conflicts."
+  },
+  "organized_sports": {
+    "text": "运动不仅仅是为那些运动的人准备的。它是一场表演，一个社区的表达，一个人群可以感觉到他们归属的地方。体育运动的精彩表演与竞技赛场上的壮举同样重要。",
+    "kind": "原版简介"
+  },
+  "oxygen_steelmaking_process": {
+    "text": "氧气转炉炼钢法又称林茨－多纳维茨法，通过吹氧降低铁水中的碳含量，并用碱性熔剂去除杂质、保护炉衬。",
+    "kind": "模组简介简译",
+    "original": "The basic oxygen steelmaking process, or BOF, also known as Linz-Donawitz steelmaking or the oxygen converter process, is a method of primary steelmaking in which carbon-rich molten iron is made into steel. Blowing oxygen through molten iron lowers the carbon content of the alloy and changes it into low-carbon steel. The process is known as basic because fluxes of calcium oxide or dolomite, which are chemical bases, are added to promote the removal of impurities and protect the lining of the converter."
+  },
+  "paddle_steamer": {
+    "text": "明轮蒸汽船是一种蒸汽驱动的船舶，蒸汽被用来转动明轮翼，推动船只行过水面。",
+    "kind": "原版简介"
+  },
+  "pan-nationalism": {
+    "text": "民族主义的概念总体上认为说同一种语言的人就是同一民族。但那些几乎跟我们说同样语言的人呢？人民视其为表亲，但新的学派认为他们其实就是我们失落已久的弟兄，而且我们应该再度统合为一个伟大的整体。我们在一起会更强大，更能保卫我们民族。",
+    "kind": "原版简介"
+  },
+  "panum_antitoxins_tech": {
+    "text": "抗毒素是能够中和病原体所产生毒素的抗体，在免疫反应与疫苗研究中发挥重要作用。",
+    "kind": "模组简介简译",
+    "original": "Antitoxins are antibodies that neutralize toxins produced by pathogens, playing a crucial role in the immune response and the development of vaccines."
+  },
+  "panum_vaccination_tech": {
+    "text": "1796年，英国医生爱德华·詹纳证明，牛痘能够使人获得对天花的免疫力。预防天花的疫苗由此开创了疫苗接种的历史。",
+    "kind": "模组简介简译",
+    "original": "The smallpox vaccine is the first vaccine to have been developed against a contagious disease. In 1796, British physician Edward Jenner demonstrated that an infection with the relatively mild cowpox virus conferred immunity against the deadly smallpox virus."
+  },
+  "paper_recycling": {
+    "text": "废纸经过收集、分类和再加工后可制成新纸，减少对原生木浆的需求、填埋废物和造纸过程中的能源消耗。",
+    "kind": "模组简介简译",
+    "original": "If Steel and Aluminium coulb be easily recicled and reused, paper recycling is a more complex process that involves the collection, sorting, and processing of used paper products to create new paper. This process helps reduce the demand for virgin wood pulp, conserves natural resources, and minimizes waste in landfills. Paper recycling also contributes to energy savings and reduces greenhouse gas emissions associated with paper production."
+  },
+  "parallel_computing_architecture": {
+    "text": "多核处理器和图形处理器能够同时进行多项计算，提升科学模拟、数据分析和机器学习的处理效率。",
+    "kind": "模组简介简译",
+    "original": "Parallel computing architecture refers to the design and organization of computer systems that can perform multiple calculations simultaneously, enhancing processing power and efficiency for complex tasks such as scientific simulations, data analysis, and machine learning. Example of this are the multicore processors or graphics processing units (GPUs) used in modern computers."
+  },
+  "paratroopers": {
+    "text": "伞兵经过专门训练，可以从飞机上跳伞进入作战区域，迅速抵达地面部队难以到达的地点。",
+    "kind": "模组简介简译",
+    "original": "Paratroopers are specially trained military personnel who are deployed by parachute from aircraft, allowing for rapid insertion into combat zones and the ability to seize key objectives behind enemy lines."
+  },
+  "pasteurization": {
+    "text": "短暂加热牛奶和果汁可以消除带病的细菌和酶，使产品饮用更安全，并延长其保质期。",
+    "kind": "原版简介"
+  },
+  "paved_roads": {
+    "text": "泥土路崎岖不平，只要有一点水的迹象，它们就会成为重型车辆可怕的泥泞陷阱。平整道路提供了一个坚实的表面而不会像泥土和砾石那样快速磨损，可以为过路人提供更好的体验，并改善货运和客运流量。",
+    "kind": "原版简介"
+  },
+  "penicillin": {
+    "text": "1928年，亚历山大·弗莱明发现了青霉素。它能干扰细菌细胞壁的形成，自20世纪40年代大规模生产以来挽救了无数生命。",
+    "kind": "模组简介简译",
+    "original": "Penicillin is a group of molecules capable of killing bacteria by interfering with their cell wall synthesis. It was discovered by Alexander Fleming in 1928 from a contaminated petri dish of Staphylococcus bacteria. Penicillin was the first true antibiotic and has saved countless lives since its mass production began in the 1940s."
+  },
+  "percussion_cap": {
+    "text": "火帽是一种一次性装置，可使火器在各种天气下可靠地工作。",
+    "kind": "原版简介"
+  },
+  "personal_computer": {
+    "text": "1975年的牛郎星8800点燃了业余爱好者的热情，随后问世的苹果Ⅱ型电脑、IBM个人电脑和微软DOS推动了平台标准化。计算机逐渐从车库走进办公室和家庭。",
+    "kind": "模组简介简译",
+    "original": "Before the personal computer, 'owning a computer' was as absurd as owning a power plant. The shift began in 1975 when the Altair 8800, little more than a box of blinking lights, ignited the hobbyist revolution. Apple's Steve Wozniak and Steve Jobs followed with the Apple II in 1977, but it was IBM's entry into the market in 1981, and Microsoft's DOS operating system, that standardized the platform and unleashed an industry. Within a decade, the PC migrated from garage workshops to every office desk and living room."
+  },
+  "pharmaceuticals": {
+    "text": "众多药物的发现使得医学开始跨越式地发展，因为所有的轻症都能从中找到对应的处方。",
+    "kind": "原版简介"
+  },
+  "philosophical_pragmatism": {
+    "text": "哲学思想的应用与实践可以为社会政治分析开辟全新的道路。",
+    "kind": "原版简介"
+  },
+  "photovoltaic_effect": {
+    "text": "光照可以使材料产生电压。1839年贝克勒尔观察到这一现象，1954年贝尔实验室制成实用的硅太阳能电池，无需燃料和运动部件便能把阳光转化为电力。",
+    "kind": "模组简介简译",
+    "original": "The photovoltaic effect is the generation of an electric voltage in a material exposed to light. Observed by Edmond Becquerel in 1839 and later explained by Einstein's theory of the photoelectric effect, it remained a laboratory curiosity until 1954, when Bell Labs built the first practical Silicon Solar Cell. Panels of such cells convert sunlight directly into electricity, with no fuel and no moving parts, opening the way to solar power plants."
+  },
+  "plastic_recovery": {
+    "text": "塑料种类多、成分复杂，许多废塑料最终进入填埋场和海洋。改进分选与再加工技术、推广可降解替代材料，成为应对这一问题的途径。",
+    "kind": "模组简介简译",
+    "original": "Plastic is a nightmare for both environment and recycling systems. Its complex composition and widespread use make it difficult to recycle effectively. Many types of plastic are not accepted by recycling facilities, leading to significant amounts of plastic waste ending up in landfills and oceans. Efforts to improve plastic recycling include developing new technologies for sorting and processing plastic waste, as well as promoting the use of biodegradable alternatives."
+  },
+  "plastics": {
+    "text": "塑料有着广阔的前景。它们有可塑性，延展性，可以变形并维持人们想要的任何模样。很快，这将是一个塑料的世界。",
+    "kind": "原版简介"
+  },
+  "pneumatic_tools": {
+    "text": "人类能够驾驭的最强大的力量之一就是空气本身。正确地将压缩空气应用于管道和活塞中，可以为工业提供惊人的动力。",
+    "kind": "原版简介"
+  },
+  "political_agitation": {
+    "text": "政治鼓动者们直接走上街头，点燃群众的情绪，煽动他们第一时间搞出各种政治行动。",
+    "kind": "原版简介"
+  },
+  "polyester_synthesis": {
+    "text": "聚酯纤维虽然比一些合成纤维问世更晚，却凭借耐用、抗皱和易于打理迅速普及。聚酯还可用于家具面料、工业制品和饮料瓶。",
+    "kind": "模组简介简译",
+    "original": "Polyester (PET) comes a bit late than other synthetic fibers, but it quickly became popular due to its durability, wrinkle resistance, and ease of care. It is commonly used in clothing, upholstery, industrial applications and drinks bottles."
+  },
+  "polyethylene": {
+    "text": "1933年，英国帝国化学工业公司的研究人员意外发现了蜡状的白色聚乙烯。它出色的绝缘性能后来使它成为轻便雷达电缆的重要材料，并最终走入日常生活。",
+    "kind": "模组简介简译",
+    "original": "Polyethylene owes its existence to a laboratory accident. In 1933, chemists Eric Fawcett and Reginald Gibson at the British firm ICI were experimenting with high-pressure reactions when they noticed a waxy white residue coating the inside of their vessel. It took two more years of taming dangerously explosive conditions before ICI could reproduce the result reliably. By 1939, polyethylene's superb electrical insulating properties made it a closely guarded military secret, vital for lightweight radar cabling that helped win the famous Battle of Britain. Today, it is the world's most widely produced plastic."
+  },
+  "pop_art": {
+    "text": "波普艺术兴起于20世纪中叶。艺术家借广告、漫画和日常物品的图像，用鲜明色彩、反讽与戏仿评论消费主义和大众文化。",
+    "kind": "模组简介简译",
+    "original": "Pop Art is an art movement that emerged in the mid-20th century, characterized by its focus on popular culture and mass media. It often incorporates imagery from advertising, comic books, and everyday objects, challenging traditional notions of fine art. Pop Art is known for its bold colors, graphic style, and use of irony and satire to comment on consumerism and popular culture."
+  },
+  "postal_savings": {
+    "text": "邮政储蓄是一种很有价值的存钱方法，即使人们无法使用银行，它也能促进资金在最贫穷的公民中的储存和流动。",
+    "kind": "原版简介"
+  },
+  "power_of_the_purse": {
+    "text": "钱袋权赋予了船长自由采买物资的权利，使得舰队更加自主化和高效。",
+    "kind": "原版简介"
+  },
+  "pre_dreadnought_tech": {
+    "text": "标准化战列舰设计，以生产更多数量的战列舰。这些船只由钢铁建造，使用蒸汽机提供动力。",
+    "kind": "原版简介"
+  },
+  "precision_agriculture": {
+    "text": "农民借助卫星定位、传感器和数据分析，因地制宜地安排播种、施肥和收获，提高产量并减少对环境的影响。",
+    "kind": "模组简介简译",
+    "original": "Precision agriculture is an advanced farming management concept that utilizes technology to monitor and optimize agricultural practices. By using GPS, sensors, and data analytics, farmers can make informed decisions about planting, fertilizing, and harvesting crops, leading to increased efficiency, reduced environmental impact, and improved yields."
+  },
+  "precision_ammunition": {
+    "text": "现代弹药采用新材料和改进的设计，在准确性与可靠性方面取得进步，也减轻了枪管磨损和后坐力。",
+    "kind": "模组简介简译",
+    "original": "Modern ammunition have improved significantly in terms of accuracy, lethality, and reliability. Lead bullets have been replaced with more advanced materials and designs, such as steel or polymer-coated projectiles, which reduce barrel wear and improve terminal ballistics. Additionally, advancements in propellants and cartridge design have led to increased muzzle velocity and reduced recoil."
+  },
+  "precision_strike_doctrine": {
+    "text": "精确打击学说强调利用先进的目标识别和制导系统，提高军事行动的准确性，减少附带损害。",
+    "kind": "模组简介简译",
+    "original": "Precision strike doctrine emphasizes the use of advanced targeting and guidance systems to conduct highly accurate strikes against enemy forces and infrastructure. This approach minimizes collateral damage and enhances the effectiveness of military operations."
+  },
+  "prefabricated_concrete_buildings": {
+    "text": "预制混凝土构件在工厂生产、现场装配，缩短工期并改善质量控制。美国用它兴建平价住宅和学校，苏联则广泛用于大型公寓楼和工业设施。",
+    "kind": "模组简介简译",
+    "original": "Prefabricated concrete buildings are structures made from pre-cast concrete components that are manufactured off-site and assembled on-site. This construction method offers several advantages, including faster construction times, reduced labor costs, and improved quality control. Prefabricated concrete buildings were used in different ways depending on the country: in the United States, they were used to build affordable housing and schools, while in the Soviet Union, they were used to construct large apartment blocks and industrial facilities. This method has become increasingly popular in modern construction due to its efficiency and sustainability, and the aesthetics have fortunately improved a lot!"
+  },
+  "prospecting": {
+    "text": "开采黄金首先得要找到黄金。无论是个人淘金还是工业规模的探索，勘探都是财富的真正来源。",
+    "kind": "原版简介"
+  },
+  "proto_digital_devices": {
+    "text": "20世纪70年代的一批早期数字设备结合模拟和数字技术，执行基础计算任务，为个人计算机的普及铺平了道路。",
+    "kind": "模组简介简译",
+    "original": "Firsts digital devices born during the 70s, combining analog and digital technologies to perform basic computing tasks. These devices laid the foundation for the development of modern digital electronics, paving the way for the personal computer revolution and the digital age."
+  },
+  "psychiatry": {
+    "text": "精神障碍可以通过医学途径诊断和治疗，这是一个新的概念，为改善人民的生活开辟了新天地。",
+    "kind": "原版简介"
+  },
+  "psychoanalysis": {
+    "text": "个体心理发展理论为更广阔的社会行为理论提供了框架，而后者可以用来帮助解读大众的集体本能和思想。",
+    "kind": "原版简介"
+  },
+  "pumpjacks": {
+    "text": "开采原油的技巧是以规则、一致的流动速度从地下抽出。一款简单的泵水机就完全符合需求。",
+    "kind": "原版简介"
+  },
+  "quartz_glass": {
+    "text": "石英玻璃是高纯度的非晶态二氧化硅，能透过紫外线，耐高温和化学侵蚀，适用于光学器件、电子工业与实验室设备。",
+    "kind": "模组简介简译",
+    "original": "Quartz glass is a high-purity, non-crystalline form of silicon dioxide (SiO2) known for its excellent optical properties, thermal stability, and chemical resistance. It is widely used in applications such as optics, electronics, and laboratory equipment due to its ability to transmit ultraviolet (UV) light and withstand high temperatures."
+  },
+  "quinine": {
+    "text": "奎宁的分离使其能被用为对抗霍乱急症最有效的药物。",
+    "kind": "原版简介"
+  },
+  "radar": {
+    "text": "雷达通过无线电波的反射及往返时间探测和定位物体，可用于飞机与船舶监视、导航和气象观测。",
+    "kind": "模组简介简译",
+    "original": "Radar is a technology that uses radio waves to detect and locate objects, such as aircraft or ships, by measuring the time it takes for the waves to bounce back after hitting the target. It is widely used in military and civilian applications for surveillance, navigation, and weather monitoring."
+  },
+  "radio": {
+    "text": "通过利用不可见的“波”，有可能跨过极远距离无线传输信息。",
+    "kind": "原版简介"
+  },
+  "railways": {
+    "text": "首条蒸汽动力铁路被建造用于运送乘客，之后才用于工业用途。这种高效而快捷的旅行手段很快使得运河系统变得过时落后，有时这甚至发生在刚刚花费巨资完成运河的数年后。",
+    "kind": "原版简介"
+  },
+  "rare_earths": {
+    "text": "稀土包含17种化学性质相似的元素，是电子工业、可再生能源和先进材料的重要原料。开采与加工过程也可能带来环境负担。",
+    "kind": "模组简介简译",
+    "original": "Rare earths are a group of 17 chemically similar elements that are essential for various high-tech applications, including electronics, renewable energy, and advanced materials. Their unique properties make them critical for modern technologies, but their extraction and processing can pose environmental challenges."
+  },
+  "rare_earths_advanced_purification": {
+    "text": "湿法冶金、浸出和溶剂萃取等技术能将有价值的矿物从矿石中分离出来，提高稀土产量和伴生矿物的回收率。",
+    "kind": "模组简介简译",
+    "original": "Rare earths purification techniques utilize advanced technologies such as hydrometallurgy, bioleaching, and solvent extraction to separate valuable minerals from ores, contributing to higher productivity and higer secundary mineral extraction."
+  },
+  "rationalism": {
+    "text": "理性主义是指知识通过理性获得而无需诉诸经验的哲学原理。",
+    "kind": "原版简介"
+  },
+  "realism": {
+    "text": "一种艺术运动，寻求正确反映现实，避免浪漫化或夸张主题，通常关注当代各阶层各职业人民的日常生活。",
+    "kind": "原版简介"
+  },
+  "reinforced_concrete": {
+    "text": "通过在混凝土内加入加固钢筋（加强筋），建筑结构可以利用到钢材的更高强度，而造价和成本只有适度提升。",
+    "kind": "原版简介"
+  },
+  "repeaters": {
+    "text": "连发器允许在换弹之间发射多发子弹，因而开火效率更高。",
+    "kind": "原版简介"
+  },
+  "rifling": {
+    "text": "膛线是指在枪管内蚀刻螺旋式沟槽的发明，可以使射弹因而旋转，从而提高准度。",
+    "kind": "原版简介"
+  },
+  "right_wing_populism": {
+    "text": "在全球市场、大规模迁徙和社交媒体兴起的时代，右翼民粹运动自称代表普通人对抗精英。民族主义、保护主义和对既有机构的不信任重塑了地方社区与中产阶级的政治立场。",
+    "kind": "模组简介简译",
+    "original": "In an age of global markets, mass migration and social media, new movements claim to speak for ordinary people against distant elites. Mixing nationalism, protectionism and distrust of institutions, right-wing populism reshapes the politics of provincial communities and the middle classes."
+  },
+  "rock_and_roll": {
+    "text": "20世纪五六十年代，摇滚乐将布鲁斯、福音音乐和乡村音乐融为一体。强烈的节奏和奔放的活力改变了青年文化，也冲击了传统社会规范。",
+    "kind": "模组简介简译",
+    "original": "A musical cultural explosion of the 50s/60s that combined elements of blues, gospel, and country. With its electrifying beat and raw energy, rock & roll transformed youth culture, challenging social conventions, and inspiring a global revolution in music."
+  },
+  "rocket_artillery": {
+    "text": "火箭炮使用火箭推进的弹药执行远程炮击。苏联的喀秋莎火箭炮是广为人知的早期例子。",
+    "kind": "模组简介简译",
+    "original": "Rocket artillery systems utilize rocket-propelled munitions to deliver explosive payloads over long distances with high accuracy. One of the first examples is the well known Russian Katyusha rocket launcher."
+  },
+  "rocketery": {
+    "text": "火箭技术的突破让动力更强、用途更广的军民用火箭成为可能，也开启了太空时代。",
+    "kind": "模组简介简译",
+    "original": "Ignite the space age with breakthroughs in rocketry, enabling the development of powerful and versatile rockets for both military and civilian applications."
+  },
+  "romanticism": {
+    "text": "一种赞扬情绪和想象的艺术运动，与写实和理性相对，常见于对自然和历史的描绘以及戏剧化、情绪化的宏大场景。",
+    "kind": "原版简介"
+  },
+  "rotary_valve_engine": {
+    "text": "旋转阀发动机是一种有着诸多改进的蒸汽机，例如可变气门正时。这些改进使其拥有相比标准的蒸汽机高得多的热效率。",
+    "kind": "原版简介"
+  },
+  "rubber_mastication": {
+    "text": "天然橡胶是一种奇怪的粘稠的物质，需要重度加工才能制造出适合工业用途的材料。",
+    "kind": "原版简介"
+  },
+  "rudimental_home_appliances": {
+    "text": "为20世纪40年代的家庭添置一批简易家用电器。",
+    "kind": "模组简介简译",
+    "original": "Rudimental home appliances for your 40s family house"
+  },
+  "satellites": {
+    "text": "人造卫星沿天体轨道运行，承担通信、导航、气象观测和科学研究等任务。",
+    "kind": "模组简介简译",
+    "original": "Satellites are artificial objects placed in orbit around celestial bodies, used for communication, navigation, weather monitoring, and scientific research."
+  },
+  "screw_frigate": {
+    "text": "螺旋桨蒸汽护卫舰应用了螺旋桨推进器技术来创造出更快的船只。",
+    "kind": "原版简介"
+  },
+  "sea_lane_strategies": {
+    "text": "通过将海军力量集中用于控制航线，就更易取得海军的主导地位。",
+    "kind": "原版简介"
+  },
+  "sea_water_desalination": {
+    "text": "海水淡化通过反渗透、蒸馏等方法除去盐分和杂质，为干旱和淡水紧缺地区提供饮用水。",
+    "kind": "模组简介简译",
+    "original": "Sea water desalination is the process of removing salt and impurities from seawater to produce fresh water, utilizing various technologies such as reverse osmosis and distillation. This method is crucial for providing potable water in arid regions and areas with limited freshwater resources."
+  },
+  "second_nuclear_reactor": {
+    "text": "1954年，苏联奥布宁斯克电站率先向民用电网输送核电，英国和美国随后跟进。不同反应堆设计在安全裕度、燃料效率和工程复杂度之间各有取舍。",
+    "kind": "模组简介简译",
+    "original": "The leap from experimental pile to commercial power station was neither quick nor easy. The Soviet Union's Obninsk plant became the first to feed nuclear electricity into a civilian grid in 1954, followed by Britain's Calder Hall in 1956 and America's Shippingport reactor in 1957. Second-generation reactor designs introduced pressurized water, boiling water, and gas-cooled configurations, each trading off safety margins, fuel efficiency, and engineering complexity."
+  },
+  "secure_market_transactions": {
+    "text": "贸易网络日益扩大，金融工具愈发复杂，防范欺诈和盗窃变得格外重要。加密技术、法律制度和清算机构共同保障资金转移的安全。",
+    "kind": "模组简介简译",
+    "original": "As trade networks expanded and financial instruments became more complex, the need to protect capital from fraud and theft grew exponentially. Secure market transactions rely on advanced encryption, legal frameworks, and clearinghouses to ensure that money changes hands without interception. The integrity of these systems is the invisible backbone of modern economies."
+  },
+  "selective_mineral_extraction": {
+    "text": "易采矿藏逐渐枯竭后，矿业开始更有选择地提取有价成分。浸出工艺和传感器分选提高了副产品的回收率，并减少了对周围岩层和生态环境的破坏。",
+    "kind": "模组简介简译",
+    "original": "As easily accessible mineral deposits are depleted, mining must evolve beyond brute-force excavation. Selective mineral extraction employs chemical leaching, biological agents, and advanced sensor-based sorting to target specific valuable elements while leaving the surrounding rock intact. This technique improves the yield of byproducts, reduces the need for rare earth metals and significantly reduces ecological devastation."
+  },
+  "self_propelled_torpedoes": {
+    "text": "传统“鱼雷”包括基础的水雷和安装在小型船只在水下伸出的桅杆上的爆炸物。现代鱼雷在这两种爆炸物的基础上做出了很大改进，与水雷相比，它可以移动，与杆式鱼雷相比，它移动靠的是自身动力。",
+    "kind": "原版简介"
+  },
+  "semi_automatic_rifle": {
+    "text": "半自动步枪每次射击后自动装填下一发，每扣动一次扳机发射一发。20世纪以来，以M1加兰德为代表的半自动步枪逐渐用于军警和民用领域。",
+    "kind": "模组简介简译",
+    "original": "Semi-automatic rifles are firearms that automatically reload after each shot but require a separate trigger pull for each round fired. This design allows for faster follow-up shots compared to manual-action rifles while maintaining greater accuracy and control than fully automatic firearms. This technology revolutionized the firearms industry since the 20s, with examples like the AVS-36 and the M1 Garand, which were widely used during World War II. Semi-automatic rifles are commonly used in military, law enforcement, and civilian applications."
+  },
+  "semiconductor": {
+    "text": "半导体的导电能力介于导体与绝缘体之间，适合在电子器件中控制电流。半导体电子技术的普及为集成电路铺平了道路。",
+    "kind": "模组简介简译",
+    "original": "Apart from the fact that the world will never become Fallout, the introduction of semiconductor-based electronics paved the way for integrated circuits. Semiconductors are materials that have electrical conductivity between that of a conductor and an insulator, making them ideal for controlling electrical current in electronic devices."
+  },
+  "sericulture": {
+    "text": "培育桑蚕以生产丝绸的技术，古老而受到严密保护。",
+    "kind": "原版简介"
+  },
+  "shaft_mining": {
+    "text": "通过竖直开挖到预想深度再延伸出其他矿道，并采用升降机系统来升降材料，有可能创造更有效率的矿井。",
+    "kind": "原版简介"
+  },
+  "shell_gun": {
+    "text": "霰弹炮因其弹药的性质而成为一种卓越的火炮。射弹本身可以爆炸，比起单块金属造成更多伤害。",
+    "kind": "原版简介"
+  },
+  "shift_work": {
+    "text": "工人轮班进出工作场所是一种良好的方式，这样在一天内保持的稳定生产流程比只延长一个班次的生产时长要长的多。",
+    "kind": "原版简介"
+  },
+  "silent_cinema": {
+    "text": "在同步录音技术普及以前，电影依靠画面、富有表现力的表演和字幕卡叙事，通常还有现场音乐伴奏。摄影机运动、灯光和剪辑的许多基本技法都形成于这一时期。",
+    "kind": "模组简介简译",
+    "original": "Before the advent of synchronized sound, cinema relied purely on silent films, which conveyed stories through visual storytelling, expressive acting, and title cards, usually accompanied by live music. Despite lacking dialogue, this era pioneered the foundational techniques of camera movement, lighting, and editing."
+  },
+  "silicon": {
+    "text": "硅是原子序数为14的半导体元素，在地壳中的含量仅次于氧。它的半导体性质使其成为电子器件、太阳能电池和计算机芯片的重要原料。",
+    "kind": "模组简介简译",
+    "original": "Silicon is a chemical element with the symbol Si and atomic number 14. It is a hard and brittle crystalline solid with a blue-grey metallic luster, and is a tetravalent metalloid and semiconductor. Silicon is the second most abundant element in the Earth's crust, after oxygen, and is widely used in the production of electronic devices, solar cells, and computer chips due to its excellent semiconductor properties."
+  },
+  "smart_appliances": {
+    "text": "联网电视、冰箱和温控器等家电可以通过手机或语音助手远程控制。它们还能学习使用偏好、实时报告状态并自动执行部分家务。",
+    "kind": "模组简介简译",
+    "original": "Smart appliances are household devices that are connected to the internet and can be controlled remotely via smartphones or voice assistants. Firsts examples include smart TVs, refrigerators, and thermostats, which offer enhanced convenience, energy efficiency, and integration with other smart home systems. These appliances can learn user preferences, provide real-time updates, and even perform tasks autonomously, making them an integral part of modern smart homes."
+  },
+  "smart_energy_grid": {
+    "text": "智能电网通过数字通信和智能电表实时监测发电、配电与用电，将可再生能源接入电网，改善供电效率和可靠性。",
+    "kind": "模组简介简译",
+    "original": "A smart energy grid is an advanced electrical grid that uses digital technology to monitor and manage the generation, distribution, and consumption of electricity in real-time. It enhances the efficiency, reliability, and sustainability of energy systems by integrating renewable energy sources, smart meters, and advanced communication technologies."
+  },
+  "smart_vehicles": {
+    "text": "自适应巡航、车道保持辅助和车间通信等技术提高了汽车的安全性和自动化程度，推动了自动驾驶的发展。",
+    "kind": "模组简介简译",
+    "original": "Smart vehicles are equipped with advanced technologies and systems that enhance safety, connectivity, and automation, enabling features such as adaptive cruise control, lane-keeping assistance, and vehicle-to-vehicle communication. They represent a significant step towards autonomous driving and improved transportation efficiency."
+  },
+  "smartphones": {
+    "text": "智能手机将电话和计算机的功能装入一台小巧的移动设备，能够上网、运行应用程序并播放多媒体内容。",
+    "kind": "模组简介简译",
+    "original": "Smartphones are advanced mobile devices that combine the functionality of a phone with computing capabilities, enabling internet access, applications, and multimedia features in a compact form."
+  },
+  "social_media": {
+    "text": "社交媒体让用户在网络平台上创作和分享内容、彼此交流，并围绕共同兴趣开展协作与社区活动。",
+    "kind": "模组简介简译",
+    "original": "Social media refers to online platforms and applications that enable users to create, share, and interact with content and each other, fostering communication, collaboration, and community engagement."
+  },
+  "socialdemocracy": {
+    "text": "社会民主主义在民主制度和市场经济的基础上，主张通过累进税、公共服务与劳动权利建设福利国家，促进社会公正和经济平等。",
+    "kind": "模组简介简译",
+    "original": "Social democracy is a political ideology that advocates for a balanced approach to governance, combining elements of socialism and capitalism. It emphasizes social justice, economic equality, and the welfare state while maintaining a commitment to democratic principles and market economies. Social democracies aim to create a fair and inclusive society through progressive taxation, public services, and labor rights."
+  },
+  "socialism": {
+    "text": "一种将阶级斗争视为历史推动力的政治运动，期望无产工人阶级在这场斗争中取得胜利。社会主义者相信，工人阶级的胜利将带来生产资料的社会公有制，并彻底终结阶级制度。",
+    "kind": "原版简介"
+  },
+  "software_development_paradigms": {
+    "text": "软件开发范式规定团队如何设计、开发和维护软件。瀑布式开发、敏捷开发和开发运维一体化等方法，分别从不同角度改善协作、效率与质量。",
+    "kind": "模组简介简译",
+    "original": "Software development paradigms are approaches and methodologies used in the design, development, and maintenance of software applications. They encompass various practices, such as agile, waterfall, and DevOps, to enhance collaboration, efficiency, and quality in software engineering."
+  },
+  "software_tech": {
+    "text": "软件由使计算设备执行特定任务的程序、数据和指令组成，包括系统软件、应用程序以及相关的编程工具。",
+    "kind": "模组简介简译",
+    "original": "Software refers to the collection of programs, data, and instructions that enable computers and devices to perform specific tasks. It encompasses various categories, including system software, application software, and programming languages, playing a crucial role in modern computing."
+  },
+  "space_rocketery": {
+    "text": "第二次世界大战期间火箭技术的发展激发了利用火箭探索太空的设想。V-2火箭的早期飞行为抵达太空和从高空拍摄地球开辟了道路。",
+    "kind": "模组简介简译",
+    "original": "Following the invention of rockets during World War II, the concept of using them for space exploration emerged, leading to the development of space rocketry. This field focuses on designing, building, and operating rockets and spacecraft for various missions. The V-2 rocket, developed by German engineer Wernher von Braun, became the first object to reach space and provided the first photo of Earth from space."
+  },
+  "standing_army": {
+    "text": "匆忙集结的民兵再也无法应对外交和国内动荡的复杂挑战。现代需要一支随时准备行动的军队。",
+    "kind": "原版简介"
+  },
+  "stealth_technology": {
+    "text": "隐身技术通过特殊外形和材料降低飞机及军用车辆的雷达与红外特征，使它们更难被发现。",
+    "kind": "模组简介简译",
+    "original": "Stealth technology refers to advanced design and materials used in military aircraft and vehicles to reduce their radar cross-section and infrared signature, enhancing their ability to evade detection."
+  },
+  "steam_donkey": {
+    "text": "通过将蒸汽动力应用于卷扬机，有可能取得同样等级的动力而无需同样的劳动量。",
+    "kind": "原版简介"
+  },
+  "steam_turbine": {
+    "text": "此涡轮机利用蒸汽动力驱动大型转子，产生巨大的能量，与工厂中的固定式机器和远洋船只的驱动发动机一样好。",
+    "kind": "原版简介"
+  },
+  "steel_frame_buildings": {
+    "text": "通过使用钢框架支撑整个建筑，有可能建造更高更结实的建筑。",
+    "kind": "原版简介"
+  },
+  "steel_railway_cars": {
+    "text": "钢制车厢允许火车更结实，并能装载更多重量。",
+    "kind": "原版简介"
+  },
+  "steelworking": {
+    "text": "千年来，钢的耐性一直受到广泛重视，但这种极其昂贵的铁合金的大规模生产一直很难掌握，直到最近。",
+    "kind": "原版简介"
+  },
+  "stock_exchange": {
+    "text": "证券交易所是现代市场经济的核心要素，在这个有组织的市场中，人们可以买卖股票和债券。",
+    "kind": "原版简介"
+  },
+  "stormtroopers": {
+    "text": "部队的训练和装备专为渗透而打造，在进攻敌后位置时成功率更高。",
+    "kind": "原版简介"
+  },
+  "submarine": {
+    "text": "潜艇是潜没入水中的船只，隐蔽性更高，有更强的战术能力。",
+    "kind": "原版简介"
+  },
+  "supermarket": {
+    "text": "玻璃纸、蜡纸盒、铝箔和罐头把散装商品变成便于堆放、运输和销售的密封包装。顾客无需等待店员逐件称重，自助商店和大众消费由此兴起。",
+    "kind": "模组简介简译",
+    "original": "Cellophane, waxed cartons, aluminium foil and the tin can turned loose goods into sealed, branded units that could be stacked, shipped and sold without a clerk weighing them out. Packaging lines filled and wrapped thousands of units an hour, and insulated wrappings kept chilled and frozen food safe from the factory to the shelf. Self-service stores such as Piggly Wiggly, opened in 1916, were built around these pre-packaged goods, and mass consumption followed."
+  },
+  "supersonic_aviation": {
+    "text": "超声速航空使飞机能够以超过音速的速度飞行，改变了航空旅行和军事行动的可能性。",
+    "kind": "模组简介简译",
+    "original": "Supersonic aviation refers to the technology and design of aircraft capable of flying faster than the speed of sound, revolutionizing air travel and military operations."
+  },
+  "synthetic_cosmetics": {
+    "text": "合成成分让美容和个人护理产品拥有更持久的效果、更好的质地以及更稳定的表现。",
+    "kind": "模组简介简译",
+    "original": "Beauty and personal care products formulated with chemically engineered ingredients, designed to enhance appearance and performance. These products often include advanced formulations that provide long-lasting effects, improved texture, and enhanced efficacy compared to traditional cosmetics."
+  },
+  "synthetic_fibres": {
+    "text": "塑料等新材料的出现推动了纺织业的突破。卡罗瑟斯于1935年制得的尼龙是早期代表，曾广泛用于军需品和长筒袜。",
+    "kind": "模组简介简译",
+    "original": "Synthetic Fibres mark a breakthrough by harnessing the power of advanced materials and the use of plastic for textiles. First example of synthetic material is Nylon, discovered in 1935 by Wallace Carothers and mostly used for military purposes and stockings."
+  },
+  "synthetic_pesticides": {
+    "text": "合成农药帮助农民防治害虫、杂草和病害，提高作物产量。健康风险、环境残留和抗药性问题也使合理使用与监管尤为重要。",
+    "kind": "模组简介简译",
+    "original": "Synthetic pesticides are chemically engineered substances used to control pests, weeds, and diseases in agriculture. They are designed to be more effective and targeted than traditional pesticides, reducing the need for excessive application and minimizing environmental impact. Synthetic pesticides play a crucial role in modern agriculture by enhancing crop yields, protecting food security, and managing pest resistance. However, their use also raises concerns about potential health risks, environmental contamination, and the development of pesticide-resistant pests. Therefore, responsible use and regulation of synthetic pesticides are essential to ensure their benefits while mitigating potential risks."
+  },
+  "targeted_immunotherapy": {
+    "text": "靶向免疫疗法通过调节特定免疫反应治疗癌症和自身免疫性疾病，力求减少对健康组织的损伤。人工智能也开始帮助研究人员识别潜在靶点。",
+    "kind": "模组简介简译",
+    "original": "Targeted immunotherapy is a customized approach to treating long-term dynamic pathologies, such as cancer, using small molecule-drugs and monoclonal antibodies to manipulate the immune system. By targeting specific molecules involved in the immune response, this therapy can enhance the body's natural defenses against diseases while minimizing damage to healthy tissues. Targeted immunotherapy has shown promising results in treating various types of autoimmune disorders, dramatically improving patient outcomes in many cases. In this aspect, machine learning and AI play a crucial role in identifying potential targets and optimizing treatment strategies."
+  },
+  "tech_bureaucracy": {
+    "text": "官僚体系是政府的机器，它的各个零件决定了国家运行的效率。",
+    "kind": "原版简介"
+  },
+  "telecommunications": {
+    "text": "从跨大西洋电缆、微波中继塔、通信卫星到遍布海底的全球光纤网，20世纪接连出现的通信突破让每一代设备都很快显得过时。",
+    "kind": "模组简介简译",
+    "original": "The twentieth century saw an extraordinary cascade of breakthroughs on this front: transatlantic cables, microwave relay towers, communication satellites, and finally the global fiber network that girdles the ocean floor. Each generation of technology made the previous one seem quaint."
+  },
+  "telephone": {
+    "text": "电话使远距离通信成为可能，从而使信息在全球传播得更快。",
+    "kind": "原版简介"
+  },
+  "theiler_microbiology_tech": {
+    "text": "早在17世纪，人们就借助显微镜观察微生物。到了19世纪，医学进步和显微镜技术的改良使微生物学发展成一门独立学科，深刻改变了日常生活。",
+    "kind": "模组简介简译",
+    "original": "Microbiological examinations had been carried out with the first microscopes since the 17th century, but it was only with the medical advances of the 19th century and the improvement of microscope technology that a new branch of biological-medical research emerged that fundamentally changed many areas of everyday life."
+  },
+  "thermal_cracking": {
+    "text": "汽车工业兴起后，原油中天然含有的轻质燃料难以满足需求。热裂化将价值较低的重质油转化为较轻的燃料，改变了炼油业的经济性。",
+    "kind": "模组简介简译",
+    "original": "As the automotive industry boomed, the demand for gasoline and diesel vastly outpaced the natural amount found in crude oil. Thermal cracking solves this by applying extreme heat and pressure to heavy, low-value oil fractions, literally shattering their large hydrocarbon molecules into smaller, highly sought-after fuels. First patented by Vladimir Shukhov in 1891, it revolutionized refinery economics."
+  },
+  "third_nuclear_reactor": {
+    "text": "切尔诺贝利事故之后，核电行业更加重视安全与效率。第三代反应堆改进了安全设施、燃料技术和运行效率，提高了发电可靠性。",
+    "kind": "模组简介简译",
+    "original": "After Chernobyl, the nuclear industry has made significant advancements in safety and efficiency, leading to the development of Generation III nuclear reactors. These reactors incorporate improved safety features, advanced fuel technology, and enhanced operational efficiency, making them a more reliable and sustainable option for nuclear power generation."
+  },
+  "threshing_machine": {
+    "text": "蒸汽驱动的脱粒机免去了打谷的体力劳动，使农业更有效率许多。",
+    "kind": "原版简介"
+  },
+  "transnational_activism": {
+    "text": "不同国家的活动人士联合起来，同时向多国政府和企业施加舆论压力。反种族隔离、禁用地雷与环境保护运动都展现了跨国倡议网络的力量。",
+    "kind": "模组简介简译",
+    "original": "When activists from different countries began coordinating across borders, they discovered that moral pressure applied simultaneously in multiple capitals could achieve what diplomacy alone could not. The anti-apartheid movement, the campaign to ban landmines, and the environmental protests of the late twentieth century all demonstrated the power of transnational advocacy networks. Organizations like Amnesty International and Greenpeace built global memberships and media strategies that could shame governments and corporations into action, proving that in an interconnected world, sovereignty is no longer a shield against international public opinion."
+  },
+  "trench_works": {
+    "text": "通过为士兵配备适当的工具，他们可以轻松建造坚固的防御工事。",
+    "kind": "原版简介"
+  },
+  "triage": {
+    "text": "通过根据伤势严重程度及其复原可能性来治疗伤者，有可能打造更有效的急救体系。",
+    "kind": "原版简介"
+  },
+  "tv_color": {
+    "text": "1951年，哥伦比亚广播公司推出商业彩色电视制式，随后被兼容黑白电视机的制式取代。到60年代末，越南战争和阿波罗登月的电视画面让千家万户都能目睹世界大事。",
+    "kind": "模组简介简译",
+    "original": "Black-and-white television was already a marvel, but the addition of color transformed it into an irresistible window on the world. The first commercially licensed color broadcast system, developed by CBS, debuted in 1951, only to be quickly superseded by RCA's compatible system, which could be received on existing black-and-white sets. Color adoption was slow at first; sets were expensive and programming limited. But by the late 1960s, the vivid images of the Vietnam War and the Apollo moon landings in full color demonstrated that television had become not just entertainment, but the defining medium of the modern age."
+  },
+  "urban_planning": {
+    "text": "在建设前就规划好城市的布局，而非让其野蛮地自然发展，我们才能打造更有效率的生活空间。",
+    "kind": "原版简介"
+  },
+  "urban_sustainability": {
+    "text": "城市可持续发展要求在满足当代居民需要的同时，为后代保留发展空间，在环境保护、社会公平、经济可行性和资源利用之间取得平衡。",
+    "kind": "模组简介简译",
+    "original": "Urban sustainability refers to the development and management of cities in a way that meets the needs of the present without compromising the ability of future generations to meet their own needs. It encompasses various aspects, including environmental protection, social equity, economic viability, and efficient resource use. Urban sustainability aims to create resilient and livable urban environments that promote the well-being of all residents while minimizing negative impacts on the environment."
+  },
+  "urbanization": {
+    "text": "随着越来越多的人从乡村搬到城市生活，他们的生活方式也注定会改变。",
+    "kind": "原版简介"
+  },
+  "user_interface": {
+    "text": "早年操作计算机要送入穿孔卡片，然后等待结果。20世纪70年代，施乐帕洛阿尔托研究中心发展出窗口、图标、菜单和指点设备组成的图形界面，普通人也能很快学会操作。",
+    "kind": "模组简介简译",
+    "original": "In the early days of computing, talking to a machine meant feeding it punched cards and waiting... like this. The revolution began at Xerox PARC in the 1970s, where researchers developed the graphical user interface: windows, icons, menus, and a pointing device. The GUI transformed computers from the exclusive domain of trained operators into tools that anyone could learn in an afternoon."
+  },
+  "vaccination_campaigns": {
+    "text": "大规模疫苗接种旨在减少传染病传播。世界卫生组织领导的天花根除计划取得成功，1980年世界正式宣布消灭天花。",
+    "kind": "模组简介简译",
+    "original": "To reduce the spread of infectious diseases, vaccination campaigns aim to immunize large populations and drastically reduce disease mutation. The first successful vaccination campaign was the smallpox eradication program led by the World Health Organization, which culminated in the declaration of smallpox eradication in 1980."
+  },
+  "vacuum_canning": {
+    "text": "真空装罐是用真空来封锁罐头以更长久保存内容物的方法。",
+    "kind": "原版简介"
+  },
+  "vacuum_distillation": {
+    "text": "常压下，重质油在沸腾前就可能受热分解。降低蒸馏塔内的压力能够降低沸点，从残油中分离出更多重油和润滑油原料。",
+    "kind": "模组简介简译",
+    "original": "Normal oil distillation has its limits if we want to produce heavy oil derivatives. Infact, heating heavy oil fractions too much causes them to thermally degrade or 'crack' prematurely. By lowering the pressure inside the distillation column to create a vacuum, the boiling points of these heavy components are drastically reduced. This allows refineries to safely produce and extract much more quantities of heavy oil and lubricants from the residue."
+  },
+  "verrier_astro_physics_tech": {
+    "text": "天体物理学运用物理学和化学研究天体与天文现象。除了天体的位置和运动，它尤其关心天体的组成与本性。",
+    "kind": "模组简介简译",
+    "original": "Astrophysics is a science that employs the methods and principles of physics and chemistry in the study of astronomical objects and phenomena. As one of the founders of the discipline, James Keeler, said, Astrophysics 'seeks to ascertain the nature of the heavenly bodies, rather than their positions or motions in space - what they are, rather than where they are'."
+  },
+  "verrier_astronomy_tech": {
+    "text": "18至19世纪，欧拉、克莱罗和达朗贝尔对三体问题的研究改善了月球与行星运动的预测。拉格朗日和拉普拉斯进一步发展这些方法，使人们能根据摄动估算天体质量。",
+    "kind": "模组简介简译",
+    "original": "During the 18-19th centuries, the study of the three-body problem by Leonhard Euler, Alexis Claude Clairaut, and Jean le Rond d'Alembert led to more accurate predictions about the motions of the Moon and planets. This work was further refined by Joseph-Louis Lagrange and Pierre Simon Laplace, allowing the masses of the planets and moons to be estimated from their perturbations."
+  },
+  "verrier_chemistry_tech": {
+    "text": "伏打电堆的发明推动了戴维和贝采利乌斯对化合物电化学性质的研究。按原子量排列元素的尝试和纽兰兹的早期分类表，也为现代元素周期表铺平了道路。",
+    "kind": "模组简介简译",
+    "original": "The development of the electrochemical theory of chemical combinations occurred in the early 19th century as the result of the work of two scientists in particular, Jöns Jacob Berzelius and Humphry Davy, made possible by the prior invention of the voltaic pile by Alessandro Volta. ritish William Prout first proposed ordering all the elements by their atomic weight as all atoms had a weight that was an exact multiple of the atomic weight of hydrogen. J.A.R. Newlands devised an early table of elements, which was then developed into the modern periodic table of elements."
+  },
+  "verrier_electromagnetism_tech": {
+    "text": "1864年，麦克斯韦提出光的电磁理论，预言电磁波能在空间传播。后来的实验验证了这一预言，并推动了19世纪末无线电技术的发展。",
+    "kind": "模组简介简译",
+    "original": "In 1864 James Clerk Maxwell of Edinburgh announced his electromagnetic theory of light, which was perhaps the greatest single step in the world's knowledge of electricity. Maxwell's electromagnetic theory of light obviously involved the existence of electric waves in free space, and his followers set themselves the task of experimentally demonstrating the truth of the theory. The discovery of electromagnetic waves in space led to the development of radio in the closing years of the 19th century."
+  },
+  "verrier_modern_physics_tech": {
+    "text": "20世纪初，量子力学、狭义相对论与广义相对论相继发展，使物理学能够解释接近光速、原子尺度和极高能量下的现象。",
+    "kind": "模组简介简译",
+    "original": "Modern physics is a branch of physics that developed in the early 20th century. Notable branches of modern physics include quantum mechanics, special relativity and general relativity. It is concerned with extreme conditions, such as high velocities that are comparable to the speed of light, small distances comparable to the atomic radius, and very high energies."
+  },
+  "verrier_nuclear_physics_tech": {
+    "text": "核物理学研究原子核的结构与行为，通过理论和实验解释放射性、散射与核反应，为核裂变和核聚变技术提供科学基础。",
+    "kind": "模组简介简译",
+    "original": "Nuclear physics is the branch of physics that deals with the structure and behavior of atomic nuclei. Nuclear physics deals with the elucidation of the nuclear structure, i.e. the details of the structure of the atomic nuclei and their reactions. For this purpose, for example, spontaneous transformations of nuclei (radioactivity), scattering processes on nuclei and reactions with nuclei are investigated experimentally and theoretically. Technologies based on nuclear fission and nuclear fusion are based on nuclear physics research."
+  },
+  "verrier_physics_tech": {
+    "text": "近代科学家用实验和定量方法寻找自然规律。从哥白尼的日心说、开普勒的行星运动定律和伽利略的望远镜观测，到牛顿的运动定律与万有引力，经典物理学逐渐成形。",
+    "kind": "模组简介简译",
+    "original": "Physics became a separate science when early modern Europeans used experimental and quantitative methods to discover what are now considered to be the laws of physics. Major developments in this period include the replacement of the geocentric model of the Solar System with the heliocentric Copernican model, the laws governing the motion of planetary bodies (determined by Kepler between 1609 and 1619), Galileo's pioneering work on telescopes and observational astronomy in the 16th and 17th Centuries, and Isaac Newton's discovery and unification of the laws of motion and universal gravitation (that would come to bear his name)."
+  },
+  "vertical_farming": {
+    "text": "垂直农业把作物分层种植在立体设施中，结合可控环境技术提高空间利用率，并减少耕地和用水需求。",
+    "kind": "模组简介简译",
+    "original": "Vertical farming is a modern agricultural practice that involves growing crops in vertically stacked layers or structures, often incorporating controlled environment agriculture (CEA) techniques. This method maximizes space efficiency and can significantly reduce the land and water needed for traditional farming."
+  },
+  "videogames": {
+    "text": "电子游戏将交互操作、叙事与图像结合起来。从游戏机和个人电脑到移动设备，多种类型的游戏共同塑造了现代娱乐文化。",
+    "kind": "模组简介简译",
+    "original": "Video games are interactive digital entertainment experiences that engage players through gameplay, storytelling, and immersive graphics. They encompass various genres and platforms, from console and PC games to mobile applications, shaping modern entertainment culture."
+  },
+  "vikelas_international_sports_tech": {
+    "text": "体育竞赛从国内走向国际，催生了统一规则和协调各国赛事的联合会与委员会。奥林匹克运动会和国际奥委会是这一进程的代表。",
+    "kind": "模组简介简译",
+    "original": "The popularity of sporting competitions spread first nationally, then internationally. To better regulate competitions between nations, international committees, federations, and rules were needed. The Olympic Games and the IOC are the most prominent figures in this development."
+  },
+  "vikelas_streamliners_tech": {
+    "text": "流线型列车将空气动力学用于地面交通，以水滴形车身降低阻力、节省燃料并提高速度。20世纪30年代，这种装饰艺术风格的列车成为现代、豪华与进步的象征。",
+    "kind": "模组简介简译",
+    "original": "Born from the application of aerodynamics to terrestrial transport, streamliner trains marked a dramatic departure from the clunky aesthetics of early steam locomotives. Characterized by their sleek, teardrop-shaped Art Deco designs, these trains reduced drag to achieve higher speeds with less fuel. Popularized in the 1930s, they symbolized modernity, luxury, and the pursuit of progress."
+  },
+  "virtual_reality": {
+    "text": "虚拟现实让人置身可交互的数字环境，可用于游戏、培训、教育和治疗。它对人类认知与社会交往的长期影响仍有待研究。",
+    "kind": "模组简介简译",
+    "original": "Virtual reality (VR) are not just for gaming and entertainment, but also for training, education, and even therapy. VR technology creates immersive digital environments that can simulate buildings, activities, real-world experiences or entirely new worlds, allowing users to interact with and explore these environments in a way that feels natural and intuitive. Many questions remain about the long-term effects of VR on human cognition and social interaction, but its potential to transform human interaction and experience, is undeniable."
+  },
+  "vulcanization": {
+    "text": "在制衣业中应用橡胶有着诸如防水和弹性等优势，但橡胶也会在寒冷天气中发脆和在炎热天气中变黏。硫化是将橡胶与硫磺混合加热的工艺，可使橡胶更耐用并在生产后保持其形状。",
+    "kind": "原版简介"
+  },
+  "war_propaganda": {
+    "text": "说服国民为了胜利投入时间、资源和鲜血，这本身就是一个完整的工作领域。",
+    "kind": "原版简介"
+  },
+  "wargaming": {
+    "text": "通过模仿想象中的战争场景并操练战略，有可能提升军官的战斗力。",
+    "kind": "原版简介"
+  },
+  "watertube_boiler": {
+    "text": "水管锅炉是对原有锅炉的一项改进，通过将水注入一系列的细管中进行加热，可提升加热的速率以及热效率。",
+    "kind": "原版简介"
+  },
+  "wide_body_airliners": {
+    "text": "宽体客机采用双通道机身和大涵道比涡扇发动机，一次就能运送数百名乘客或大量货物跨越大洋，降低了远程航空运输的成本。",
+    "kind": "模组简介简译",
+    "original": "Twin-aisle airframes powered by high-bypass turbofans made mass air travel and long-haul air freight economical, carrying hundreds of passengers or large cargo loads across oceans on a single flight."
+  },
+  "wind_turbines": {
+    "text": "风机将风的动能转化为机械能，再由发电机转成电能，为可再生能源供电提供了重要来源。",
+    "kind": "模组简介简译",
+    "original": "Wind turbines are devices that convert the kinetic energy of wind into mechanical energy, which can then be transformed into electricity. They play a crucial role in renewable energy generation, contributing to a more sustainable and environmentally friendly power supply."
+  },
+  "wireless_broadband_networks": {
+    "text": "从家庭无线网络到一代代移动通信系统，宽带和无线网络依靠光纤等大容量传输设施，为通信、娱乐与商业活动提供高速接入。",
+    "kind": "模组简介简译",
+    "original": "Broadband and wireless networks together form the backbone of modern digital communication. They rely on high-capacity transmission technologies, such as fiber optics and advanced wireless systems, to deliver fast and reliable internet access. From home connections with Wi-Fi routers and modems to mobile devices connected through generations of wireless standards (1G to 5G), this integrated infrastructure enables seamless communication, entertainment, and business activities across the globe."
+  },
+  "zeppelins": {
+    "text": "飞艇，一种比空气还轻的刚性飞行器，可以将货物和乘客运载到云层之上，飞越陆地和海洋上的障碍。",
+    "kind": "原版简介"
+  }
+}

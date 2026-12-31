@@ -1,0 +1,15 @@
+﻿参数ID,数值,来源文件,来源行
+ztr_patent_leader_weight,0.5,common/script_values/ztr_patent_values.txt,4
+ztr_patent_company_weight,0.05,common/script_values/ztr_patent_values.txt,6
+ztr_patent_health_weight,0.2,common/script_values/ztr_patent_values.txt,8
+ztr_patent_scale,0.05,common/script_values/ztr_patent_values.txt,10
+ztr_patent_no_center_mult,0.9,common/script_values/ztr_patent_values.txt,12
+ztr_patent_rca_alpha,1,common/script_values/ztr_patent_values.txt,14
+ztr_patent_rca_min,0.25,common/script_values/ztr_patent_values.txt,16
+ztr_patent_rca_max,2,common/script_values/ztr_patent_values.txt,18
+ztr_patent_position_bonus,50,common/script_values/ztr_patent_values.txt,20
+ztr_patent_position_exponent,0.75,common/script_values/ztr_patent_values.txt,22
+ztr_patent_bonus_cap,4,common/script_values/ztr_patent_values.txt,24
+ztr_patent_ai_weight,1,common/script_values/ztr_patent_values.txt,26
+ztr_patent_war_mult,2,common/script_values/ztr_patent_values.txt,28
+ztr_patent_war_leader_share,0.03,common/script_values/ztr_patent_values.txt,30

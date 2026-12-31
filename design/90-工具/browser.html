@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>设定资料库 · Victoria 3</title>
+<style>
+:root{color-scheme:light;--ink:#273832;--muted:#6b756f;--line:#dcded5;--teal:#1b6157;--tan:#886025;--paper:#faf9f4;--white:#fffefa;--code:Consolas,"SFMono-Regular",monospace;--serif:Cambria,"Songti SC",SimSun,serif}
+*{box-sizing:border-box;scrollbar-width:thin;scrollbar-color:#bfc9bf transparent}
+body{margin:0;height:100dvh;overflow:hidden;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font:14px/1.55 "Segoe UI","Microsoft YaHei UI","Microsoft YaHei",sans-serif}
+button,input,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button{background:transparent;border:0;padding:0;text-align:left}
+button:disabled{opacity:.4;cursor:auto}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #bd8e40;outline-offset:-2px}
+button:not(:disabled):hover{color:var(--teal);background:#e3ece4}
+h1,h2,h3,p{margin:0}h1{font:700 22px var(--serif);letter-spacing:.1em;color:#fff7df}
+header{height:72px;padding:0 24px;gap:17px;display:flex;align-items:center;background:#153a35;border-bottom:3px solid #b1955f;color:#eee6cc;flex:none}
+header svg{width:32px;color:#dfc089;flex:none}
+header b{color:#c6b486;font:14px Georgia;letter-spacing:.04em;border-left:1px solid #6a795e;padding-left:18px}
+#stat{margin-left:auto;font-size:13px;color:#c9d9cf}
+#stat em{font:19px Georgia;color:#f2dfb0;padding:0 4px}
+header small{letter-spacing:.12em;color:#d2ba89;padding:3px 8px;border:1px solid #6a795e;border-radius:3px}
+main{display:grid;grid-template-columns:clamp(206px,17.5vw,265px) clamp(296px,27.5vw,460px) minmax(0,1fr);min-height:0;flex:1}
+nav,section,article{display:flex;min-height:0;flex-direction:column;min-width:0}
+nav{background:#f0f0e7}
+nav,section{border-right:1px solid var(--line)}
+section{background:var(--white)}
+.panel{overflow:auto;overscroll-behavior:contain;min-height:0;flex:1}
+.nhead,#crumb{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px;min-height:52px}
+.nhead b,#crumb b{font-weight:600}
+#crumb{padding-inline:22px;background:#f2f2eb;flex-wrap:wrap;gap:6px}
+#crumb span{color:var(--muted);font-size:13px}
+#crumb b{margin-right:auto}
+#crumb button,.back,.mini{border:1px solid #ced6ca;border-radius:4px;color:#486058;font-size:12px;padding:3px 8px}
+#tree{padding:8px 0 25px}
+#tree button{display:flex;width:100%;align-items:center;gap:7px;padding:8px 12px;font-size:13px;min-height:37px}
+#tree button.group{font-weight:600;padding:11px 12px}
+#tree button.child{padding-left:34px;color:#536358;background:#f7f7ef}
+#tree .child:hover{background:#e1e9df}
+#tree button.active{color:#134d43;background:#d9e7dd;box-shadow:inset 3px 0 var(--teal);font-weight:600}
+#tree button.open{color:#145446}
+#tree small,.push{margin-left:auto}
+#tree small{font:12px var(--code);color:#68786e}
+#tree i{font:12px var(--code);color:#976b30}
+#tree .group i{width:17px}
+#tree .group{border-top:1px solid #dedfd4}
+#tree .group:before{content:'›';width:8px;font:17px Georgia;color:#82775e}
+#tree .group.open:before{transform:rotate(90deg)}
+#filters{padding:14px 15px 11px;border-bottom:1px solid var(--line)}
+#header2,.row,.strip,.itemtop,.actions{display:flex;align-items:center;gap:8px}
+#header2{justify-content:space-between;margin-bottom:12px}
+#header2 h2{font-size:17px}
+small,.note,#page{font-size:12px;color:var(--muted)}
+#search{min-width:0;flex:1;width:100%;border:1px solid #bfcbbd;padding:7px 10px;background:#fbfbf8;border-radius:4px}
+select{width:100%;margin-top:9px;border:1px solid #ced4cb;padding:5px 7px;background:white;border-radius:4px}
+label{display:inline-flex;gap:4px;align-items:center;white-space:nowrap;font-size:12px;color:#4c675d}
+input[type=checkbox]{margin:0;accent-color:var(--teal)}
+#list button{padding:12px 15px;width:100%;display:block;border-bottom:1px solid #e5e6dc}
+#list button.active{box-shadow:inset 3px 0 var(--teal);background:#e1eee7}
+.itemtop{justify-content:space-between;font-size:14px;line-height:1.45}
+.itemtop b{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:600}
+code,.mono,pre{font:13px/1.6 var(--code)}
+#list code{display:block;color:#68776d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px;font-size:12px}
+#list .tag{max-width:102px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tag{padding:2px 6px;display:inline-flex;align-items:center;background:#e2ebe7;color:#255447;border-radius:3px;font-size:11px;flex-shrink:0;line-height:1.6}
+.tag.tr{background:#f5e8ce;color:#805416}
+.tag.old{background:#eee2d9;color:#945038}
+.tag.dict{background:#e6eaf2;color:#4c5f82}
+#page{padding:11px 12px;justify-content:space-between;border-top:1px solid var(--line)}
+#page button,#page select{font-size:12px;padding:4px 8px;border:1px solid #c9d0c7;border-radius:4px;background:#f8f9f5;min-width:32px;text-align:center}
+#page select{width:auto;margin:0;max-width:85px}
+#detail{padding:18px 23px 38px;overflow-wrap:anywhere}
+#detail h2{font-size:23px;line-height:1.45}
+.itemtitle{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.idline{display:flex;gap:9px;align-items:center;margin:5px 0 10px;color:#55665e}
+.idline button{flex:none}
+.source{font-size:12px;line-height:1.65;color:#6b7167}
+.source code{font-size:12px}
+.operation{color:var(--tan);font:12px var(--code)}
+.strip{margin:18px 0 13px;border-bottom:1px solid #c6cec3;gap:18px;flex-wrap:wrap}
+.strip button{padding:8px 1px 9px;color:#627167;font-size:14px;white-space:nowrap}
+.strip button.active{box-shadow:inset 0 -3px var(--teal);color:var(--teal);font-weight:600}
+.strip button small{font:12px var(--code);margin-left:5px}
+table{border-collapse:collapse;table-layout:fixed;width:100%;font-size:13px;background:var(--white);margin:10px 0 16px;text-align:left}
+td,th{padding:8px 11px;border:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+th{font-size:12px;color:#41584d;background:#edf0e8;font-weight:600}
+td:first-child{color:#52635b}
+td .field{font-weight:600;display:block;color:#2b5148}
+td .field+code{font-size:11px;color:#78827c}
+td.different{background:#faf1df}
+td code{font-size:12px}
+p.note{margin:10px 0;line-height:1.75}
+summary{cursor:pointer;color:var(--teal);font-size:13px}
+summary:hover{color:#8c5e21}
+pre{max-height:42vh;overflow:auto;margin:9px 0;white-space:pre-wrap;word-break:break-word;border:1px solid var(--line);padding:10px;background:#f4f6ef;color:#254a3f}
+.related{width:100%;display:grid;grid-template-columns:minmax(95px,26%) 1fr auto;align-items:center;text-align:left;gap:9px;padding:10px;border-bottom:1px solid #dbe0d5;font-size:13px}
+.related span{min-width:0}
+.related code{display:block;font-size:12px;color:#748179}
+.related i{font-style:normal;color:#8b652e;font-size:12px}
+.related em{font-style:normal;display:block;font-size:12px;color:#758579}
+.empty{text-align:center;color:var(--muted);padding:40px 18px;font-size:13px;line-height:2}
+.empty button{display:block;color:var(--teal);margin:7px auto;text-decoration:underline}
+.actions{flex-wrap:wrap;margin-bottom:10px}
+.actions button{border:1px solid #c6cfc3;border-radius:4px;padding:6px 9px;font-size:12px;color:#35594d}
+.actions .active{background:#d9e7dd}
+#mobile{display:none}
+#status{position:fixed;inset:0;background:#f4f3eb;color:#1c544b;display:grid;justify-items:center;align-content:center;gap:16px;padding:26px}
+#status p{max-width:600px}
+#status[hidden]{display:none}
+@media(max-width:1060px){main{grid-template-columns:194px 284px minmax(0,1fr)}header b{display:none}#detail{padding:16px}#crumb{padding:12px}.strip{gap:10px}}
+@media(max-width:885px){
+header{height:53px;padding:0 12px;gap:7px}h1{font-size:18px}header svg{width:25px}header small,header b{display:none}
+#stat,#stat em{font-size:12px}
+#mobile{display:flex;border-bottom:1px solid var(--line);background:white}
+#mobile button{flex:1;padding:10px;font-size:13px;text-align:center;color:#385950}
+#mobile .active{box-shadow:inset 0 -3px var(--teal);font-weight:600}
+main{display:flex}nav,section,article{display:none;height:100%}
+main[data-pane=nav] nav,main[data-pane=list] section,main[data-pane=detail] article{display:flex}
+#detail{padding:14px 12px}#detail h2{font-size:19px}
+#crumb{padding:8px 12px}#crumb span{font-size:12px}
+td,th{padding:7px}.strip{gap:10px}.strip button{font-size:13px}
+}
+</style>
+<header><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 6q8-2 15 3 7-5 15-3v23q-8-2-15 3-7-5-15-3zM18 9v23M7 11l7 2m-7 3 7 2m-7 3 7 2m15-12-7 2m7 3-7 2m7 3-7 2"/></svg><h1>设定资料库</h1><b>VICTORIA 3　 /　 TECH &amp; RES</b><div id="stat"></div><small>离线只读</small></header>
+<div id="mobile"><button data-pane="nav">分类目录</button><button data-pane="list">检索条目</button><button data-pane="detail">条目详情</button></div>
+<main data-pane="list" id="main">
+<nav><div class="nhead"><b>分类目录</b><small class="push" id="kindCount"></small></div><div id="tree" class="panel"></div></nav>
+<section><div id="filters"><div id="header2"><h2 id="title">检索条目</h2><small id="total"></small></div>
+<div class="row"><input type="search" id="search" aria-label="条目检索" autocomplete="off" placeholder="中文、英文或 ID"><label><input type="checkbox" id="global" checked>跨分类</label></div>
+<select id="layer" aria-label="来源层"></select></div>
+<div id="list" class="panel"></div><div id="page" class="row"></div></section>
+<article><div id="crumb"></div><div id="detail" class="panel"></div></article>
+</main>
+<div id="status" role="status"><strong>正在读取离线资料…</strong><p>首次打开需要解压本页内嵌的数据。</p></div>
+<script id="pack" type="application/octet-stream">__PAYLOAD__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>n.toLocaleString('zh-CN'),label=s=>String(s??'').replace(/^\d+[-.、 ]*/,'');
+const typeName=k=>label(types[k]?.[1]||k);
+const key=(k,id)=>k+'\0'+id;
+const ids=new Map(),totals=new Map(),out=new Map(),inc=new Map(),families=new Map(),opened=new Set();
+const size=60,trail=[];
+let records,types,edges,words,shown=[],kind='',idx=-1,tab='fields',page=0,timer,relLimit=100;
+const localName={name:'名称',id:'标识',key:'键名',zh:'中文名',en:'英文名',type:'类型',category:'分类',era:'科技时代',technology_cost:'时代科技成本',prereqs:'前置',unlocks:'解锁',unlocking_technologies:'解锁所需科技',unlocking_laws:'解锁法律',ai_weight:'AI 权重',potential:'潜在条件',possible:'当前条件',building_group:'建筑组',production_method_groups:'生产方式组',production_methods:'生产方式',goods:'商品／需求',modifier:'修正',modifiers:'修正项',cost:'基础成本或价格',tradeable:'可贸易',local:'本地商品',price:'价格',traded_quantity:'交易数量',wage_weight:'工资权重',qualifications:'资质',qualifications_desc:'资质说明',wealth:'财富',group:'所属组',entry:'条目',default:'默认值',default_zh:'默认项',entries:'替代条目',buildings:'建筑',technology:'科技',input:'投入',output:'产出',employment:'就业',path:'路径',source:'来源',building_modifiers:'建筑修正',on_researched:'研究完成效果',construction_points:'建设点',required_construction:'建设需求',texture:'图标路径',description:'说明',ai_value:'AI 评价值',on_actions:'触发时机',effect:'效果',trigger:'触发条件'};
+function tag(layer){return '<span class="tag '+({'Tech & Res':'tr','旧版参照':'old','脚本字典':'dict'}[layer]||'')+'">'+esc(layer)+'</span>'}
+function group(map,id,item){if(!map.has(id))map.set(id,[]);map.get(id).push(item)}
+function setPane(name){$('main').dataset.pane=name;document.querySelectorAll('#mobile button').forEach(b=>b.classList.toggle('active',b.dataset.pane===name))}
+function option(value,s){return '<option value="'+esc(value)+'">'+esc(s)+'</option>'}
+function summary(r){return [r.name,r.id,r.en,r.fields?.en,r.fields?.zh,r.fields?.name,r.operation,r.path,r.kind,typeName(r.kind)].filter(x=>typeof x==='string').join(' ').toLowerCase()}
+function renderTree(){
+ const counts=totals.get($('layer').value)||totals.get('');
+ let buf='<button data-kind="" class="'+(!kind?'active':'')+'">全部分类<small>'+fmt([...counts.values()].reduce((a,b)=>a+b,0))+'</small></button>';
+ for(const [name,group] of families){
+  const n=group.reduce((s,k)=>s+(counts.get(k)||0),0);
+  buf+='<button class="group '+(opened.has(name)?'open':'')+'" data-family="'+esc(name)+'" aria-expanded="'+opened.has(name)+'"><i>'+esc(name.slice(0,2))+'</i>'+esc(label(name))+'<small>'+fmt(n)+'</small></button>';
+  if(opened.has(name))for(const k of group){
+   buf+='<button data-kind="'+esc(k)+'" class="child '+(kind===k?'active':'')+'">'+esc(typeName(k))+'<small>'+fmt(counts.get(k)||0)+'</small></button>';
+  }
+ }
+ $('tree').innerHTML=buf;
+}
+function remember(){if(idx<0)return;trail.push({kind,idx,tab,q:$('search').value,l:$('layer').value,g:$('global').checked,dy:$('detail').scrollTop,ly:$('list').scrollTop});if(trail.length>80)trail.shift()}
+function refresh(restore=-1){
+ clearTimeout(timer);const q=$('search').value.trim().toLowerCase(),layer=$('layer').value,filter=q&&$('global').checked?'':kind;
+ const parts=q.split(/\s+/).filter(Boolean);
+ shown=[];
+ for(let j=0;j<records.length;j++){const r=records[j];if((!filter||r.kind===filter)&&(!layer||r.layer===layer)&&parts.every(t=>words[j].includes(t)))shown.push(j)}
+ if(q){const rank=i=>{const r=records[i];return String(r.id).toLowerCase()===q||r.name===q?0:([r.id,r.name,r.en].some(v=>String(v||'').toLowerCase().startsWith(q))?1:2)};shown.sort((a,b)=>rank(a)-rank(b))}
+ const pos=Math.max(0,shown.indexOf(restore));page=Math.floor(pos/size);idx=shown[pos]??-1;tab='fields';relLimit=100;
+ $('title').textContent=filter?typeName(filter):'全部分类';$('total').textContent=fmt(shown.length)+' 条';
+ renderTree();renderList();renderDetail()
+}
+function renderList(keep=false){
+ const last=Math.ceil(shown.length/size);
+ $('list').innerHTML=shown.slice(page*size,(page+1)*size).map(i=>{
+  const r=records[i];return '<button data-i="'+i+'" class="'+(i===idx?'active':'')+'"><span class="itemtop"><b title="'+esc(r.name)+'">'+esc(r.name||r.id)+'</b>'+tag(r.layer)+'</span><code>'+esc((!kind||$('search').value&&$('global').checked?typeName(r.kind)+' · ':'')+r.id)+'</code></button>'
+ }).join('')||'<div class="empty">当前筛选条件下没有条目。<button data-reset>清除筛选</button></div>';
+ if(!keep)$('list').scrollTop=0;
+ $('page').innerHTML=last?'<button data-p="-1" '+(page<1?'disabled':'')+'>上一页</button><span><select aria-label="页码" id="pages">'+Array.from({length:last},(_,j)=>option(j,j+1)).join('')+'</select> / '+last+' 页</span><button data-p="1" '+(page>=last-1?'disabled':'')+'>下一页</button>':'';
+ if(last)$('pages').value=page
+}
+function choosePage(n){page=n;idx=shown[n*size];tab='fields';renderList();renderDetail()}
+function jump(j){
+ remember();const r=records[j];kind=r.kind;opened.add(types[kind][0]);$('search').value='';$('layer').value='';refresh(j);$('list').querySelector('.active')?.scrollIntoView({block:'nearest'});$('tree').querySelector('.active')?.scrollIntoView({block:'nearest'});setPane('detail')
+}
+function display(v){
+ if(v===undefined)return '<small>未提供</small>';
+ if(v===null)return '<small>null</small>';
+ if(typeof v==='object'){
+  const a=Array.isArray(v),len=Object.keys(v).length;
+  if(!len)return a?'[]':'{}';
+  const s=JSON.stringify(v,null,2);
+  if(s.length<120)return '<code>'+esc(JSON.stringify(v))+'</code>';
+  return '<details><summary>'+(a?'列表':'字段组')+' · '+fmt(len)+' 项</summary><pre>'+esc(s)+'</pre></details>'
+ }
+ return esc(v)||'<small>空字符串</small>'
+}
+function table(rows,compare=false){
+ const keys=new Set(rows.flatMap(i=>Object.keys(records[i].fields||{})));
+ if(!keys.size)return '<p class="note">该条目没有额外字段。可查看来源路径或原始记录。</p>';
+ let h='<table><colgroup><col style="width:'+(compare?24:36)+'%"></colgroup><thead><tr><th>字段</th>'+rows.map(i=>'<th>'+(compare?tag(records[i].layer)+' '+esc(records[i].operation):'记录值')+'</th>').join('')+'</tr></thead><tbody>';
+ for(const field of keys){
+  const values=rows.map(i=>{const f=records[i].fields||{};return Object.hasOwn(f,field)?f[field]:undefined});
+  const same=values.every(v=>JSON.stringify(v)===JSON.stringify(values[0]));
+  h+='<tr><td>'+(Object.hasOwn(localName,field)?'<span class="field">'+esc(localName[field])+'</span>':'')+'<code>'+esc(field)+'</code></td>'+values.map(v=>'<td class="'+(!same?'different':'')+'">'+display(v)+'</td>').join('')+'</tr>'
+ }
+ return h+'</tbody></table>'
+}
+function provenance(r){
+ return '<div class="source">来源 '+esc(r.source)+'　版本 '+esc(r.version)+'<br><code>'+esc(r.path||'未提供路径')+(r.line?'　行 '+esc(r.line):'')+'</code></div>'
+}
+function renderDetail(){
+ $('detail').scrollTop=0;const r=records[idx];
+ $('crumb').innerHTML=(r?'<span>'+esc(label(types[r.kind][0]))+'　/　</span><b>'+esc(typeName(r.kind))+'</b>':'<b>条目详情</b>')+'<button id="return" '+(!trail.length?'disabled':'')+'>← 返回上条</button>';
+ if(!r){$('detail').innerHTML='<div class="empty">从条目列表选择一项查看定义。</div>';return}
+ const id=key(r.kind,r.id),versions=ids.get(id),down=out.get(id)||[],up=inc.get(id)||[],en=r.en||r.fields?.en;
+ let h='<div class="itemtitle">'+tag(r.layer)+'<h2>'+esc(r.name||r.id)+'</h2><span class="operation">'+esc(r.operation)+'</span></div><div class="idline"><code>'+esc(r.id)+'</code><button class="mini" data-copy="id">复制 ID</button>'+(en&&en!==r.name?'<small>'+esc(en)+'</small>':'')+'</div>'+provenance(r);
+ const tabs=[['fields','字段'],['compare','同键对照',versions.length],['out','引用',down.length],['inc','被引用',up.length],['json','原始记录']];
+ h+='<div class="strip">'+tabs.map(([id,name,n])=>'<button data-tab="'+id+'" class="'+(tab===id?'active':'')+'">'+name+(n==null?'':'<small>'+fmt(n)+'</small>')+'</button>').join('')+'</div>';
+ if(tab==='fields')h+='<p class="note">字段只反映所选来源的记录。注入项仅展示补丁内容，未与原版合并。</p>'+table([idx]);
+ if(tab==='compare'){
+  h+='<p class="note">按类型和 ID 对照。浅金色标出记录不同的字段，字段缺失也可能来自资料口径差异，不能直接判定为游戏改动。</p>';
+  if(versions.length===1)h+='<div class="empty">目前只收录了这一条同键记录。</div>';
+  else{
+   const others=versions.filter(i=>i!==idx);
+   h+='<div class="actions">'+others.map(i=>'<button data-jump="'+i+'">切换至 '+esc(records[i].layer)+' · '+esc(records[i].version)+'</button>').join('')+'</div>';
+   for(const j of others){h+=provenance(records[j])+table([idx,j],true)}
+  }
+ }
+ if(tab==='out'||tab==='inc'){
+  const rows=tab==='out'?down:up;
+  h+='<p class="note">以下为原版和 Tech &amp; Res 叠加后的候选关系，不区分来源层。缺少连线不代表游戏内没有关联。点击可查看目标记录。</p>';
+  if(!rows.length)h+='<div class="empty">暂无可推导的关联。</div>';
+  for(const n of rows.slice(0,relLimit)){
+   const [a,b,relation,c,d]=edges[n],[k,i]=tab==='out'?[c,d]:[a,b],indices=ids.get(key(k,i))||[];
+   const j=indices.find(t=>records[t].layer===r.layer)??indices[0];
+   h+='<button class="related" '+(j===undefined?'disabled':'data-jump="'+j+'"')+'><i>'+esc(relation)+'</i><span><b>'+esc(records[j]?.name||i)+'</b><code>'+esc(i)+'</code></span><span><em>'+esc(typeName(k))+'</em>'+(j===undefined?'未收录':tag(records[j].layer))+'</span></button>'
+  }
+  if(rows.length>relLimit)h+='<button id="more" class="mini">再显示 100 项</button>'
+ }
+ if(tab==='json')h+='<button class="mini" data-copy="json">复制 JSON</button><pre>'+esc(JSON.stringify(r,null,2))+'</pre>';
+ $('detail').innerHTML=h
+}
+
+async function copy(btn){
+ const s=btn.dataset.copy==='id'?String(records[idx].id):JSON.stringify(records[idx],null,2);
+ try{await navigator.clipboard.writeText(s)}catch{
+  const t=document.createElement('textarea');t.value=s;document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();if(!ok){btn.textContent='请手动复制';return}
+ }
+ const original=btn.textContent;btn.textContent='已复制';setTimeout(()=>btn.textContent=original,1500)
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
+ if(d.pane){setPane(d.pane);return}
+ if(d.family!=null){opened.has(d.family)?opened.delete(d.family):opened.add(d.family);renderTree();return}
+ if(d.kind!=null){remember();kind=d.kind;if($('search').value)$('global').checked=false;refresh();setPane('list');return}
+ if(d.i!=null){if(idx!==+d.i)remember();idx=+d.i;tab='fields';relLimit=100;renderList(true);renderDetail();setPane('detail');return}
+ if(d.reset!=null){$('layer').value='';$('search').value='';refresh();return}
+ if(d.p){choosePage(page+Number(d.p));return}
+ if(d.tab){tab=d.tab;relLimit=100;renderDetail();return}
+ if(d.jump!=null){jump(+d.jump);return}
+ if(d.copy){copy(b);return}
+ if(b.id==='more'){const y=$('detail').scrollTop;relLimit+=100;renderDetail();$('detail').scrollTop=y;return}
+ if(b.id==='return'&&trail.length){
+  const a=trail.pop();kind=a.kind;if(kind)opened.add(types[kind][0]);$('search').value=a.q;$('global').checked=a.g;$('layer').value=a.l;refresh(a.idx);tab=a.tab;renderDetail();$('detail').scrollTop=a.dy;$('list').scrollTop=a.ly;return
+ }
+});
+$('search').oninput=e=>{if(!e.isComposing){clearTimeout(timer);timer=setTimeout(()=>refresh(),135)}};
+$('search').oncompositionend=()=>{clearTimeout(timer);timer=setTimeout(()=>refresh(),135)};
+$('search').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){refresh();if(idx>=0)setPane('detail')}};
+$('global').onchange=()=>refresh();
+$('layer').onchange=()=>{if(kind&&!totals.get($('layer').value)?.has(kind))kind='';refresh()};
+$('page').onchange=e=>choosePage(+e.target.value);
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.target.matches('input,select,textarea')){e.preventDefault();setPane('list');$('search').focus();$('search').select()}});
+async function init(){
+ if(!('DecompressionStream' in window))throw Error('此浏览器缺少内置解压支持，请使用较新的 Chrome 或 Edge 打开。');
+ let str=$('pack').textContent.trim();$('pack').remove();
+ if(str.startsWith('__'))throw Error('这是构建模板。请打开已打包的设定资料库网页。');
+ let raw=atob(str);str='';let bytes=new Uint8Array(raw.length);
+ for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
+ raw='';const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));bytes=null;
+ ({records,types,edges}=await new Response(stream).json());
+ $('status').querySelector('strong').textContent='正在建立检索索引…';await new Promise(r=>setTimeout(r,5));
+ words=records.map(summary);
+ totals.set('',new Map());
+ records.forEach((r,i)=>{
+  group(ids,key(r.kind,r.id),i);
+  for(const k of ['',r.layer]){
+   if(!totals.has(k))totals.set(k,new Map());
+   const counts=totals.get(k);counts.set(r.kind,(counts.get(r.kind)||0)+1);
+  }
+ });
+ edges.forEach(([a,b,relation,c,d],i)=>{group(out,key(a,b),i);group(inc,key(c,d),i)});
+ for(const k of Object.keys(types).sort((k,j)=>types[k].join('/').localeCompare(types[j].join('/'),'zh-CN')))group(families,types[k][0],k);
+ $('stat').innerHTML='<em>'+fmt(records.length)+'</em> 条记录　<em>'+fmt(edges.length)+'</em> 条关系';
+ $('kindCount').textContent=Object.keys(types).length+' 类';
+ $('layer').innerHTML=[...totals.keys()].map(layer=>option(layer,(layer||'全部来源')+'　'+fmt([...totals.get(layer).values()].reduce((a,b)=>a+b,0)))).join('');
+ kind=totals.get('').has('technologies')?'technologies':records[0]?.kind||'';
+ if(kind)opened.add(types[kind][0]);
+ refresh();setPane('list');$('status').hidden=true;
+}
+init().catch(e=>{$('status').querySelector('strong').textContent='未能读取资料';$('status').querySelector('p').textContent=e.message;console.error(e)});
+</script>
+</html>

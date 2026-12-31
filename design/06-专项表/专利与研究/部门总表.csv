@@ -1,0 +1,15 @@
+﻿序号,部门ID,部门,原始专利系数,建筑种类数,公司数,关联科技数,来源文件,系数行
+1,agro_bio,农业与生物,0.5,23,80,17,common/scripted_effects/ztr_patent_effects.txt,723
+2,chemical,化工,1.5,4,21,49,common/scripted_effects/ztr_patent_effects.txt,744
+3,metallurgy,冶金,3,2,27,20,common/scripted_effects/ztr_patent_effects.txt,765
+4,extraction,资源开采,0.75,15,67,11,common/scripted_effects/ztr_patent_effects.txt,786
+5,electrical,电气,1.25,9,26,47,common/scripted_effects/ztr_patent_effects.txt,807
+6,manufacturing,制造,1,5,56,7,common/scripted_effects/ztr_patent_effects.txt,828
+7,mechanical,机械,1,4,53,52,common/scripted_effects/ztr_patent_effects.txt,849
+8,military,军工,7,5,39,32,common/scripted_effects/ztr_patent_effects.txt,870
+9,aerospace,航空航天,20,3,6,17,common/scripted_effects/ztr_patent_effects.txt,891
+10,medical,医药,4,2,21,18,common/scripted_effects/ztr_patent_effects.txt,912
+11,electronics_consumer,消费电子,4,3,20,13,common/scripted_effects/ztr_patent_effects.txt,933
+12,electronics_advanced,先进电子,7,2,3,40,common/scripted_effects/ztr_patent_effects.txt,954
+13,communications,通信,5,2,22,14,common/scripted_effects/ztr_patent_effects.txt,975
+14,digital,数字技术,3,5,28,33,common/scripted_effects/ztr_patent_effects.txt,996

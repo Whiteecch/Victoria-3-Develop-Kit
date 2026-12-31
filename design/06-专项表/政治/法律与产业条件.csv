@@ -1,0 +1,177 @@
+﻿法律ID,名称,组ID,组名,原进步性,模组明示进步性,原机构,模组明示机构,直接关联及脚本条件
+law_abortion,堕胎权,lawgroup_bioethics,Bioethics,,50,,,
+law_active_restoration,主动生态修复,lawgroup_environmental_policy,Environmental Policy,,100,,institution_environmental_policy,has_law ztr_global_warming_apply_country_pollution_reductions [ztr_global_warming_apply_country_pollution_reductions] | has_law ztrpol_pollution_reduction_mult [ztrpol_pollution_reduction_mult] | 法律排斥 不回收 [pm_no_recycling] | 法律排斥 垃圾焚烧炉 [pm_waste_incinerator] | 法律排斥 激素育肥 [pm_hormonal_feedlots] | 法律排斥 燃油发电 [pm_oil-fired_plant_2] | 法律排斥 燃油发电 [pm_oil-fired_plant_3] | 法律排斥 燃油电厂 [pm_oil-fired_plant] | 法律排斥 燃煤发电 [pm_coal-fired_plant_2] | 法律排斥 燃煤发电 [pm_coal-fired_plant_3] | 法律排斥 燃煤电厂 [pm_coal-fired_plant] | 需法律 计划性森林经营 [pm_planned_forest_management]
+law_affirmative_action,平权法案,lawgroup_caste_hegemony,种姓支配权,50,,,,
+law_agrarianism,农本主义,lawgroup_economic_system,经济体制,0,,,,has_law ztr_patent_focus_weight_green_revolution [ztr_patent_focus_weight_green_revolution]
+law_anarchy,无政府,lawgroup_distribution_of_power,权力分配,200,,,,法律排斥 禁止工业 [law_industry_banned]
+law_anti_strike_laws,反罢工法,lawgroup_labour_associations,劳工组织,25,,,,activate_law The Strike: An Ultimatum [ztr_proletariat.1]
+law_appointed_bureaucrats,任命官僚制,lawgroup_bureaucracy,官僚体制,0,,,,
+law_autocracy,独裁制,lawgroup_distribution_of_power,权力分配,-100,,,,
+law_bakufu,幕府,lawgroup_distribution_of_power,权力分配,-100,,,,has_law 大不敬者 [agitators_law_events.22] | has_law 自由主义运动 [movement_liberal]
+law_basic_protection,基本环境保护,lawgroup_environmental_policy,Environmental Policy,,50,,institution_environmental_policy,activate_law ztr_un_apply_environment_standard [ztr_un_apply_environment_standard] | has_law ztr_global_warming_apply_country_pollution_reductions [ztr_global_warming_apply_country_pollution_reductions] | has_law ztrpol_pollution_reduction_mult [ztrpol_pollution_reduction_mult] | 法律排斥 不回收 [pm_no_recycling] | 法律排斥 混合回收 [pm_mixed_recycling] | 法律排斥 燃煤发电 [pm_coal-fired_plant_2] | 法律排斥 燃煤发电 [pm_coal-fired_plant_3] | 法律排斥 燃煤电厂 [pm_coal-fired_plant] | 法律排斥 酶法升级回收 [pm_enzymatic_upcycling] | 需法律 计划性森林经营 [pm_planned_forest_management]
+law_caesaropapism,普世政教合一,lawgroup_church_and_state,教会与国家,-50,,,,
+law_canton_system,广州一口通商,lawgroup_trade_policy,贸易政策,-50,,,,
+law_censorship,出版物审查,lawgroup_free_speech,言论自由,0,,,,activate_law Whispers in the Bazaar [ztr_decolonization_phases.4] | activate_law join_un_law_changes [join_un_law_changes]
+law_census_voting,资格性选举制,lawgroup_distribution_of_power,权力分配,50,,,,has_law 自由党 [liberal_party]
+law_charitable_health_system,慈善医院,lawgroup_health_system,卫生系统,0,,institution_health_system,,activate_law join_un_law_changes [join_un_law_changes] | 法律排斥 不提供医疗服务 [pm_no_healtcare] | 法律排斥 先进医疗服务 [pm_advanced_healtcare] | 法律排斥 堕胎权 [law_abortion] | 法律排斥 安乐死权 [law_euthanasia] | 法律排斥 完善医疗服务 [pm_developed_healtcare]
+law_chiefdom,酋邦制,lawgroup_governance_principles,治理原则,-100,,,,
+law_chiefs_distribute_aid,首领家长式管理,lawgroup_welfare,社会福利,-25,,institution_social_security,,
+law_child_labor_allowed,允许童工,lawgroup_childrens_rights,儿童权利,-50,,,,法律排斥 中等义务教育 [law_compulsory_secondary_school] | 法律排斥 公立大学 [law_public_universities]
+law_closed_borders,关闭边境,lawgroup_migration,移民制度,-50,,,,
+law_coercive_pronatalism,强制性生育政策,lawgroup_bioethics,Bioethics,,-100,,,
+law_collectivized_agriculture,集体化农业,lawgroup_land_reform,土地改革,100,,,,activate_law The Changpingcang Restoration [the_future_of_china.6]
+law_colonial_administration,殖民政府,lawgroup_governance_principles,治理原则,0,,,,
+law_colonial_exploitation,殖民剥削,lawgroup_colonization,殖民机构,-25,-25,institution_colonial_affairs,institution_colonial_affairs,
+law_colonial_resettlement,殖民安置,lawgroup_colonization,殖民机构,0,0,institution_colonial_affairs,institution_colonial_affairs,
+law_colonial_slavery,殖民地奴隶制,lawgroup_slavery,奴隶制,-25,-25,,,
+law_combination_acts,结社法,lawgroup_labour_associations,劳工组织,0,,,,activate_law The Strike: An Ultimatum [ztr_proletariat.1]
+law_command_economy,计划经济,lawgroup_economic_system,经济体制,50,,,,has_law ztr_patent_focus_weight_heavy_industry [ztr_patent_focus_weight_heavy_industry]
+law_commercialized_agriculture,商品化农业,lawgroup_land_reform,土地改革,50,,,,
+law_communal_administration,集体参政,lawgroup_bureaucracy,官僚体制,100,,,,
+law_compulsory_primary_school,义务小学,lawgroup_childrens_rights,儿童权利,50,,,,
+law_compulsory_secondary_school,中等义务教育,lawgroup_advanced_education,Advanced Education Policy,,25,,institution_higher_education,has_law ztr_patent_law_current [ztr_patent_law_current] | has_law ztr_research_agreements_higher_education_pct [ztr_research_agreements_higher_education_pct]
+law_consumption_based_taxation,消费税制,lawgroup_taxation,赋税,-100,,,,
+law_cooperative_ownership,合作社所有制,lawgroup_economic_system,经济体制,100,,,,
+law_corporate_state,法团国家,lawgroup_governance_principles,治理原则,50,,,,
+law_corporatized_unions,法团化工会,lawgroup_labour_associations,劳工组织,30,,,,
+law_council_republic,委员会共和制,lawgroup_governance_principles,治理原则,150,,,,activate_law ztr_communist_china_adopt_laws_and_loyalist [ztr_communist_china_adopt_laws_and_loyalist] | activate_law ztr_russia_law_changes_agro_socialist [ztr_russia_law_changes_agro_socialist] | activate_law ztr_russia_law_changes_bolshevik [ztr_russia_law_changes_bolshevik] | activate_law ztr_russia_law_changes_menshevik [ztr_russia_law_changes_menshevik] | has_law 共产主义运动 [movement_communist]
+law_crownland_diets,王冠领地议会,lawgroup_bureaucracy,官僚体制,-50,,,,
+law_cultural_exclusion,文化排斥,lawgroup_citizenship,公民权,25,,,,
+law_data_biometric_ban,禁用生物识别数据,lawgroup_data_policy,Data Policy,,50,,,
+law_data_free_harvest,自由采集数据,lawgroup_data_policy,Data Policy,,0,,,
+law_data_privacy_basic,基本数据隐私保护,lawgroup_data_policy,Data Policy,,25,,,
+law_debt_slavery,债务奴隶制,lawgroup_slavery,奴隶制,-100,,,,
+law_dedicated_police,专职警察部队,lawgroup_policing,警察机构,25,,institution_police,,
+law_diplomatic_navy,外交舰队,lawgroup_navy_model,海军模式,0,,,,
+law_elder_council,长老议会,lawgroup_distribution_of_power,权力分配,-25,,,,
+law_elected_bureaucrats,选举官僚制,lawgroup_bureaucracy,官僚体制,50,,,,
+law_ethnostate,族裔国家,lawgroup_citizenship,公民权,-75,,,,
+law_euthanasia,安乐死权,lawgroup_bioethics,Bioethics,,25,,,
+law_expanded_latifundias,扩大大庄园制,lawgroup_land_reform,土地改革,-25,,,,
+law_extraction_economy,盘剥经济,lawgroup_economic_system,经济体制,-50,-50,,,
+law_extraordinary_commission,非常委员会,lawgroup_internal_security,国内安全,50,,institution_home_affairs,,
+law_factory_councils,工厂委员会,lawgroup_labour_associations,劳工组织,125,,,,法律排斥 禁止工业 [law_industry_banned]
+law_free_trade,自由贸易,lawgroup_trade_policy,贸易政策,50,,,,activate_law ztr_russia_law_changes_liberals [ztr_russia_law_changes_liberals]
+law_freedom_of_conscience,信仰自由,lawgroup_church_and_state,教会与国家,0,,,,
+law_frontier_colonization,边疆殖民,lawgroup_colonization,殖民机构,0,0,institution_colonial_affairs,institution_colonial_affairs,
+law_graduated_taxation,累进税制,lawgroup_taxation,赋税,100,,,,
+law_guaranteed_liberties,保障自由,lawgroup_internal_security,国内安全,75,,institution_home_affairs,,
+law_guild_system,行会制度,lawgroup_labour_associations,劳工组织,-24,,,,
+law_hereditary_bureaucrats,世袭官僚制,lawgroup_bureaucracy,官僚体制,-50,,,,
+law_hindu_caste_codified,种姓制度法典化,lawgroup_caste_hegemony,种姓支配权,-25,,,,
+law_hindu_caste_enforced,实施种姓制度,lawgroup_caste_hegemony,种姓支配权,-75,,,,
+law_hindu_caste_not_enforced,不实施种姓制度,lawgroup_caste_hegemony,种姓支配权,0,,,,
+law_homesteading,宅地法,lawgroup_land_reform,土地改革,50,,,,
+law_industry_banned,禁止工业,lawgroup_economic_system,经济体制,-50,-50,,,法律排斥 机械化收割机 [pm_mechanized_harvesters] | 法律排斥 流水线 [pm_assembly_lines_building_furniture_manufactory] | 法律排斥 流水线 [pm_assembly_lines_building_tooling_workshop] | 法律排斥 自动化动力织机 [pm_automatic_power_looms] | 法律排斥 计划性森林经营 [pm_planned_forest_management]
+law_intermediate_edo_system,松动等级秩序,lawgroup_edo_social_system,江户等级制度,-50,,,,
+law_internal_colonization,内向殖民,lawgroup_colonization,殖民机构,25,,institution_colonial_affairs,,
+law_interventionism,经济干预,lawgroup_economic_system,经济体制,25,,,,
+law_isolationism,孤立主义,lawgroup_trade_policy,贸易政策,-50,,,,has_law ztr_patent_focus_weight_autarky [ztr_patent_focus_weight_autarky]
+law_jeune_ecole,绿水学派,lawgroup_navy_model,海军模式,-50,,,,
+law_labour_suffrage,劳工普选,lawgroup_distribution_of_power,权力分配,100,,,,
+law_laissez_faire,自由放任,lawgroup_economic_system,经济体制,25,,,,has_law ztr_patent_focus_weight_information_society [ztr_patent_focus_weight_information_society]
+law_land_based_taxation,土地税制,lawgroup_taxation,赋税,-50,,,,
+law_landed_voting,地产投票,lawgroup_distribution_of_power,权力分配,-25,,,,has_law 自由党 [liberal_party]
+law_latifundias,大庄园制,lawgroup_land_reform,土地改革,-25,,,,
+law_lax_edo_system,宽松等级秩序,lawgroup_edo_social_system,江户等级制度,-25,,,,
+law_legacy_slavery,遗留奴隶制,lawgroup_slavery,奴隶制,-50,,,,
+law_life_rights,生命权,lawgroup_bioethics,Bioethics,,-50,,,
+law_local_police,地方警察部队,lawgroup_policing,警察机构,-50,,institution_police,,activate_law ztr_russia_law_changes_agro_socialist [ztr_russia_law_changes_agro_socialist]
+law_manorialism,庄园制,lawgroup_land_reform,土地改革,-50,,,,
+law_mass_conscription,大规模征兵,lawgroup_army_model,军队类型,50,,,,
+law_mercantilism,重商主义,lawgroup_trade_policy,贸易政策,0,,,,
+law_merchant_navy,商业海军,lawgroup_navy_model,海军模式,-50,,,,
+law_migration_controls,移民控制,lawgroup_migration,移民制度,0,,,,
+law_militarized_police,军事化警察部队,lawgroup_policing,警察机构,-100,,institution_police,,
+law_military_bureaucrats,军事官僚,lawgroup_bureaucracy,官僚体制,-25,,,,
+law_millet_system,米勒特制,lawgroup_church_and_state,教会与国家,-50,,,,
+law_mining_restrict_hazardous,限制高危采矿,lawgroup_mining_policy,Mining Policy,,0,,,has_law ztr_global_warming_apply_country_pollution_reductions [ztr_global_warming_apply_country_pollution_reductions] | has_law ztrpol_pollution_reduction_mult [ztrpol_pollution_reduction_mult]
+law_mining_strategic,战略采矿,lawgroup_mining_policy,Mining Policy,,100,,,has_law ztr_global_warming_apply_country_pollution_reductions [ztr_global_warming_apply_country_pollution_reductions] | has_law ztrpol_pollution_reduction_mult [ztrpol_pollution_reduction_mult]
+law_mining_unrestricted,无限制采矿,lawgroup_mining_policy,Mining Policy,,-50,,,
+law_modern_national_electric_system,现代全国供电体系,lawgroup_national_electric_system,Electricity System,,100,,,activate_law Modern National Electricity System [je_modern_national_electric_system] | 需法律 交流输电（全网） [pm_alternating_current] | 需法律 交流输电（全网） [pm_alternating_current_large] | 需法律 先进汽轮发电机 [pm_advanced_turbine_generators_3] | 需法律 地热汽轮机 [pm_geothermal_turbine_3] | 需法律 径流式水电站 [pm_run_of_river_plants_3] | 需法律 早期发电厂 [pm_early_power_plant_3] | 需法律 水库大坝 [pm_reservoir_dams_3] | 需法律 燃气发电 [pm_gas-fired_plant_3] | 需法律 燃油发电 [pm_oil-fired_plant_3] | 需法律 燃煤发电 [pm_coal-fired_plant_3] | 需法律 重质燃料 [pm_automation_HFO_fuel]
+law_monarchy,君主制,lawgroup_governance_principles,治理原则,0,,,,activate_law Ottoman Empire Decline [je_ottoman_empire_collapse] | has_law lobby_anti_country [lobby_anti_country] | has_law lobby_anti_overlord [lobby_anti_overlord] | has_law 保守党 [conservative_party] | has_law 信仰党 [religious_party] | has_law 启蒙运动的遗产 [agitators_law_events.21] | has_law 士兵的共和国？ [agitators_law_events.24] | has_law 大不敬者 [agitators_law_events.22] | has_law 民主共和主义 [agitators_law_events.23] | has_law 激进党 [radical_party] | has_law 爱国党 [military_party] | has_law 自由主义运动 [movement_liberal] | has_law 自由党 [liberal_party] | has_law 自由贸易党 [free_trade_party]
+law_multicultural,文化多元,lawgroup_citizenship,公民权,75,,,,
+law_national_electric_system,全国供电体系,lawgroup_national_electric_system,Electricity System,,50,,,activate_law National Electricity System [je_national_electric_system] | 法律排斥 特高压配电 [pm_uhv_grid_download] | 需法律 交直流混合输电 [pm_half_current] | 需法律 交直流混合输电 [pm_half_current_large] | 需法律 先进汽轮发电机 [pm_advanced_turbine_generators_2] | 需法律 地热汽轮机 [pm_geothermal_turbine_2] | 需法律 径流式水电站 [pm_run_of_river_plants_2] | 需法律 早期发电厂 [pm_early_power_plant_2] | 需法律 水库大坝 [pm_reservoir_dams_2] | 需法律 燃气发电 [pm_gas-fired_plant_2] | 需法律 燃油发电 [pm_oil-fired_plant_2] | 需法律 燃煤发电 [pm_coal-fired_plant_2]
+law_national_guard,国民警卫队,lawgroup_internal_security,国内安全,25,,institution_home_affairs,,
+law_national_militia,国家民兵,lawgroup_army_model,军队类型,0,,,,
+law_national_supremacy,民族至上,lawgroup_citizenship,公民权,-25,,,,
+law_neo_absolutism,新专制主义,lawgroup_distribution_of_power,权力分配,-100,,,,
+law_no_colonial_affairs,无殖民事务,lawgroup_colonization,殖民机构,0,,,,activate_law join_un_law_changes [join_un_law_changes] | activate_law ztr_un_apply_governance_vote [ztr_un_apply_governance_vote]
+law_no_compulsory_secondary_school,无中等义务教育,lawgroup_advanced_education,Advanced Education Policy,,0,,,
+law_no_health_system,无卫生系统,lawgroup_health_system,卫生系统,-25,,,,法律排斥 先进医疗服务 [pm_advanced_healtcare] | 法律排斥 堕胎权 [law_abortion] | 法律排斥 安乐死权 [law_euthanasia] | 法律排斥 完善医疗服务 [pm_developed_healtcare] | 法律排斥 现代医疗服务 [pm_modern_healtcare]
+law_no_home_affairs,无内务机构,lawgroup_internal_security,国内安全,-25,,,,
+law_no_migration_controls,无移民控制,lawgroup_migration,移民制度,50,,,,
+law_no_national_electric_system,地方供电体系,lawgroup_national_electric_system,Electricity System,,0,,,法律排斥 特高压配电 [pm_uhv_grid_download] | 法律排斥 高压配电 [pm_hv_grid_download] | 需法律 先进汽轮发电机 [pm_advanced_turbine_generators] | 需法律 地热汽轮机 [pm_geothermal_turbine] | 需法律 径流式水电站 [pm_run_of_river_plants] | 需法律 早期发电 [pm_early_power_plant] | 需法律 水库大坝 [pm_reservoir_dams] | 需法律 燃气发电 [pm_gas-fired_plant] | 需法律 燃油电厂 [pm_oil-fired_plant] | 需法律 燃煤电厂 [pm_coal-fired_plant] | 需法律 直流输电（本地） [pm_direct_current] | 需法律 直流输电（本地） [pm_direct_current_large]
+law_no_police,无警察,lawgroup_policing,警察机构,0,,,,
+law_no_protection,无环境保护,lawgroup_environmental_policy,Environmental Policy,,0,,,has_law ztr_un_environment_standard_applies [ztr_un_environment_standard_applies] | has_law ztr_un_value_law_from_prepared_context [ztr_un_value_law_from_prepared_context] | 法律排斥 城市碳捕集 [pm_urban_carbon_capture] | 法律排斥 塑料回收 [pm_plastic_recycling] | 法律排斥 战略采矿 [law_mining_strategic] | 法律排斥 混合回收 [pm_mixed_recycling] | 法律排斥 禁止污染性采矿 [law_polluting_mining_banned] | 法律排斥 纸张回收 [pm_paper_recycling] | 法律排斥 酶法升级回收 [pm_enzymatic_upcycling] | 法律排斥 钢铁回收 [pm_steel_recycling] | 法律排斥 铝回收 [pm_aluminium_recycling]
+law_no_schools,无学校,lawgroup_education_system,教育体制,-25,,,,has_law ztr_un_unesco_has_education_reform [ztr_un_unesco_has_education_reform] | has_law ztr_un_unesco_reform_support [ztr_un_unesco_reform_support] | has_law ztr_un_unesco_start_education_reform [ztr_un_unesco_start_education_reform]
+law_no_social_security,无社会保障,lawgroup_welfare,社会福利,0,,,,
+law_no_womens_rights,法定监护,lawgroup_rights_of_women,女性权利,-100,-100,,,has_law 女性耕作 [law_women_in_the_fields] | 法律排斥 同性结合 [lgbtq_civil_unions] | 法律排斥 堕胎权 [law_abortion] | 法律排斥 性别平等 [lgbtq_full_gender_equality] | 法律排斥 混合性别角色 [lgbtq_sex_equality]
+law_no_workers_rights,无劳动者权利,lawgroup_labor_rights,劳动者权益,0,,,,
+law_official_nationality,官方民族性,lawgroup_citizenship,公民权,-25,,,,
+law_okhrana,暗探局,lawgroup_internal_security,国内安全,-25,,institution_home_affairs,,
+law_old_age_pension,养老金,lawgroup_welfare,社会福利,100,,institution_social_security,,
+law_oligarchy,寡头制,lawgroup_distribution_of_power,权力分配,-50,,,,has_law 自由党 [liberal_party] | has_law 自由贸易党 [free_trade_party]
+law_organic_regulation,组织法规,lawgroup_distribution_of_power,权力分配,-50,,,,
+law_outlawed_dissent,异议非法,lawgroup_free_speech,言论自由,-50,,,,activate_law Whispers in the Bazaar [ztr_decolonization_phases.4]
+law_parliamentary_republic,议会共和制,lawgroup_governance_principles,治理原则,100,,,,
+law_peasant_levies,征召农兵,lawgroup_army_model,军队类型,-50,,,,法律排斥 网络中心战 [pm_network_centric_warfare_conscription] | 法律排斥 运动战战术 [pm_mobile_warfare_tactics_conscription]
+law_peasant_proprietorship,农民产权,lawgroup_land_reform,土地改革,50,,,,
+law_people_of_the_book,有经人,lawgroup_church_and_state,教会与国家,-50,,,,
+law_per_capita_based_taxation,人均税制,lawgroup_taxation,赋税,0,,,,
+law_polluting_mining_banned,禁止污染性采矿,lawgroup_mining_policy,Mining Policy,,150,,,has_law ztr_global_warming_apply_country_pollution_reductions [ztr_global_warming_apply_country_pollution_reductions] | has_law ztrpol_pollution_reduction_mult [ztrpol_pollution_reduction_mult]
+law_poor_laws,济贫法,lawgroup_welfare,社会福利,25,,institution_social_security,,
+law_presidential_republic,总统共和制,lawgroup_governance_principles,治理原则,100,,,,activate_law Ottoman Empire Decline [je_ottoman_empire_collapse] | activate_law ztr_decolonization_autocratic_laws [ztr_decolonization_autocratic_laws] | activate_law ztr_russia_law_changes_liberals [ztr_russia_law_changes_liberals]
+law_private_health_insurance,私人医疗保险,lawgroup_health_system,卫生系统,50,,institution_health_system,,activate_law Implement Population Health Measures [ztr_population_measure_decision] | activate_law ztr_russia_law_changes_liberals [ztr_russia_law_changes_liberals] | 法律排斥 不提供医疗服务 [pm_no_healtcare] | 法律排斥 基础医疗服务 [pm_basic_healtcare] | 法律排斥 药物治疗 [pm_drugs_healtcare]
+law_private_schools,私立学校,lawgroup_education_system,教育体制,25,,institution_schools,,activate_law ztr_russia_law_changes_liberals [ztr_russia_law_changes_liberals]
+law_professional_army,职业军队,lawgroup_army_model,军队类型,0,,,,
+law_professional_navy,主力舰队,lawgroup_navy_model,海军模式,0,,,,
+law_proportional_taxation,比例税制,lawgroup_taxation,赋税,50,,,,
+law_protected_speech,言论保护,lawgroup_free_speech,言论自由,100,,,,
+law_protectionism,贸易保护,lawgroup_trade_policy,贸易政策,50,,,,
+law_public_health_insurance,公共医疗保险,lawgroup_health_system,卫生系统,100,,institution_health_system,,activate_law Implement Population Health Measures [ztr_population_measure_decision] | activate_law ztr_russia_law_changes_agro_socialist [ztr_russia_law_changes_agro_socialist] | activate_law ztr_russia_law_changes_bolshevik [ztr_russia_law_changes_bolshevik] | activate_law ztr_russia_law_changes_menshevik [ztr_russia_law_changes_menshevik] | has_law ztr_patent_focus_weight_public_health [ztr_patent_focus_weight_public_health] | 法律排斥 不提供医疗服务 [pm_no_healtcare] | 法律排斥 基础医疗服务 [pm_basic_healtcare] | 法律排斥 药物治疗 [pm_drugs_healtcare]
+law_public_schools,公立学校,lawgroup_education_system,教育体制,50,,institution_schools,,activate_law ztr_russia_law_changes_agro_socialist [ztr_russia_law_changes_agro_socialist] | activate_law ztr_russia_law_changes_bolshevik [ztr_russia_law_changes_bolshevik] | activate_law ztr_russia_law_changes_menshevik [ztr_russia_law_changes_menshevik]
+law_public_universities,公立大学,lawgroup_advanced_education,Advanced Education Policy,,50,,institution_higher_education,has_law ztr_patent_law_current [ztr_patent_law_current] | has_law ztr_research_agreements_higher_education_pct [ztr_research_agreements_higher_education_pct]
+law_racial_segregation,种族隔离,lawgroup_citizenship,公民权,0,,,,activate_law join_un_law_changes [join_un_law_changes]
+law_regulated_adoption,规范收养,lawgroup_bioethics,Bioethics,,0,,,
+law_regulatory_bodies,监管机构,lawgroup_labor_rights,劳动者权益,50,,institution_workplace_safety,,activate_law The Workers' Rights Question [ztr_russian_revolution.16] | activate_law ztr_un_apply_labor_rights_standard [ztr_un_apply_labor_rights_standard]
+law_religious_schools,教会学校,lawgroup_education_system,教育体制,0,,institution_schools,,法律排斥 公立大学 [law_public_universities]
+law_restricted_child_labor,限制童工,lawgroup_childrens_rights,儿童权利,0,,,,activate_law join_un_law_changes [join_un_law_changes] | activate_law ztr_un_apply_governance_vote [ztr_un_apply_governance_vote] | 法律排斥 中等义务教育 [law_compulsory_secondary_school] | 法律排斥 公立大学 [law_public_universities]
+law_revolutionary_guard,革命卫队,lawgroup_army_model,军队类型,100,,,,
+law_right_of_assembly,集会权,lawgroup_free_speech,言论自由,50,,,,
+law_right_to_associate,组织工会权,lawgroup_labour_associations,劳工组织,50,,,,
+law_sakoku,锁国,lawgroup_trade_policy,贸易政策,-50,,,,法律排斥 殖民剥削 [law_colonial_exploitation] | 法律排斥 殖民安置 [law_colonial_resettlement] | 法律排斥 边疆殖民 [law_frontier_colonization]
+law_secret_police,秘密警察,lawgroup_internal_security,国内安全,0,,institution_home_affairs,,
+law_serfdom,农奴制,lawgroup_land_reform,土地改革,-50,,,,
+law_shinsengumi,新选组,lawgroup_internal_security,国内安全,-5,,,,
+law_single_party_state,一党制国家,lawgroup_distribution_of_power,权力分配,50,,,,activate_law ztr_activate_communist_single_party_law [ztr_activate_communist_single_party_law] | activate_law ztr_activate_menshevik_single_party_law [ztr_activate_menshevik_single_party_law] | has_law 保守党 [conservative_party] | has_law 法西斯主义运动 [movement_fascist]
+law_slave_trade,奴隶贸易,lawgroup_slavery,奴隶制,-100,,,,
+law_slavery_banned,禁止蓄奴,lawgroup_slavery,奴隶制,25,,,,activate_law join_un_law_changes [join_un_law_changes] | activate_law ztr_un_apply_governance_vote [ztr_un_apply_governance_vote]
+law_social_monarchy,社会君主制,lawgroup_governance_principles,治理原则,25,,,,
+law_state_atheism,国家无神论,lawgroup_church_and_state,教会与国家,100,,,,
+law_state_religion,国教,lawgroup_church_and_state,教会与国家,-50,,,,
+law_strict_edo_system,严格等级秩序,lawgroup_edo_social_system,江户等级制度,-75,,,,
+law_subjecthood,臣民身份,lawgroup_citizenship,公民权,-25,,,,
+law_technocracy,技术治国,lawgroup_distribution_of_power,权力分配,-50,,,,
+law_tenant_farmers,佃农,lawgroup_land_reform,土地改革,0,,,,
+law_terakoya,寺子屋,lawgroup_education_system,教育体制,25,,,,has_law UNESCO Calls for Education Reform [ztr_un_compliance.1] | has_law ztr_un_can_enact_private_schools [ztr_un_can_enact_private_schools]
+law_theocracy,神权制,lawgroup_governance_principles,治理原则,-25,,,,activate_law Decolonize the Trucial States [decolonization_uae_decision] | activate_law Trucial States Decolonization [ztr_decolonization.11] | activate_law ztr_define_afghanistan [ztr_define_afghanistan] | activate_law ztr_define_arabia [ztr_define_arabia] | activate_law ztr_define_birmania [ztr_define_birmania] | activate_law ztr_define_oman [ztr_define_oman] | activate_law ztr_define_persia [ztr_define_persia] | activate_law ztr_define_yemen [ztr_define_yemen] | has_law ztr_decolonization_autocratic_laws [ztr_decolonization_autocratic_laws]
+law_third_section,第三办公厅,lawgroup_internal_security,国内安全,-25,,institution_home_affairs,,
+law_total_separation,完全分离,lawgroup_church_and_state,教会与国家,50,,,,
+law_traditionalism,传统主义,lawgroup_economic_system,经济体制,-50,,,,
+law_universal_suffrage,普选制,lawgroup_distribution_of_power,权力分配,100,,,,
+law_uranium_ban,禁止核电,lawgroup_uranium_usage,Nuclear Power,,50,,,法律排斥 第一代反应堆 [pm_nuclear-fission_plant] | 法律排斥 第三代反应堆 [pm_nuclear_third_generation] | 法律排斥 第二代反应堆 [pm_nuclear_second_generation] | 法律排斥 第四代反应堆 [pm_nuclear_fourth_generation]
+law_uranium_civil_usage,允许核电,lawgroup_uranium_usage,Nuclear Power,,0,,,
+law_wage_subsidies,工资补贴,lawgroup_welfare,社会福利,75,,institution_social_security,,
+law_warrior_caste,武士阶级,lawgroup_army_model,军队类型,-50,,,,法律排斥 网络中心战 [pm_network_centric_warfare] | 法律排斥 网络中心战 [pm_network_centric_warfare_conscription] | 法律排斥 运动战战术 [pm_mobile_warfare_tactics] | 法律排斥 运动战战术 [pm_mobile_warfare_tactics_conscription]
+law_wealth_voting,财产投票,lawgroup_distribution_of_power,权力分配,0,,,,activate_law The Duma's Role [ztr_russian_revolution.14] | activate_law ztr_russia_law_changes_liberals [ztr_russia_law_changes_liberals] | has_law 自由党 [liberal_party]
+law_women_in_the_fields,女性耕作,lawgroup_rights_of_women,女性权利,-100,-100,,,has_law 法定监护 [law_no_womens_rights]
+law_women_in_the_workplace,女性工作,lawgroup_rights_of_women,女性权利,0,,,,法律排斥 强制性生育政策 [law_coercive_pronatalism]
+law_women_own_property,有产妇女,lawgroup_rights_of_women,女性权利,-50,-50,,,
+law_womens_suffrage,妇女选举权,lawgroup_rights_of_women,女性权利,50,,,,法律排斥 强制性生育政策 [law_coercive_pronatalism]
+law_worker_protections,劳动者保障,lawgroup_labor_rights,劳动者权益,100,,institution_workplace_safety,,
+law_ztr_nuclear_moratorium,暂缓发展核电,lawgroup_uranium_usage,Nuclear Power,,25,,,
+lgbtq_civil_unions,同性结合,lawgroup_lgbtq_rights,LGBTQ+ Rights,,75,,,
+lgbtq_full_gender_equality,性别平等,lawgroup_lgbtq_rights,LGBTQ+ Rights,,100,,,
+lgbtq_sex_equality,混合性别角色,lawgroup_lgbtq_rights,LGBTQ+ Rights,,50,,,
+lgbtq_traditional_couples,传统性别角色,lawgroup_lgbtq_rights,LGBTQ+ Rights,,-50,,,

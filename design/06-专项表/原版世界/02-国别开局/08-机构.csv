@@ -1,0 +1,61 @@
+﻿国家ID,国家名,机构ID,机构名,等级,来源
+ARG,阿根廷,institution_colonial_affairs,殖民事务,2,game/common/history/countries/arg - argentina.txt
+ARG,阿根廷,institution_home_affairs,内务,1,game/common/history/countries/arg - argentina.txt
+AUS,奥地利,institution_schools,教育,1,game/common/history/countries/aus - austria.txt
+AUS,奥地利,institution_police,执法,2,game/common/history/countries/aus - austria.txt
+AUS,奥地利,institution_home_affairs,内务,1,game/common/history/countries/aus - austria.txt
+BAD,巴登,institution_schools,教育,2,game/common/history/countries/bad - baden.txt
+BAV,巴伐利亚,institution_schools,教育,2,game/common/history/countries/bav - bavaria.txt
+BEL,比利时,institution_schools,教育,2,game/common/history/countries/bel - belgium.txt
+BRA,不伦瑞克,institution_schools,教育,2,game/common/history/countries/bra - braunschweig.txt
+CHL,智利,institution_colonial_affairs,殖民事务,2,game/common/history/countries/chl - chile.txt
+COB,萨克森‑科堡‑哥达,institution_schools,教育,2,game/common/history/countries/cob - saxe-coburg-gotha.txt
+DEN,丹麦,institution_colonial_affairs,殖民事务,1,game/common/history/countries/den - denmark.txt
+DEN,丹麦,institution_schools,教育,3,game/common/history/countries/den - denmark.txt
+FIN,芬兰,institution_schools,教育,2,game/common/history/countries/fin - finland.txt
+FRA,法兰西,institution_schools,教育,2,game/common/history/countries/fra - france.txt
+FRA,法兰西,institution_police,执法,1,game/common/history/countries/fra - france.txt
+FRA,法兰西,institution_colonial_affairs,殖民事务,1,game/common/history/countries/fra - france.txt
+FRM,法兰克福,institution_schools,教育,2,game/common/history/countries/frm - frankfurt am main.txt
+GBR,大不列颠,institution_colonial_affairs,殖民事务,2,game/common/history/countries/gbr - great britain.txt
+GBR,大不列颠,institution_schools,教育,3,game/common/history/countries/gbr - great britain.txt
+GBR,大不列颠,institution_police,执法,1,game/common/history/countries/gbr - great britain.txt
+HAN,汉诺威,institution_schools,教育,2,game/common/history/countries/han - hannover.txt
+HBC,哈得孙湾公司,institution_colonial_affairs,殖民事务,2,game/common/history/countries/hbc - hudson bay company.txt
+HEK,黑森‑卡塞尔,institution_schools,教育,2,game/common/history/countries/hek - hesse-kassel.txt
+HES,黑森,institution_schools,教育,2,game/common/history/countries/hes - hesse.txt
+HOH,霍亨索伦,institution_schools,教育,2,game/common/history/countries/hoh - hohenzollern.txt
+JAP,日本,institution_police,执法,1,game/common/history/countries/jap - japan.txt
+KRA,克拉科夫,institution_schools,教育,3,game/common/history/countries/kra - krakow.txt
+LIP,利珀,institution_schools,教育,2,game/common/history/countries/lip - lippe.txt
+MEC,梅克伦堡,institution_schools,教育,2,game/common/history/countries/mec - mecklenburg.txt
+MEI,萨克森‑迈宁根,institution_schools,教育,2,game/common/history/countries/mei - saxe-meiningen.txt
+MON,黑山,institution_social_security,社会保障,4,game/common/history/countries/mon - montenegro.txt
+MST,梅克伦堡‑施特雷利茨,institution_schools,教育,2,game/common/history/countries/mst - mecklenburg-strelitz.txt
+NAS,拿骚,institution_schools,教育,1,game/common/history/countries/nas - nassau.txt
+NET,尼德兰,institution_schools,教育,2,game/common/history/countries/net - netherlands.txt
+NET,尼德兰,institution_colonial_affairs,殖民事务,1,game/common/history/countries/net - netherlands.txt
+NOR,挪威,institution_schools,教育,2,game/common/history/countries/nor - norway.txt
+PAP,罗马,institution_schools,教育,1,game/common/history/countries/pap - papal states.txt
+PHL,菲利普波利斯,institution_schools,教育,1,game/common/history/countries/phl - philippolis.txt
+PHL,菲利普波利斯,institution_police,执法,1,game/common/history/countries/phl - philippolis.txt
+POR,葡萄牙,institution_colonial_affairs,殖民事务,2,game/common/history/countries/por - portugal.txt
+PRG,巴拉圭,institution_home_affairs,内务,3,game/common/history/countries/prg - paraguay.txt
+PRU,普鲁士,institution_schools,教育,2,game/common/history/countries/pru - prussia.txt
+PRU,普鲁士,institution_police,执法,1,game/common/history/countries/pru - prussia.txt
+SAF,南非,institution_schools,教育,1,game/common/history/countries/saf - south africa.txt
+SAF,南非,institution_police,执法,1,game/common/history/countries/saf - south africa.txt
+SAR,撒丁‑皮埃蒙特,institution_schools,教育,2,game/common/history/countries/sar - sardinia.txt
+SAX,萨克森,institution_schools,教育,2,game/common/history/countries/sax - saxony.txt
+SCM,绍姆堡‑利珀,institution_schools,教育,2,game/common/history/countries/scm - schaumburg-lippe.txt
+SCW,施瓦茨堡,institution_schools,教育,2,game/common/history/countries/scw - schwarzburg.txt
+SPA,西班牙,institution_health_system,卫生系统,1,game/common/history/countries/spa - spain.txt
+SPC,卡洛斯派西班牙,institution_health_system,卫生系统,1,game/common/history/countries/spc - carlist spain.txt
+SWE,瑞典,institution_schools,教育,3,game/common/history/countries/swe - sweden.txt
+SWI,瑞士,institution_schools,教育,3,game/common/history/countries/swi - switzerland.txt
+USA,美利坚,institution_colonial_affairs,殖民事务,2,game/common/history/countries/usa - usa.txt
+USA,美利坚,institution_schools,教育,2,game/common/history/countries/usa - usa.txt
+USA,美利坚,institution_police,执法,2,game/common/history/countries/usa - usa.txt
+WEI,萨克森‑魏玛,institution_schools,教育,2,game/common/history/countries/wei - saxe-weimar.txt
+WLD,瓦尔德克,institution_schools,教育,2,game/common/history/countries/wld - waldeck.txt
+WUR,符腾堡,institution_schools,教育,2,game/common/history/countries/wur - wurttemberg.txt

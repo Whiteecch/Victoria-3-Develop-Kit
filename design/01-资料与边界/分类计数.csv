@@ -1,0 +1,142 @@
+﻿资料层,系统,类别,类型键,声明数,独立键,其中仅索引
+原版,01-研究与解锁,科技时代,eras,5,5,0
+原版,01-研究与解锁,科技,technologies,179,179,0
+原版,02-商品与流通,商品与原料,goods,54,54,0
+原版,02-商品与流通,名贵商品,prestige_goods,76,76,0
+原版,02-商品与流通,公司,company_types,231,231,0
+原版,02-商品与流通,贸易与市场,trade,5,5,0
+原版,03-职业与消费,职业与收入,pop_types,15,15,0
+原版,03-职业与消费,职业资质,qualifications,15,15,0
+原版,03-职业与消费,消费需求与替代,pop_needs,15,15,0
+原版,03-职业与消费,财富等级消费包,buy_packages,99,99,0
+原版,03-职业与消费,接纳等级,acceptance,5,5,0
+原版,03-职业与消费,社会等级制,social_hierarchies,2,2,0
+原版,03-职业与消费,资质影响来源,qualification_mods,29,29,0
+原版,04-建筑与生产,建筑组,building_groups,40,40,0
+原版,04-建筑与生产,建筑,buildings,122,122,0
+原版,04-建筑与生产,生产方式组,production_method_groups,203,203,0
+原版,04-建筑与生产,生产方式,production_methods,450,450,0
+原版,05-地理与自然资源,州域与资源,state_regions,782,782,0
+原版,05-地理与自然资源,战略区域,strategic_regions,142,142,0
+原版,05-地理与自然资源,地理区域,geographic_regions,198,198,0
+原版,05-地理与自然资源,州特质,state_traits,243,243,0
+原版,05-地理与自然资源,开局州权属脚本,history_states,1,1,0
+原版,06-国家与人口,国家定义,country_definitions,835,835,0
+原版,06-国家与人口,开局国家综合,country_start,449,449,0
+原版,06-国家与人口,文化,cultures,322,322,0
+原版,06-国家与人口,文化特征,culture_traits,327,327,0
+原版,06-国家与人口,文化特征组,culture_families,90,90,0
+原版,06-国家与人口,宗教,religions,17,17,0
+原版,06-国家与人口,历史人物,characters,2100,2100,24
+原版,06-国家与人口,人物特质,character_traits,127,127,0
+原版,06-国家与人口,姓名池索引,name_pools,322,322,322
+原版,07-法律与行政,法律组,law_groups,26,26,0
+原版,07-法律与行政,法律,laws,148,148,0
+原版,07-法律与行政,修正案,amendments,82,82,11
+原版,07-法律与行政,机构,institutions,7,7,0
+原版,07-法律与行政,法令,decrees,18,18,0
+原版,08-政治与社会,利益集团,interest_groups,8,8,0
+原版,08-政治与社会,意识形态,ideologies,190,190,0
+原版,08-政治与社会,政党,parties,12,12,12
+原版,08-政治与社会,政治运动,political_movements,41,41,0
+原版,09-外交与集团,外交行动,diplomatic_actions,57,57,0
+原版,09-外交与集团,条约条款,treaty_articles,36,36,0
+原版,09-外交与集团,集团原则,power_bloc_principles,69,69,0
+原版,09-外交与集团,开局集团,blocs,5,5,0
+原版,09-外交与集团,外交初始化,history_diplomacy,10,1,0
+原版,09-外交与集团,集团初始化,history_power_blocs,1,1,0
+原版,10-军队与战争,战斗单位,combat_unit_types,19,19,0
+原版,10-军队与战争,动员选项组,mobilization_option_groups,6,6,0
+原版,10-军队与战争,动员选项,mobilization_options,18,18,0
+原版,10-军队与战争,舰型,ship_types,22,22,0
+原版,10-军队与战争,舰船改装,ship_modifications,271,271,271
+原版,11-事件与决策,日志条目,journal_entries,449,449,0
+原版,11-事件与决策,决议,decisions,62,62,0
+原版,11-事件与决策,事件,events,2407,2407,0
+原版,11-事件与决策,成就条件,achievements,152,152,0
+原版,12-系统规则与计算,全局参数,defines,2717,2717,0
+原版,12-系统规则与计算,修正类型,modifier_type_definitions,763,763,0
+Tech & Res,01-研究与解锁,科技时代,eras,11,11,0
+Tech & Res,01-研究与解锁,科技,technologies,297,297,0
+Tech & Res,01-研究与解锁,开局研究,history_research,2,1,0
+Tech & Res,01-研究与解锁,游戏规则,game_rules,6,6,0
+Tech & Res,01-研究与解锁,专利部门,patent_sectors,14,14,0
+Tech & Res,01-研究与解锁,研究重心,research_focus,12,12,0
+Tech & Res,01-研究与解锁,研究中心项目,research_projects,6,6,0
+Tech & Res,02-商品与流通,商品与原料,goods,40,40,0
+Tech & Res,02-商品与流通,名贵商品,prestige_goods,29,29,0
+Tech & Res,02-商品与流通,公司,company_types,224,224,0
+Tech & Res,03-职业与消费,消费需求与替代,pop_needs,11,11,0
+Tech & Res,03-职业与消费,财富等级消费包,buy_packages,90,90,0
+Tech & Res,04-建筑与生产,建筑组,building_groups,5,5,0
+Tech & Res,04-建筑与生产,建筑,buildings,90,90,0
+Tech & Res,04-建筑与生产,生产方式组,production_method_groups,264,264,0
+Tech & Res,04-建筑与生产,生产方式,production_methods,718,718,0
+Tech & Res,04-建筑与生产,开局建筑脚本,history_buildings,4,1,0
+Tech & Res,05-地理与自然资源,地理区域,geographic_regions,3,3,0
+Tech & Res,05-地理与自然资源,州特质,state_traits,63,63,0
+Tech & Res,05-地理与自然资源,收成与自然灾害,harvest_condition_types,16,16,0
+Tech & Res,06-国家与人口,国家定义,country_definitions,45,45,0
+Tech & Res,06-国家与人口,动态国名,dynamic_country_names,9,9,0
+Tech & Res,07-法律与行政,法律组,law_groups,8,8,0
+Tech & Res,07-法律与行政,法律,laws,46,46,0
+Tech & Res,07-法律与行政,修正案,amendments,7,7,0
+Tech & Res,07-法律与行政,机构,institutions,2,2,0
+Tech & Res,07-法律与行政,法令,decrees,1,1,0
+Tech & Res,08-政治与社会,利益集团特质,interest_group_traits,18,18,0
+Tech & Res,08-政治与社会,意识形态,ideologies,64,64,0
+Tech & Res,08-政治与社会,政党,parties,12,12,0
+Tech & Res,08-政治与社会,政治运动,political_movements,17,17,0
+Tech & Res,08-政治与社会,运动支持,political_movement_pop_support,8,8,0
+Tech & Res,08-政治与社会,政治游说团,political_lobbies,4,4,0
+Tech & Res,08-政治与社会,游说团满意度,political_lobby_appeasement,2,2,0
+Tech & Res,09-外交与集团,外交行动,diplomatic_actions,8,8,0
+Tech & Res,09-外交与集团,外交博弈,diplomatic_plays,2,2,0
+Tech & Res,09-外交与集团,外交催化剂,diplomatic_catalysts,1,1,0
+Tech & Res,09-外交与集团,条约条款,treaty_articles,8,8,0
+Tech & Res,09-外交与集团,集团认同,power_bloc_identities,1,1,0
+Tech & Res,09-外交与集团,集团原则组,power_bloc_principle_groups,3,3,0
+Tech & Res,10-军队与战争,战斗单位,combat_unit_types,23,23,0
+Tech & Res,10-军队与战争,动员选项组,mobilization_option_groups,6,6,0
+Tech & Res,10-军队与战争,动员选项,mobilization_options,28,28,0
+Tech & Res,10-军队与战争,舰型,ship_types,12,12,0
+Tech & Res,10-军队与战争,舰船改装槽,ship_modification_slots,2,2,0
+Tech & Res,10-军队与战争,舰船改装,ship_modifications,97,97,0
+Tech & Res,10-军队与战争,舰船命名,ship_name_definitions,63,63,0
+Tech & Res,11-事件与决策,日志组,journal_entry_groups,8,8,0
+Tech & Res,11-事件与决策,日志条目,journal_entries,38,38,0
+Tech & Res,11-事件与决策,决议,decisions,100,100,0
+Tech & Res,11-事件与决策,事件,events,443,443,0
+Tech & Res,11-事件与决策,全局开局逻辑,history_global,1,1,0
+Tech & Res,12-系统规则与计算,全局参数,defines,40,40,0
+Tech & Res,12-系统规则与计算,静态修正,static_modifiers,243,243,0
+Tech & Res,12-系统规则与计算,修正类型,modifier_type_definitions,236,236,0
+Tech & Res,12-系统规则与计算,脚本值,script_values,683,683,0
+Tech & Res,12-系统规则与计算,脚本条件,scripted_triggers,428,428,0
+Tech & Res,12-系统规则与计算,脚本效果,scripted_effects,444,444,0
+Tech & Res,12-系统规则与计算,触发时机,on_actions,75,70,0
+Tech & Res,12-系统规则与计算,AI策略,ai_strategies,10,10,0
+Tech & Res,13-交互与表现,脚本按钮,scripted_buttons,32,32,0
+Tech & Res,13-交互与表现,脚本界面,scripted_guis,15,15,0
+Tech & Res,13-交互与表现,进度条,scripted_progress_bars,16,16,0
+Tech & Res,13-交互与表现,消息,messages,7,7,0
+Tech & Res,13-交互与表现,概念,game_concepts,59,59,0
+Tech & Res,13-交互与表现,条件本地化,customizable_localization,107,107,0
+Tech & Res,13-交互与表现,纹章,coat_of_arms,73,71,0
+Tech & Res,13-交互与表现,旗帜,flag_definitions,9,9,0
+Tech & Res,13-交互与表现,配色,named_colors,3,1,0
+Tech & Res,13-交互与表现,界面组件,gui_files,4,4,4
+旧版参照,01-研究与解锁,科技时代,eras,5,5,0
+旧版参照,06-国家与人口,宗教,religions,17,17,0
+旧版参照,09-外交与集团,外交博弈,diplomatic_plays,52,52,0
+旧版参照,09-外交与集团,附属关系,subject_types,9,9,0
+旧版参照,09-外交与集团,集团认同,power_bloc_identities,6,6,0
+旧版参照,09-外交与集团,集团原则组,power_bloc_principle_groups,23,23,0
+旧版参照,10-军队与战争,舰船改装,ship_modifications,259,259,0
+旧版参照,10-军队与战争,战争目标,war_goals,34,34,0
+脚本字典,14-脚本接口字典,修正键与作用域,api_modifiers,7312,7312,0
+脚本字典,14-脚本接口字典,作用域,api_scopes,106,106,0
+脚本字典,14-脚本接口字典,作用域切换,api_targets,385,368,0
+脚本字典,14-脚本接口字典,效果接口,api_effects,3667,3667,0
+脚本字典,14-脚本接口字典,条件接口,api_triggers,2049,2049,0
+脚本字典,14-脚本接口字典,回调接口,api_hooks,287,287,0

@@ -1,0 +1,27 @@
+﻿国家ID,国家名,法律组,修正案ID,名称,发起集团ID,发起集团,冷却,来源
+AUS,奥地利,lawgroup_distribution_of_power,amendment_geheime_staatskonferenz,秘密国家会议,ig_landowners,地主,,game/common/history/countries/aus - austria.txt
+BCE,锡兰,lawgroup_citizenship,amendment_racialized_subjecthood,殖民地种族划分,ig_armed_forces,军队,,game/common/history/countries/bce - ceylon.txt
+BIC,东印度,lawgroup_citizenship,amendment_racialized_subjecthood,殖民地种族划分,ig_industrialists,实业家,,game/common/history/countries/bic - british east india company.txt
+CUB,古巴,lawgroup_citizenship,amendment_racialized_subjecthood,殖民地种族划分,ig_armed_forces,军队,,game/common/history/countries/cub - cuba.txt
+DEI,东印度,lawgroup_citizenship,amendment_racialized_subjecthood,殖民地种族划分,ig_armed_forces,军队,,game/common/history/countries/dei - dutch east indies company.txt
+FIN,芬兰,lawgroup_education_system,amendment_prussian_education,普鲁士式教育,ig_armed_forces,军队,,game/common/history/countries/fin - finland.txt
+FRA,法兰西,lawgroup_distribution_of_power,amendment_200_franc_suffrage,200法郎选举权,ig_industrialists,实业家,48,game/common/history/countries/fra - france.txt
+FRA,法兰西,lawgroup_distribution_of_power,amendment_tradition_of_free_elections,自由选举传统,ig_intelligentsia,知识分子,,game/common/history/countries/fra - france.txt
+GBR,大不列颠,lawgroup_distribution_of_power,amendment_tradition_of_free_elections,自由选举传统,ig_intelligentsia,知识分子,,game/common/history/countries/gbr - great britain.txt
+HAI,海地,lawgroup_citizenship,amendment_haiti_polish_naturalization,波兰人入籍,ig_armed_forces,军队,,game/common/history/countries/hai - haiti.txt
+NOR,挪威,lawgroup_education_system,amendment_prussian_education,普鲁士式教育,ig_armed_forces,军队,,game/common/history/countries/nor - norway.txt
+NOR,挪威,lawgroup_distribution_of_power,amendment_tradition_of_free_elections,自由选举传统,ig_intelligentsia,知识分子,,game/common/history/countries/nor - norway.txt
+PCO,波多黎各,lawgroup_citizenship,amendment_racialized_subjecthood,殖民地种族划分,ig_armed_forces,军队,,game/common/history/countries/pco - puerto rico.txt
+PHI,菲律宾,lawgroup_citizenship,amendment_racialized_subjecthood,殖民地种族划分,ig_armed_forces,军队,,game/common/history/countries/phi - philippines.txt
+POR,葡萄牙,lawgroup_distribution_of_power,amendment_chamber_of_gentleman_deputies,绅士议院,ig_petty_bourgeoisie,小市民,24,game/common/history/countries/por - portugal.txt
+PRU,普鲁士,lawgroup_education_system,amendment_prussian_education,普鲁士式教育,ig_armed_forces,军队,,game/common/history/countries/pru - prussia.txt
+RUS,俄罗斯,lawgroup_colonization,amendment_cossacks,哥萨克军团,ig_rural_folk,乡村民众,,game/common/history/countries/rus - russia.txt
+SIL,塞拉利昂,lawgroup_citizenship,amendment_racialized_subjecthood,殖民地种族划分,ig_armed_forces,军队,,game/common/history/countries/sil - sierra leone.txt
+SPA,西班牙,lawgroup_distribution_of_power,amendment_chamber_of_procurators,议院,ig_petty_bourgeoisie,小市民,96,game/common/history/countries/spa - spain.txt
+SPA,西班牙,lawgroup_church_and_state,amendment_state_anti_clericalism,国家反教权,ig_intelligentsia,知识分子,9,game/common/history/countries/spa - spain.txt
+SWE,瑞典,lawgroup_education_system,amendment_prussian_education,普鲁士式教育,ig_armed_forces,军队,,game/common/history/countries/swe - sweden.txt
+SWI,瑞士,lawgroup_distribution_of_power,amendment_tradition_of_free_elections,自由选举传统,ig_rural_folk,乡村民众,,game/common/history/countries/swi - switzerland.txt
+UBD,波罗的联省,lawgroup_education_system,amendment_prussian_education,普鲁士式教育,ig_armed_forces,军队,,game/common/history/countries/ubd - baltic.txt
+USA,美利坚,lawgroup_governance_principles,amendment_american_second_amendment,宪法第二修正案,ig_rural_folk,乡村民众,,game/common/history/countries/usa - usa.txt
+USA,美利坚,lawgroup_slavery,amendment_american_fugitive_slaves_act,逃奴法案,ig_landowners,地主,,game/common/history/countries/usa - usa.txt
+USA,美利坚,lawgroup_distribution_of_power,amendment_tradition_of_free_elections,自由选举传统,ig_rural_folk,乡村民众,,game/common/history/countries/usa - usa.txt
